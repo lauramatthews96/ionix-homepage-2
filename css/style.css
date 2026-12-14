@@ -170,7 +170,7 @@ address { font-style: normal; }
 .home-banner-section {
   position: relative;
   z-index: 1;
-  padding-top: 200px;
+  padding-top: calc(200px + var(--brochure-offset, 0px));
   padding-bottom: 150px;
   color: var(--light);
   overflow: hidden;
@@ -240,7 +240,7 @@ address { font-style: normal; }
 
 .navbar {
   position: fixed;
-  top: 0;
+  top: var(--brochure-offset, 0px);
   left: 0;
   right: 0;
   z-index: 300;
@@ -554,12 +554,12 @@ address { font-style: normal; }
 @media (max-width: 1100px) {
   .home-1-h1 { font-size: 52px; }
   .vertical-lines { display: none; }
-  .home-banner-section { padding-top: 140px; padding-bottom: 100px; }
+  .home-banner-section { padding-top: calc(140px + var(--brochure-offset, 0px)); padding-bottom: 100px; }
   /* Extra product links — collapse earlier so items stay clickable */
   .nav-toggle { display: flex; }
   .site-nav {
     position: fixed;
-    inset: 92px 0 auto 0;
+    inset: calc(92px + var(--brochure-offset, 0px)) 0 auto 0;
     background: var(--white);
     border-bottom: 1px solid var(--gray-border);
     flex-direction: column;
@@ -609,7 +609,7 @@ address { font-style: normal; }
 
 @media (max-width: 768px) {
   .home-1-h1 { font-size: 40px; }
-  .home-banner-section { padding-top: 120px; padding-bottom: 80px; }
+  .home-banner-section { padding-top: calc(120px + var(--brochure-offset, 0px)); padding-bottom: 80px; }
   .product-hero .banner-content-wrapper {
     flex-direction: column;
     align-items: stretch;
@@ -1705,7 +1705,7 @@ address { font-style: normal; }
 
 /* ===== Product / content page heroes — full-bleed, page-specific ===== */
 .product-hero {
-  padding-top: 188px;
+  padding-top: calc(188px + var(--brochure-offset, 0px));
   padding-bottom: 118px;
 }
 .product-hero .banner-content-wrapper {
@@ -3487,7 +3487,7 @@ address { font-style: normal; }
   .product-split__grid { grid-template-columns: 1fr; gap: 2rem; }
   .partners-group__grid { grid-template-columns: 1fr; }
   .contact-steps__grid { grid-template-columns: 1fr; }
-  .product-hero { padding-top: 140px; padding-bottom: 90px; }
+  .product-hero { padding-top: calc(140px + var(--brochure-offset, 0px)); padding-bottom: 90px; }
   .product-hero--harness .banner-content-wrapper,
   .product-hero--rf .banner-content-wrapper {
     gap: 1.75rem;
@@ -3811,7 +3811,7 @@ address { font-style: normal; }
 }
 .gallery-nav {
   position: sticky;
-  top: 92px;
+  top: calc(92px + var(--brochure-offset, 0px));
   z-index: 40;
   background: rgba(244, 246, 248, 0.94);
   backdrop-filter: blur(10px);
@@ -3925,82 +3925,85 @@ address { font-style: normal; }
   }
 }
 @media (max-width: 768px) {
-  .gallery-nav { top: 72px; }
+  .gallery-nav { top: calc(72px + var(--brochure-offset, 0px)); }
 }
 
-/* Floating capability brochure */
+/* Top announcement bar for the capability brochure */
 .brochure-banner {
   position: fixed;
-  right: 1.25rem;
-  bottom: 1.25rem;
-  z-index: 280;
-  width: min(22rem, calc(100vw - 2.5rem));
-  padding: 1.15rem 1.15rem 1.1rem;
-  background: var(--white);
-  border: 1px solid var(--gray-border);
-  border-top: 3px solid var(--blue);
-  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.14);
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 320;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  min-height: 44px;
+  padding: 0.5rem 2.75rem;
+  background: #00366b;
+  color: var(--white);
+  text-align: center;
 }
 .brochure-banner[hidden] { display: none; }
-.brochure-banner__close {
-  position: absolute;
-  top: 0.55rem;
-  right: 0.55rem;
-  width: 2rem;
-  height: 2rem;
-  border: 0;
-  background: transparent;
-  color: var(--text-muted);
-  font-size: 1.25rem;
-  line-height: 1;
-  cursor: pointer;
+.brochure-banner__kicker,
+.brochure-banner__title,
+.brochure-banner__text {
+  margin: 0;
+  color: inherit;
+  font-size: 0.92rem;
+  line-height: 1.35;
 }
-.brochure-banner__close:hover { color: var(--black); }
 .brochure-banner__kicker {
-  display: block;
-  margin: 0 1.75rem 0.35rem 0;
+  font-family: var(--font-labels);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+}
+.brochure-banner__title { font-weight: 600; }
+.brochure-banner__text {
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.9);
+}
+.brochure-banner__action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 0.2rem 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  background: transparent;
+  color: var(--white);
   font-family: var(--font-labels);
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--blue);
-}
-.brochure-banner__title {
-  margin: 0 1.5rem 0.35rem 0;
-  font-size: 1.05rem;
-  font-weight: 600;
-  line-height: 1.3;
-  color: var(--black);
-}
-.brochure-banner__text {
-  margin: 0 0 0.9rem;
-  font-size: var(--fs-sm);
-  line-height: 1.45;
-  color: var(--text-muted);
-}
-.brochure-banner__action {
-  display: inline-flex;
-  align-items: center;
-  min-height: 42px;
-  padding: 0.55rem 1rem;
-  background: var(--blue);
-  color: var(--white);
-  font-family: var(--font-labels);
-  font-size: 0.78rem;
-  font-weight: 500;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
   text-decoration: none;
 }
-.brochure-banner__action:hover { background: var(--blue-dark); }
-@media (max-width: 640px) {
-  .brochure-banner {
-    right: 0.75rem;
-    bottom: 0.75rem;
-    left: 0.75rem;
-    width: auto;
-  }
+.brochure-banner__action:hover {
+  background: var(--white);
+  color: #00366b;
+}
+.brochure-banner__close {
+  position: absolute;
+  top: 50%;
+  right: 0.65rem;
+  width: 2rem;
+  height: 2rem;
+  transform: translateY(-50%);
+  border: 0;
+  background: transparent;
+  color: var(--white);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.brochure-banner__close:hover { opacity: 0.7; }
+@media (max-width: 700px) {
+  .brochure-banner__text { display: none; }
 }
 @media print {
   .brochure-banner { display: none; }

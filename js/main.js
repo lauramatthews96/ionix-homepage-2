@@ -186,7 +186,7 @@
     });
   });
 
-  var brochureKey = 'ionix-brochure-dismissed';
+  var brochureKey = 'ionix-brochure-bar-dismissed';
   if (!window.localStorage || localStorage.getItem(brochureKey) !== '1') {
     var scriptEl = document.currentScript || document.querySelector('script[src*="js/main.js"]');
     var assetBase = '';
@@ -199,13 +199,19 @@
     brochure.setAttribute('aria-label', 'Capability brochure');
     brochure.innerHTML =
       '<button type="button" class="brochure-banner__close" aria-label="Dismiss brochure">&times;</button>' +
-      '<span class="brochure-banner__kicker">Capability brochure · 2026</span>' +
-      '<p class="brochure-banner__title">Ionix Systems capabilities</p>' +
-      '<p class="brochure-banner__text">Cable harnesses, RF assemblies and fibre optics for aerospace, defence, marine and medical.</p>' +
+      '<span class="brochure-banner__kicker">Capability brochure 2026</span>' +
+      '<p class="brochure-banner__text">Cable, RF and fibre assemblies for aerospace, defence, marine and medical.</p>' +
       '<a class="brochure-banner__action" href="' + assetBase + 'downloads/ionix-systems-capability-brochure-2026.pdf" target="_blank" rel="noopener">View brochure</a>';
-    document.body.appendChild(brochure);
+    document.body.insertBefore(brochure, document.body.firstChild);
+    function syncBrochureOffset() {
+      var height = brochure.hidden ? 0 : brochure.offsetHeight;
+      document.documentElement.style.setProperty('--brochure-offset', height + 'px');
+    }
+    syncBrochureOffset();
+    window.addEventListener('resize', syncBrochureOffset);
     brochure.querySelector('.brochure-banner__close').addEventListener('click', function () {
       brochure.hidden = true;
+      syncBrochureOffset();
       try { localStorage.setItem(brochureKey, '1'); } catch (err) { /* ignore */ }
     });
   }
