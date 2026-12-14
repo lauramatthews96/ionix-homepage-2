@@ -186,7 +186,7 @@
     });
   });
 
-  var brochureKey = 'ionix-brochure-bar-dismissed';
+  var brochureKey = 'ionix-brochure-bar-2027';
   if (!window.localStorage || localStorage.getItem(brochureKey) !== '1') {
     var scriptEl = document.currentScript || document.querySelector('script[src*="js/main.js"]');
     var assetBase = '';
@@ -198,10 +198,11 @@
     brochure.setAttribute('role', 'complementary');
     brochure.setAttribute('aria-label', 'Capability brochure');
     brochure.innerHTML =
-      '<button type="button" class="brochure-banner__close" aria-label="Dismiss brochure">&times;</button>' +
-      '<span class="brochure-banner__kicker">Capability brochure 2026</span>' +
-      '<p class="brochure-banner__text">Cable, RF and fibre assemblies for aerospace, defence, marine and medical.</p>' +
-      '<a class="brochure-banner__action" href="' + assetBase + 'downloads/ionix-systems-capability-brochure-2026.pdf" target="_blank" rel="noopener">View brochure</a>';
+      '<a class="brochure-banner__action" href="' + assetBase + 'downloads/ionix-systems-capability-brochure-2026.pdf" target="_blank" rel="noopener">' +
+        '<span>View 2027 Capability Brochure</span>' +
+        '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>' +
+      '</a>' +
+      '<button type="button" class="brochure-banner__close" aria-label="Dismiss brochure">&times;</button>';
     document.body.insertBefore(brochure, document.body.firstChild);
     function syncBrochureOffset() {
       var height = brochure.hidden ? 0 : brochure.offsetHeight;
