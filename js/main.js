@@ -201,7 +201,7 @@
       '<a class="brochure-banner__action" href="' + assetBase + 'downloads/ionix-systems-capability-brochure-2026.pdf" target="_blank" rel="noopener">' +
         '<span>View 2027 Capability Brochure</span>' +
         '<span class="brochure-banner__arrow" aria-hidden="true">' +
-          '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>' +
+          '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v12M7 12l5 5 5-5"/></svg>' +
         '</span>' +
       '</a>' +
       '<button type="button" class="brochure-banner__close" aria-label="Dismiss brochure">&times;</button>';

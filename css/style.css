@@ -3968,10 +3968,11 @@ address { font-style: normal; }
   padding: 0 0.35rem 0 1.15rem;
   background: var(--white);
   color: #16324a;
-  font-family: var(--font-primary);
-  font-size: 15px;
+  font-family: var(--font-labels);
+  font-size: 12px;
   font-weight: 500;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   line-height: 1;
   text-decoration: none;
   box-shadow:
@@ -4000,7 +4001,7 @@ address { font-style: normal; }
     0 0 14px 2px rgba(80, 170, 255, 0.55);
 }
 .brochure-banner__action:hover .brochure-banner__arrow svg {
-  transform: translateX(2px);
+  transform: translateY(2px);
 }
 .brochure-banner__close {
   position: absolute;
@@ -4024,7 +4025,7 @@ address { font-style: normal; }
     padding-left: 0.75rem;
   }
   .brochure-banner__close { right: 0.45rem; }
-  .brochure-banner__action { font-size: 0.8rem; gap: 0.5rem; padding-left: 0.7rem; }
+  .brochure-banner__action { font-size: 10px; gap: 0.5rem; padding-left: 0.7rem; letter-spacing: 0.05em; }
   .brochure-banner__arrow { width: 28px; height: 28px; }
 }
 @media print {
