@@ -521,7 +521,7 @@ address { font-style: normal; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: 22% center;
 }
 .hero-stat-value {
   font-family: var(--font-primary);
