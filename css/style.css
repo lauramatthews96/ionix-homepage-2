@@ -780,6 +780,17 @@ address { font-style: normal; }
   grid-template-columns: repeat(4, 1fr);
   gap: var(--grid-gap);
 }
+#sectors .sectors__grid {
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+}
+#sectors .sector-card:first-child {
+  grid-row: span 3;
+  aspect-ratio: auto;
+  min-height: 720px;
+}
+#sectors .sector-card:nth-child(n + 2) {
+  aspect-ratio: 16 / 8;
+}
 .sectors__grid--three {
   grid-template-columns: repeat(3, 1fr);
 }
@@ -3579,6 +3590,12 @@ address { font-style: normal; }
 @media (max-width: 520px) {
   .sectors__grid,
   .sectors__grid--three { grid-template-columns: 1fr; }
+  #sectors .sector-card:first-child {
+    grid-row: auto;
+    aspect-ratio: 16 / 11;
+    min-height: 0;
+  }
+  #sectors .sector-card:nth-child(n + 2) { aspect-ratio: 16 / 11; }
   .sector-card { aspect-ratio: 16 / 11; }
   .sector-card__meta p {
     max-height: none;
