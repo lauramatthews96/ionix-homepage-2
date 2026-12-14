@@ -515,6 +515,9 @@ sup.r{font-size:.6em;vertical-align:.5em;line-height:0}
 
 .mbar>a{flex:1.45!important;letter-spacing:.08em!important}
 .nav a.txt{all:unset;cursor:pointer;height:calc(var(--u)*40);display:grid;place-items:center;padding:0 calc(var(--u)*14);color:var(--nav-fg,#F4F2ED);font:500 max(11.5px,calc(var(--u)*11.5))/1 var(--sans);letter-spacing:.12em;border-left:1px solid var(--nav-rule,rgba(244,242,237,.14))}.nav a.txt:hover{color:var(--nav-ac,#5AA8FF)}.nav a.txt:focus-visible{outline:2px solid var(--nav-ac,#5AA8FF);outline-offset:-3px}
+@media screen and (max-width: 899px), screen and (max-width: 1199px) and (orientation: portrait){
+  .mbar>a.dl{flex:.85!important;background:transparent;color:var(--vellum);letter-spacing:.1em!important}
+}
 </style>
 </head>
 <body>
@@ -996,10 +999,11 @@ sup.r{font-size:.6em;vertical-align:.5em;line-height:0}
   <button type="button" id="prev" aria-label="Previous sheet"><svg viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M18 5H1M5 1L1 5l4 4"/></svg></button>
   <button type="button" id="next-hint" class="nhint" hidden data-step="1" tabindex="-1" aria-hidden="true"><span>Next</span>Technical detail <b>05·T</b></button>
   <button type="button" id="next" aria-label="Next sheet"><svg viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></button>
-  <a class="txt" id="pdf" href="ionix-systems-capability-brochure-2026.pdf" target="_blank" rel="noopener" aria-label="Open the PDF edition">PDF</a>
+  <a class="txt" id="pdf" href="ionix-systems-capability-brochure-2026.pdf" download="Ionix-Systems-Capability-Brochure-2026.pdf" aria-label="Download the PDF edition">Download</a>
 </nav>
 <div class="mbar" role="navigation" aria-label="Brochure">
   <button type="button" class="reg-open">Contents</button>
+  <a class="dl" href="ionix-systems-capability-brochure-2026.pdf" download="Ionix-Systems-Capability-Brochure-2026.pdf">Download</a>
   <a href="mailto:sales@ionix-systems.com?subject=Programme%20enquiry">Discuss your programme</a>
 </div>
 <div class="register" id="register" role="dialog" aria-modal="true" aria-labelledby="reg-h">
