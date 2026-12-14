@@ -890,10 +890,23 @@ address { font-style: normal; }
   overflow: hidden;
   margin-top: 3rem;
 }
-.pillars__bg { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.pillars__bg { position: absolute; inset: 0; overflow: hidden; background: #07111f; }
+.pillars__video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100%, 177.78vh);
+  height: max(100%, 56.25vw);
+  min-width: 100%;
+  min-height: 100%;
+  border: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(1.15);
+}
 .pillars__overlay {
   position: absolute;
   inset: 0;
+  z-index: 1;
   background: linear-gradient(
     180deg,
     rgba(0, 38, 77, 0.62) 0%,
