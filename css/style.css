@@ -3944,7 +3944,7 @@ address { font-style: normal; }
     linear-gradient(180deg, rgba(0, 48, 96, 0.28) 0%, transparent 55%),
     #07111f;
   color: var(--white);
-  overflow: hidden;
+  overflow: visible;
 }
 .brochure-banner::before {
   content: '';
@@ -3967,14 +3967,17 @@ address { font-style: normal; }
   min-height: 40px;
   padding: 0 0.3rem 0 1.05rem;
   background: var(--white);
-  color: #07111f;
+  color: #102033;
   font-family: var(--font-primary);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 500;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.035em;
   line-height: 1;
   text-decoration: none;
-  box-shadow: 0 10px 24px rgba(0, 8, 20, 0.35);
+  box-shadow:
+    0 0 0 1px rgba(120, 190, 255, 0.55),
+    0 0 16px 2px rgba(0, 150, 255, 0.55),
+    0 0 36px rgba(0, 110, 220, 0.35);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 .brochure-banner__arrow {
@@ -3984,25 +3987,19 @@ address { font-style: normal; }
   width: 32px;
   height: 32px;
   background: #07111f;
-  color: #8ec8ff;
-  border: 1px solid #5eb0ff;
-  box-shadow:
-    0 0 0 1px rgba(94, 176, 255, 0.35),
-    0 0 12px 2px rgba(0, 150, 255, 0.75),
-    inset 0 0 10px rgba(0, 140, 255, 0.35);
+  color: #d7ecff;
+  border: 1px solid rgba(158, 206, 255, 0.7);
+  box-shadow: none;
 }
 .brochure-banner__arrow svg {
   transition: transform 0.2s ease;
 }
 .brochure-banner__action:hover {
   transform: translateY(-1px);
-  box-shadow: 0 14px 28px rgba(0, 8, 20, 0.4);
-}
-.brochure-banner__action:hover .brochure-banner__arrow {
   box-shadow:
-    0 0 10px rgba(0, 160, 255, 0.8),
-    0 0 22px rgba(0, 94, 184, 0.55),
-    inset 0 0 10px rgba(0, 140, 255, 0.35);
+    0 0 0 1px rgba(160, 210, 255, 0.8),
+    0 0 22px 4px rgba(0, 160, 255, 0.7),
+    0 0 48px rgba(0, 120, 230, 0.45);
 }
 .brochure-banner__action:hover .brochure-banner__arrow svg {
   transform: translateX(2px);
