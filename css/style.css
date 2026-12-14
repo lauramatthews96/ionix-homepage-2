@@ -780,17 +780,6 @@ address { font-style: normal; }
   grid-template-columns: repeat(4, 1fr);
   gap: var(--grid-gap);
 }
-#sectors .sectors__grid {
-  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
-}
-#sectors .sector-card:first-child {
-  grid-row: span 3;
-  aspect-ratio: auto;
-  min-height: 720px;
-}
-#sectors .sector-card:nth-child(n + 2) {
-  aspect-ratio: 16 / 8;
-}
 .sectors__grid--three {
   grid-template-columns: repeat(3, 1fr);
 }
@@ -815,6 +804,7 @@ address { font-style: normal; }
   transition: transform 0.55s ease;
 }
 .sector-card:nth-child(1) .sector-card__img { object-position: center 40%; }
+#sectors .sector-card:first-child .sector-card__img { object-position: 22% 32%; }
 .sector-card:nth-child(2) .sector-card__img { object-position: center center; }
 .sector-card:nth-child(3) .sector-card__img { object-position: center 30%; }
 .sector-card:nth-child(4) .sector-card__img { object-position: center center; }
@@ -3590,12 +3580,6 @@ address { font-style: normal; }
 @media (max-width: 520px) {
   .sectors__grid,
   .sectors__grid--three { grid-template-columns: 1fr; }
-  #sectors .sector-card:first-child {
-    grid-row: auto;
-    aspect-ratio: 16 / 11;
-    min-height: 0;
-  }
-  #sectors .sector-card:nth-child(n + 2) { aspect-ratio: 16 / 11; }
   .sector-card { aspect-ratio: 16 / 11; }
   .sector-card__meta p {
     max-height: none;
