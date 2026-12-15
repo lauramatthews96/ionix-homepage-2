@@ -3139,7 +3139,7 @@ address { font-style: normal; }
   border: 1px solid #f0d2a8;
 }
 .about-timeline {
-  padding: var(--section-y) 0;
+  padding: 5.5rem 0;
 }
 .about-timeline__intro {
   max-width: 820px;
