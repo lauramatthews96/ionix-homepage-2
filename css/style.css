@@ -4561,9 +4561,9 @@ address { font-style: normal; }
   margin-bottom: 0;
 }
 .team-footprint__photo {
-  margin: 0;
-  height: 100%;
-  min-height: 320px;
+  margin: 3.5rem 0 0;
+  height: calc(100% - 3.5rem);
+  min-height: 280px;
 }
 .team-footprint__photo img {
   width: 100%;
@@ -4696,7 +4696,7 @@ address { font-style: normal; }
 }
 @media (max-width: 1100px) {
   .team-footprint__split { grid-template-columns: 1fr; }
-  .team-footprint__photo { min-height: 0; }
+  .team-footprint__photo { min-height: 0; margin-top: 0; height: auto; }
   .team-footprint__photo img { height: 320px; }
 }
 @media (max-width: 900px) {
