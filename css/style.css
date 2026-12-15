@@ -803,7 +803,7 @@ address { font-style: normal; }
   display: block;
   transition: transform 0.55s ease;
 }
-.sector-card:nth-child(1) .sector-card__img { object-position: center 42%; }
+.sector-card:nth-child(1) .sector-card__img { object-position: center 45%; }
 .sector-card:nth-child(2) .sector-card__img { object-position: center center; }
 .sector-card:nth-child(3) .sector-card__img { object-position: center 30%; }
 .sector-card:nth-child(4) .sector-card__img { object-position: center center; }
