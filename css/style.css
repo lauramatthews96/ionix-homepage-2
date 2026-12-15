@@ -4552,16 +4552,24 @@ address { font-style: normal; }
 .team-footprint__split {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.9fr);
-  gap: 2.5rem 3rem;
-  align-items: stretch;
+  grid-template-areas:
+    "heading ."
+    "copy map";
+  column-gap: 3rem;
+  row-gap: 1.35rem;
+  align-items: start;
   margin-bottom: 3rem;
 }
+.team-footprint__heading { grid-area: heading; }
 .team-footprint__intro {
+  grid-area: copy;
   max-width: none;
   margin-bottom: 0;
 }
+.team-footprint__intro p:first-child { margin-top: 0; }
 .team-footprint__photo {
-  margin: 3.5rem 0 0;
+  grid-area: map;
+  margin: 0;
   height: auto;
   min-height: 0;
   align-self: start;
@@ -4572,7 +4580,7 @@ address { font-style: normal; }
   object-fit: contain;
   display: block;
 }
-.team-footprint__intro .section-title em {
+.team-footprint__heading .section-title em {
   font-style: italic;
   font-weight: 400;
   color: var(--blue);
@@ -4695,7 +4703,13 @@ address { font-style: normal; }
   line-height: 1.55;
 }
 @media (max-width: 1100px) {
-  .team-footprint__split { grid-template-columns: 1fr; }
+  .team-footprint__split {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "heading"
+      "copy"
+      "map";
+  }
   .team-footprint__photo { min-height: 0; margin-top: 0; height: auto; }
   .team-footprint__photo img { height: auto; }
 }
