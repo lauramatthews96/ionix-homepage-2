@@ -614,6 +614,12 @@ address { font-style: normal; }
     flex-direction: column;
     align-items: stretch;
   }
+  .product-hero--partners .home-banner-title-wrap { margin-left: 0; }
+  .product-hero--partners .hero-photo {
+    width: 100%;
+    flex-basis: auto;
+    aspect-ratio: 16 / 9;
+  }
   .product-hero--harness .banner-content-wrapper,
   .product-hero--rf .banner-content-wrapper {
     max-width: none;
@@ -2029,17 +2035,36 @@ address { font-style: normal; }
   background-image: url('../images/quality/mk-test-pass-branded.jpg');
   background-position: 58% center;
 }
-.product-hero--partners .hero__bg {
-  background-image: url('../images/partners/paris-air-show.jpg?v=20261215q');
-  background-position: center 40%;
+.product-hero--partners .banner-content-wrapper {
+  justify-content: space-between;
 }
-.product-hero--partners .hero__overlay {
-  background: linear-gradient(
-    100deg,
-    rgba(0, 24, 52, 0.88) 0%,
-    rgba(0, 40, 82, 0.58) 48%,
-    rgba(0, 32, 68, 0.34) 100%
-  );
+.product-hero--partners .home-banner-title-wrap {
+  margin-left: 2.75rem;
+  flex: 0 1 620px;
+  max-width: min(620px, 100%);
+}
+.product-hero--partners .hero-photo {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 min(460px, 38vw);
+  width: min(460px, 38vw);
+  margin: 0;
+  align-self: center;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #001428;
+  border: 1px solid rgba(246, 246, 246, 0.22);
+  box-shadow: 0 16px 40px rgba(0, 16, 36, 0.42);
+}
+.product-hero--partners .hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  display: block;
+}
+.product-hero--partners .hero__bg {
+  background-image: none;
 }
 .product-hero--partners .home-1-h1 em {
   font-style: italic;
