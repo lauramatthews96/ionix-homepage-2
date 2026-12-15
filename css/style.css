@@ -614,7 +614,8 @@ address { font-style: normal; }
     flex-direction: column;
     align-items: stretch;
   }
-  .product-hero--partners .home-banner-title-wrap { margin-left: 0; }
+  .product-hero--partners .home-banner-title-wrap,
+  .product-hero--about .home-banner-title-wrap { margin-left: 0; }
   .product-hero--harness .banner-content-wrapper,
   .product-hero--rf .banner-content-wrapper {
     max-width: none;
@@ -2057,6 +2058,7 @@ address { font-style: normal; }
 .product-hero--about .home-banner-title-wrap {
   flex: 1 1 560px;
   max-width: 640px;
+  margin-left: 2rem;
 }
 .product-hero--about .hero-grid-lines--loose {
   z-index: 1;
