@@ -3229,14 +3229,7 @@ address { font-style: normal; }
   line-height: 1;
   color: var(--text);
 }
-.about-timeline__copy {
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
-  margin-top: auto;
-}
 .about-timeline__item p {
-  flex: 1;
   margin: 0;
   color: #4a5560;
   font-family: var(--font-primary);
@@ -3246,15 +3239,13 @@ address { font-style: normal; }
 }
 .about-timeline__rail {
   display: flex;
-  flex-direction: column;
-  flex: 0 0 1.35rem;
-  align-self: stretch;
-  gap: 4px;
-  min-height: 2.75rem;
+  gap: 5px;
+  margin-top: auto;
+  padding-top: 1.45rem;
 }
 .about-timeline__rail i {
   flex: 1;
-  width: 100%;
+  height: 3px;
   background: rgba(0, 94, 184, 0.16);
 }
 .about-timeline__item:nth-child(1) .about-timeline__rail i:nth-child(-n+1),
@@ -4558,9 +4549,15 @@ address { font-style: normal; }
   padding: var(--section-y) 0;
   background: var(--white);
 }
+.team-footprint > .container {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.15fr);
+  gap: 3rem 3.25rem;
+  align-items: start;
+}
 .team-footprint__intro {
-  max-width: 46rem;
-  margin-bottom: 2.75rem;
+  max-width: none;
+  margin-bottom: 0;
 }
 .team-footprint__intro .section-title em {
   font-style: italic;
@@ -4598,9 +4595,9 @@ address { font-style: normal; }
 }
 .team-board {
   display: grid;
-  grid-template-columns: minmax(0, 1.7fr) minmax(240px, 0.7fr);
-  gap: 1.5rem;
-  margin-top: 2.75rem;
+  grid-template-columns: minmax(0, 1.7fr) minmax(180px, 0.72fr);
+  gap: 1.25rem;
+  margin-top: 0;
   align-items: stretch;
 }
 .team-sites {
@@ -4683,6 +4680,9 @@ address { font-style: normal; }
   color: rgba(255, 255, 255, 0.72);
   font-size: 0.92rem;
   line-height: 1.55;
+}
+@media (max-width: 1100px) {
+  .team-footprint > .container { grid-template-columns: 1fr; gap: 2.5rem; }
 }
 @media (max-width: 900px) {
   .team-photos { grid-template-columns: 1fr; }
