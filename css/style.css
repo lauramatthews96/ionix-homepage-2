@@ -894,7 +894,12 @@ address { font-style: normal; }
   overflow: hidden;
   margin-top: 3rem;
 }
-.pillars__bg { position: absolute; inset: 0; overflow: hidden; background: #07111f; }
+.pillars__bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #07111f url('../images/about-facility.jpg?v=20261215kk') center 42% / cover no-repeat;
+}
 .pillars__video {
   position: absolute;
   top: 50%;
@@ -2051,8 +2056,8 @@ address { font-style: normal; }
   color: #d7e8fb;
 }
 .product-hero--about .hero__bg {
-  background-image: url('../images/about/uk-team.jpg');
-  background-position: center 30%;
+  background-image: url('../images/about-facility.jpg?v=20261215kk');
+  background-position: center 42%;
 }
 .product-hero--contact .hero__bg {
   background-image: url('../images/about-facility.jpg');
