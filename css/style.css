@@ -3444,7 +3444,7 @@ address { font-style: normal; }
   min-height: 100%;
 }
 .partner-row:nth-child(1) .partner-row__media img {
-  object-position: center 38%;
+  object-position: 16% center;
 }
 .partner-row:nth-child(3) .partner-row__media img {
   object-position: center 46%;
@@ -3579,7 +3579,7 @@ address { font-style: normal; }
   transform: translate(2px, -2px);
 }
 @media (max-width: 900px) {
-  .partner-row:nth-child(1) .partner-row__media img { object-position: center 62%; }
+  .partner-row:nth-child(1) .partner-row__media img { object-position: 16% center; }
   .partner-list { grid-template-columns: 1fr 1fr; }
   .partner-row:nth-child(n) {
     grid-column: auto;
