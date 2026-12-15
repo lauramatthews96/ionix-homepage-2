@@ -2054,6 +2054,79 @@ address { font-style: normal; }
   background-image: url('../images/about/uk-team.jpg');
   background-position: center 30%;
 }
+.product-hero--about .home-banner-title-wrap {
+  flex: 1 1 560px;
+  max-width: 640px;
+}
+.team-hero-stack {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 min(340px, 30vw);
+  width: min(340px, 30vw);
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.7rem;
+}
+.team-hero-stack::before,
+.team-hero-stack::after {
+  content: "";
+  position: absolute;
+  top: -40vh;
+  bottom: -40vh;
+  width: 1px;
+  background: rgba(246, 246, 246, 0.28);
+  pointer-events: none;
+}
+.team-hero-stack::before { left: -1.1rem; }
+.team-hero-stack::after { right: -1.1rem; }
+.team-hero-stack figure {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  overflow: hidden;
+  border-top: 1px solid rgba(246, 246, 246, 0.28);
+  border-bottom: 1px solid rgba(246, 246, 246, 0.28);
+  line-height: 0;
+}
+.team-hero-stack img {
+  width: 100%;
+  height: 148px;
+  object-fit: cover;
+  object-position: center 58%;
+  display: block;
+}
+.team-hero-stack figure:nth-child(2) img { object-position: center 46%; }
+.team-hero-stack figure:nth-child(3) img { object-position: center 48%; }
+.team-hero-stack figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.35rem 0.75rem 0.45rem;
+  background: linear-gradient(transparent, rgba(0, 16, 36, 0.78));
+  color: #fff;
+  font-family: var(--font-labels);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+.team-footprint__intro p + p { margin-top: 0.9rem; }
+@media (max-width: 1100px) {
+  .team-hero-stack {
+    flex: 1 1 auto;
+    width: 100%;
+    flex-direction: row;
+    margin-top: 0.5rem;
+  }
+  .team-hero-stack::before,
+  .team-hero-stack::after { display: none; }
+  .team-hero-stack figure { flex: 1; }
+  .team-hero-stack img { height: 132px; }
+}
 .product-hero--contact .hero__bg {
   background-image: url('../images/about-facility.jpg');
   background-position: center 40%;
