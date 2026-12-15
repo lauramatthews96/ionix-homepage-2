@@ -4584,9 +4584,9 @@ address { font-style: normal; }
   right: 0;
   bottom: 0;
   width: 100%;
-  height: 70%;
+  height: 100%;
   object-fit: contain;
-  object-position: center bottom;
+  object-position: right bottom;
   display: block;
 }
 .team-footprint__heading .section-title em {
