@@ -2030,8 +2030,21 @@ address { font-style: normal; }
   background-position: 58% center;
 }
 .product-hero--partners .hero__bg {
-  background-image: url('../images/partners/paris-air-show.jpg');
-  background-position: center 35%;
+  background-image: url('../images/partners/paris-air-show.jpg?v=20261215q');
+  background-position: center 40%;
+}
+.product-hero--partners .hero__overlay {
+  background: linear-gradient(
+    100deg,
+    rgba(0, 24, 52, 0.88) 0%,
+    rgba(0, 40, 82, 0.58) 48%,
+    rgba(0, 32, 68, 0.34) 100%
+  );
+}
+.product-hero--partners .home-1-h1 em {
+  font-style: italic;
+  font-weight: 500;
+  color: #d7e8fb;
 }
 .product-hero--about .hero__bg {
   background-image: url('../images/about/uk-team.jpg');
@@ -3214,6 +3227,140 @@ address { font-style: normal; }
   color: var(--text-muted);
   font-size: var(--fs-sm);
   line-height: 1.45;
+}
+
+/* ===== Commercial Air Group panel ===== */
+.air-group {
+  padding: 4.25rem 0 4.5rem;
+  background: var(--white);
+  border-bottom: 1px solid var(--gray-border);
+}
+.air-group__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 3rem;
+  align-items: start;
+}
+.air-group__copy h2 {
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin-bottom: 1.1rem;
+}
+.air-group__copy h2 em {
+  display: block;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--blue);
+}
+.air-group__copy p {
+  color: var(--text-muted);
+  font-size: var(--fs-body);
+  line-height: 1.7;
+  max-width: 38rem;
+}
+.air-group__copy p + p { margin-top: 1rem; }
+.air-group__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem 2.5rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--gray-border);
+}
+.air-group__stat {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+.air-group__stat strong {
+  font-size: clamp(2.4rem, 4vw, 3.4rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+.air-group__stat span {
+  max-width: 9rem;
+  color: var(--text-muted);
+  font-family: var(--font-labels);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.35;
+}
+.air-group__panel {
+  background: #0d1b2c;
+  color: var(--white);
+  padding: 1.35rem 1.4rem 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.air-group__panel-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+.air-group__panel-head p,
+.air-group__kicker {
+  margin: 0;
+  font-family: var(--font-labels);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.air-group__panel-head p { color: rgba(255, 255, 255, 0.72); }
+.air-group__tag {
+  flex-shrink: 0;
+  padding: 0.28rem 0.5rem;
+  background: var(--blue);
+  font-family: var(--font-labels);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.air-group__block + .air-group__block {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.air-group__kicker {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+.air-group__block p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.air-group__members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.35rem;
+}
+.air-group__members span {
+  padding: 0.38rem 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  font-size: 0.84rem;
+}
+.air-group__members span.is-ionix {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+.air-group__note {
+  margin: 1rem 0 0;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+@media (max-width: 900px) {
+  .air-group__grid { grid-template-columns: 1fr; gap: 1.75rem; }
 }
 
 /* ===== Partners / other Amphenol divisions ===== */
