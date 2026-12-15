@@ -4706,8 +4706,8 @@ address { font-style: normal; }
 }
 .team-interview {
   display: grid;
-  grid-template-columns: minmax(240px, 380px) minmax(0, 1fr);
-  gap: 2.5rem 4.5rem;
+  grid-template-columns: minmax(0, 1.45fr) minmax(240px, 0.7fr);
+  gap: 2rem 2.75rem;
   align-items: center;
   margin: 0;
 }
@@ -4715,31 +4715,46 @@ address { font-style: normal; }
   padding-top: 4rem;
   border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
-.team-interview__photo {
-  width: 100%;
-  height: 520px;
-  object-fit: cover;
-  object-position: center 18%;
+.team-interview__topic {
+  margin: 0 0 0.85rem;
+  font-family: var(--font-labels);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #7eb6ef;
 }
 .team-interview__quote {
   margin: 0;
 }
 .team-interview__quote p {
   margin: 0;
-  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  font-size: clamp(1.15rem, 1.5vw, 1.4rem);
   font-weight: 300;
-  line-height: 1.35;
-  letter-spacing: -0.03em;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
   color: var(--white);
 }
 .team-interview__who {
   display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 1.4rem 0 0;
+}
+.team-interview__who img {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  object-position: center 20%;
+  flex: none;
+}
+.team-interview__who > span {
+  display: flex;
   flex-direction: column;
-  gap: 0.2rem;
-  margin: 1.35rem 0 0;
+  gap: 0.15rem;
 }
 .team-interview__name {
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   font-weight: 500;
   letter-spacing: -0.02em;
   color: var(--white);
@@ -4751,8 +4766,7 @@ address { font-style: normal; }
 }
 .team-interview__frame {
   position: relative;
-  width: min(100%, 420px);
-  margin-top: 1.75rem;
+  width: 100%;
   aspect-ratio: 16 / 9;
   background: #000;
 }
@@ -4809,8 +4823,7 @@ address { font-style: normal; }
       "close"
       "map";
   }
-  .team-interview { grid-template-columns: 1fr; gap: 1.75rem; }
-  .team-interview__photo { height: 360px; }
+  .team-interview { grid-template-columns: 1fr; gap: 1.35rem; }
   .team-footprint__photo { position: static; min-height: 0; margin-top: 0; height: auto; }
   .team-footprint__photo img { position: static; height: auto; }
 }
