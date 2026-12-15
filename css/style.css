@@ -1246,7 +1246,7 @@ address { font-style: normal; }
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   gap: 4rem;
-  align-items: start;
+  align-items: stretch;
 }
 
 .locations-contact__title {
@@ -1263,7 +1263,7 @@ address { font-style: normal; }
 }
 
 .locations-contact__map-wrap {
-  margin: 0 0 2rem;
+  margin: 0 0 1.15rem;
 }
 
 .locations-contact__map {
@@ -1275,27 +1275,27 @@ address { font-style: normal; }
 .locations-contact__sites {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: var(--grid-gap);
+  gap: 0.75rem;
 }
 
 .location-card--dark {
-  padding: 1.25rem;
+  padding: 0.85rem 0.9rem;
   border: 1px solid rgba(255, 255, 255, 0.16);
   background: rgba(255, 255, 255, 0.08);
 }
 
 .location-card--dark h3 {
-  font-size: 1.0625rem;
+  font-size: 0.95rem;
   font-weight: 700;
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.2rem;
   color: var(--white);
 }
 
 .location-card--dark p,
 .location-card--dark address {
-  font-size: var(--fs-ui);
+  font-size: 0.8125rem;
   color: rgba(255, 255, 255, 0.72);
-  line-height: 1.6;
+  line-height: 1.4;
 }
 
 .location-card__row {
@@ -1338,7 +1338,7 @@ address { font-style: normal; }
 
 .location-card__area-num {
   font-family: var(--font-primary);
-  font-size: clamp(1.85rem, 2.5vw, 2.25rem);
+  font-size: 1.45rem;
   font-weight: 500;
   letter-spacing: -0.03em;
   color: rgba(255, 255, 255, 0.96);
@@ -1358,8 +1358,22 @@ address { font-style: normal; }
   margin-bottom: 1.5rem;
 }
 
+.locations-contact__form-col {
+  display: flex;
+  flex-direction: column;
+}
+
 .locations-contact__form-col .contact-form {
-  margin-top: 2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-top: 1.5rem;
+  min-height: 0;
+}
+
+.locations-contact__form-col .contact-form textarea {
+  flex: 1 1 auto;
+  min-height: 11rem;
 }
 
 .contact-band__pills {
