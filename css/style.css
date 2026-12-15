@@ -807,6 +807,7 @@ address { font-style: normal; }
 .sector-card:nth-child(2) .sector-card__img { object-position: center center; }
 #sectors .sector-card:nth-child(2) .sector-card__img { object-position: center 38%; }
 .sector-card:nth-child(3) .sector-card__img { object-position: center 30%; }
+#sectors .sector-card:nth-child(3) .sector-card__img { object-position: center center; }
 .sector-card:nth-child(4) .sector-card__img { object-position: center center; }
 .sector-card:hover .sector-card__img { transform: scale(1.06); }
 .sector-card__overlay {
