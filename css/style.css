@@ -4718,9 +4718,9 @@ address { font-style: normal; }
 .team-interview__topic {
   margin: 0 0 0.85rem;
   font-family: var(--font-labels);
-  font-size: 15px;
+  font-size: 20px;
   font-weight: 500;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: #7eb6ef;
 }
