@@ -2067,7 +2067,7 @@ address { font-style: normal; }
   flex: 0 0 min(378px, 32vw);
   width: min(378px, 32vw);
   margin-left: auto;
-  margin-right: -1.75rem;
+  margin-right: 3rem;
   align-self: center;
   display: grid;
   grid-template-columns: 1fr 1fr;
