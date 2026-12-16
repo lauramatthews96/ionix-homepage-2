@@ -3994,31 +3994,28 @@ address { font-style: normal; }
   line-height: 1.45;
 }
 .quality-notes {
-  margin-top: var(--grid-gap);
+  margin-top: clamp(1.5rem, 2.4vw, 2.25rem);
+  padding-top: clamp(1.5rem, 2.4vw, 2.25rem);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--grid-gap);
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 1.25rem 2.5rem;
 }
 .quality-notes p {
   margin: 0;
-  padding: 1.35rem 1.5rem 1.45rem;
-  border: 1px solid var(--surface-glow-border);
-  border-left: 3px solid var(--blue);
-  background: var(--white);
-  box-shadow: var(--surface-glow);
-  color: var(--text);
+  color: rgba(255, 255, 255, 0.78);
   font-size: var(--fs-body);
-  line-height: 1.6;
+  line-height: 1.55;
 }
 .quality-notes strong {
   display: block;
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.4rem;
   font-family: var(--font-labels);
   font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--blue);
+  color: #9ccaf7;
 }
 @media (max-width: 1100px) {
   .approvals-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
