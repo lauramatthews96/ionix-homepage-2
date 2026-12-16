@@ -1787,20 +1787,38 @@ address { font-style: normal; }
     #07111f;
   color: #ffffff;
   padding: 0;
+  overflow: hidden;
 }
 .site-footer__top {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 1.75rem 2.5rem;
-  padding: 3.25rem 0 2.75rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 2.75rem 0;
 }
-.site-footer__brand {
-  display: flex;
-  align-items: center;
-  gap: 1.75rem;
+/* Faint checks behind the top strip, edge to edge, down to the dividing line */
+.site-footer__top::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-position: center top;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  pointer-events: none;
+}
+.site-footer__brand,
+.site-footer__actions {
+  position: relative;
+  z-index: 1;
 }
 .site-footer__logo-link { display: block; flex-shrink: 0; }
 .footer-logo {
@@ -1808,16 +1826,6 @@ address { font-style: normal; }
   height: 60px;
   width: auto;
   filter: brightness(0) invert(1);
-}
-.site-footer__tagline {
-  margin: 0;
-  padding-left: 1.75rem;
-  border-left: 1px solid rgba(255, 255, 255, 0.24);
-  font-size: clamp(1.3rem, 2vw, 1.75rem);
-  font-weight: 500;
-  line-height: 1.2;
-  letter-spacing: -0.015em;
-  color: #ffffff;
 }
 .site-footer__actions {
   display: flex;
@@ -1927,9 +1935,7 @@ address { font-style: normal; }
   .site-footer__contact { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) {
-  .site-footer__top { padding: 2.5rem 0 2.25rem; }
-  .site-footer__brand { flex-direction: column; align-items: flex-start; gap: 1.1rem; }
-  .site-footer__tagline { padding-left: 0; border-left: 0; }
+  .site-footer__top { padding: 2.25rem 0; }
   .site-footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.5rem; }
   .site-footer__sites { grid-template-columns: 1fr; gap: 1.5rem; }
 }
