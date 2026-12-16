@@ -8,16 +8,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261216footer3">
+  <link rel="stylesheet" href="../css/style.css?v=20261216quality1">
   <link rel="icon" href="../images/ionix-logo.png" type="image/png">
 </head>
 <body>
 
-  <section class="home-banner-section product-hero product-hero--quality" id="top">
+  <section class="home-banner-section product-hero product-hero--quality markets-hero quality-hero" id="top">
     <div class="hero__bg"><div class="hero__overlay"></div></div>
-    <div class="hero-grid-lines" aria-hidden="true">
-      <span class="hero-grid-line hero-grid-line--left"></span>
-      <span class="hero-grid-line hero-grid-line--right"></span>
+    <div class="hero-grid-lines hero-grid-lines--loose" aria-hidden="true">
+      <span class="hero-grid-line"></span>
+      <span class="hero-grid-line"></span>
+      <span class="hero-grid-line"></span>
+      <span class="hero-grid-line"></span>
     </div>
 
     <header class="navbar" id="navbar">
@@ -61,7 +63,7 @@
           <div class="home-banner-text-wrap">
             <span class="small-label">Assurance</span>
             <div class="home-banner-title">
-              <h1 class="text-white home-1-h1">Quality you can trace</h1>
+              <h1 class="text-white home-1-h1">Quality you can trace. <em>Proven on every build.</em></h1>
             </div>
             <p class="home-banner-paragraph">Certified systems, three-stage inspection and full traceability on every assembly we ship.</p>
           </div>
@@ -75,19 +77,159 @@
             </a>
           </div>
         </div>
+        <div class="team-hero-stack quality-hero-stack" aria-label="Electrical test, fibre inspection and RF test">
+          <figure>
+            <img src="../images/quality/mk-test-pass-line.jpg" alt="Technician testing a harness on an MK Test station showing PASS" width="1024" height="682">
+            <figcaption>Electrical test</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/fibre/fibre-endface-inspect.jpg" alt="Fibre connector end-face inspection at the workbench" width="1024" height="682">
+            <figcaption>Fibre inspection</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/rf/rf-vna-test-harness.jpg" alt="RF cable assembly under test on a network analyser" width="1024" height="682">
+            <figcaption>RF test</figcaption>
+          </figure>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="product-lead" aria-label="Quality overview">
-    <div class="container product-lead__inner">
-      <p class="product-lead__body">Every build passes a three-stage inspection process and 100% functional test. Automated test equipment verifies continuity, insulation resistance, high-potential and relay energisation. Every finished product traces back to the raw-material manufacturer's certificate of conformance, and every assembly ships with complete test certification.</p>
-      <p class="product-lead__callout">100% functional test before shipment.</p>
+  <section class="product-proof quality-proof" aria-label="Quality at a glance">
+    <div class="container product-proof__grid product-proof__grid--four">
+      <div class="product-proof__item">
+        <span class="product-proof__value">100%</span>
+        <span class="product-proof__label">Functional test</span>
+        <p>Functional test before shipment, on every build.</p>
+      </div>
+      <div class="product-proof__item">
+        <span class="product-proof__value">3-stage</span>
+        <span class="product-proof__label">Inspection</span>
+        <p>Every build passes a three-stage inspection process.</p>
+      </div>
+      <div class="product-proof__item">
+        <span class="product-proof__value">Full</span>
+        <span class="product-proof__label">Traceability</span>
+        <p>Back to the raw-material manufacturer’s certificate of conformance.</p>
+      </div>
+      <div class="product-proof__item">
+        <span class="product-proof__value">EN 9100</span>
+        <span class="product-proof__label">Aerospace</span>
+        <p>EN 9100:2018 aerospace quality management.</p>
+      </div>
     </div>
   </section>
 
-  <!-- Extended certifications component (homepage pattern + missing brochure registrations) -->
-  <section class="certifications section--surface" id="certifications">
+  <section class="markets-detail section--grid-texture quality-process" id="process" aria-label="How every build is proven">
+    <div class="container">
+      <div class="sectors__head">
+        <span class="eyebrow">Every Build</span>
+        <h2 class="section-title">Inspected. Tested. <em>Traced to source.</em></h2>
+      </div>
+      <div class="market-rows">
+        <article class="market-row">
+          <figure class="market-row__media">
+            <img src="../images/quality/mk-test-connect.jpg" alt="Technician connecting a completed harness to an MK Test station showing PASS" width="1024" height="682">
+            <figcaption>Functional test</figcaption>
+          </figure>
+          <div class="market-row__copy">
+            <span class="market-row__index">01 · Every build</span>
+            <h3>Proven before it ships</h3>
+            <p class="market-row__lead">Every build passes a three-stage inspection process and 100% functional test.</p>
+            <dl class="market-row__facts">
+              <div>
+                <dt>Inspect</dt>
+                <dd>Three-stage inspection process on every build</dd>
+              </div>
+              <div>
+                <dt>Test</dt>
+                <dd>Automated test equipment verifies continuity, insulation resistance, high-potential and relay energisation</dd>
+              </div>
+              <div>
+                <dt>Trace</dt>
+                <dd>Every finished product traces back to the raw-material manufacturer’s certificate of conformance</dd>
+              </div>
+              <div>
+                <dt>Certify</dt>
+                <dd>Every assembly ships with complete test certification</dd>
+              </div>
+            </dl>
+            <div class="market-row__links">
+              <a href="#certifications" class="btn btn--primary">View Certifications</a>
+              <a href="#test-regime" class="market-row__link">See the test regime</a>
+            </div>
+          </div>
+        </article>
+        <article class="market-row">
+          <figure class="market-row__media">
+            <img src="../images/quality/mk-test-pass-close.jpg" alt="MK Test station showing PASS for continuity, resistance, isolation, hi-pot and functional checks" width="1024" height="682">
+            <figcaption>MK Test Systems</figcaption>
+          </figure>
+          <div class="market-row__copy">
+            <span class="market-row__index">02 · MK Test Systems</span>
+            <h3>Automatic electrical test</h3>
+            <p class="market-row__lead">MK Test equipment checks completed wiring harnesses and electrical assemblies for faults.</p>
+            <dl class="market-row__facts">
+              <div>
+                <dt>What it checks</dt>
+                <dd>Continuity, resistance, short circuits and insulation resistance, depending on the model</dd>
+              </div>
+              <div>
+                <dt>On the floor</dt>
+                <dd>A bank of MK testers alongside Adaptronic, Cirris and Ditmco stations</dd>
+              </div>
+              <div>
+                <dt>The result</dt>
+                <dd>Every build can be electrically proven before it ships</dd>
+              </div>
+            </dl>
+            <div class="market-row__links">
+              <a href="#contact" class="btn btn--primary">Request Consultation</a>
+              <a href="../cable-harnesses/" class="market-row__link">View Cable Harnesses</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Test regime -->
+  <section class="markets-also quality-test" id="test-regime" aria-label="Test regime">
+    <div class="markets-also__bg" aria-hidden="true"></div>
+    <div class="markets-also__overlay" aria-hidden="true"></div>
+    <div class="container markets-also__inner">
+      <div class="markets-also__copy">
+        <span class="eyebrow eyebrow--light">Test Regime</span>
+        <h2 class="section-title">Tested in-house, on every build.</h2>
+        <p>100% functional test of every harness and cordset before shipment.</p>
+      </div>
+      <ul class="markets-also__grid">
+        <li>
+          <span class="markets-also__index">01</span>
+          <h3>Electrical ATE</h3>
+          <p>MK Tester (×10), Adaptronic, Cirris, Ditmco</p>
+        </li>
+        <li>
+          <span class="markets-also__index">02</span>
+          <h3>Power</h3>
+          <p>Calibrated pull-off testing</p>
+        </li>
+        <li>
+          <span class="markets-also__index">03</span>
+          <h3>Fibre</h3>
+          <p>Interferometer end-face geometry; insertion and return loss</p>
+        </li>
+        <li>
+          <span class="markets-also__index">04</span>
+          <h3>RF</h3>
+          <p>Automated phase-matching and insertion loss</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Certifications: approvals at a glance, then the documents -->
+  <section class="certifications section--grid-texture quality-certs" id="certifications">
     <div class="container">
       <header class="certifications__header">
         <div class="certifications__intro">
@@ -100,15 +242,51 @@
         </div>
       </header>
 
-      <div class="quality-marks" aria-label="Approval marks">
-        <img src="../images/certs/EN-9100-mark.jpg" alt="EN 9100 certified">
-        <img src="../images/certs/ISO-9001-2015.jpg" alt="ISO 9001:2015 certified">
-        <img src="../images/certs/IPC-WHMA-A-620.png" alt="IPC/WHMA-A-620">
-        <img src="../images/certs/Cyber-Essentials-mark.png" alt="Cyber Essentials">
-        <img src="../images/certs/JOSCAR.png" alt="JOSCAR registered">
-        <img src="../images/certs/VDE.svg" alt="VDE Approved Place of Manufacture">
-      </div>
+      <ul class="approvals-grid" aria-label="Approvals at a glance">
+        <li class="approval-tile">
+          <span class="approval-tile__mark"><img src="../images/certs/EN-9100-mark.jpg" alt="EN 9100 mark"></span>
+          <h3>EN 9100:2018</h3>
+          <p>Aerospace quality management</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark"><img src="../images/certs/ISO-9001-2015.jpg" alt="ISO 9001:2015 mark"></span>
+          <h3>ISO 9001:2015</h3>
+          <p>Quality management</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark approval-tile__mark--text" aria-hidden="true">ISO 14001</span>
+          <h3>ISO 14001:2015</h3>
+          <p>Environmental management</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark"><img src="../images/certs/Cyber-Essentials-mark.png" alt="Cyber Essentials mark"></span>
+          <h3>Cyber Essentials</h3>
+          <p>Information security</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark"><img src="../images/certs/IPC-WHMA-A-620.png" alt="IPC/WHMA-A-620 mark"></span>
+          <h3>IPC/WHMA-A-620</h3>
+          <p>Cable &amp; harness workmanship (operators certified)</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark"><img src="../images/certs/JOSCAR.png" alt="JOSCAR mark"></span>
+          <h3>JOSCAR</h3>
+          <p>Registered, defence supply chain</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark approval-tile__mark--text" aria-hidden="true">VG 96927</span>
+          <h3>VG 96927</h3>
+          <p>German defence cable-assembly standard · Ionix Systems OÜ, Estonia</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark"><img src="../images/certs/VDE.svg" alt="VDE mark"></span>
+          <h3>VDE</h3>
+          <p>Approved Place of Manufacture · Ionix Systems OÜ, Estonia · 2025</p>
+        </li>
+      </ul>
 
+      <div class="cert-docs">
+        <h3 class="cert-docs__title">Certificates &amp; documents</h3>
       <div class="cert-tabs" role="tablist" aria-label="Certification categories">
         <button class="cert-tabs__btn is-active" type="button" role="tab" aria-selected="true" aria-controls="panel-uk" id="tab-uk" data-panel="panel-uk">UK</button>
         <button class="cert-tabs__btn" type="button" role="tab" aria-selected="false" aria-controls="panel-estonia" id="tab-estonia" data-panel="panel-estonia">Estonia</button>
@@ -120,15 +298,6 @@
       <div class="cert-panels">
         <div class="cert-panel is-active" role="tabpanel" id="panel-uk" aria-labelledby="tab-uk">
           <div class="cert-grid">
-            <article class="cert-card">
-              <a href="../downloads/certificates/Covid-19-Safety-Statement.pdf" target="_blank" rel="noopener noreferrer" class="cert-card__link">
-                <div class="cert-card__preview"><img src="../images/certs/Covid-19-Safety-Statement.jpg?v=20261215certs" alt="Covid-19 Safety Statement document preview"></div>
-                <div class="cert-card__info">
-                  <h3 class="cert-card__title">Covid-19 Safety Statement</h3>
-                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
-                </div>
-              </a>
-            </article>
             <article class="cert-card">
               <a href="../downloads/certificates/ISO-9100-2015-EN-9100-2018.pdf" target="_blank" rel="noopener noreferrer" class="cert-card__link">
                 <div class="cert-card__preview"><img src="../images/certs/ISO-9100-2015-EN-9100-2018.jpg?v=20261215certs" alt="EN 9100:2018 certificate preview"></div>
@@ -177,6 +346,15 @@
                 </div>
               </div>
             </article>
+            <article class="cert-card">
+              <a href="../downloads/certificates/Covid-19-Safety-Statement.pdf" target="_blank" rel="noopener noreferrer" class="cert-card__link">
+                <div class="cert-card__preview"><img src="../images/certs/Covid-19-Safety-Statement.jpg?v=20261215certs" alt="Covid-19 Safety Statement document preview"></div>
+                <div class="cert-card__info">
+                  <h3 class="cert-card__title">Covid-19 Safety Statement</h3>
+                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
+                </div>
+              </a>
+            </article>
           </div>
         </div>
 
@@ -213,7 +391,7 @@
             </article>
             <article class="cert-card cert-card--static">
               <div class="cert-card__link">
-                <div class="cert-card__preview"><img src="../images/certs/EN-9100-mark.jpg" alt="VG 96927 registration mark placeholder"></div>
+                <div class="cert-card__preview"><span class="cert-card__mark">VG 96927</span></div>
                 <div class="cert-card__info">
                   <h3 class="cert-card__title">VG 96927</h3>
                   <span class="cert-card__desc">German defence cable-assembly standard · Ionix Systems OÜ, Estonia</span>
@@ -319,7 +497,7 @@
             </article>
             <article class="cert-card cert-card--static">
               <div class="cert-card__link">
-                <div class="cert-card__preview"><img src="../images/certs/EN-9100-mark.jpg" alt="VG 96927"></div>
+                <div class="cert-card__preview"><span class="cert-card__mark">VG 96927</span></div>
                 <div class="cert-card__info">
                   <h3 class="cert-card__title">VG 96927</h3>
                   <span class="cert-card__desc">German defence cable-assembly standard · Ionix Systems OÜ, Estonia</span>
@@ -329,111 +507,11 @@
           </div>
         </div>
       </div>
-
-      <!-- Brochure registrations summary table -->
-      <div class="equipment-card product-spec-card" style="margin-top: 3rem;">
-        <div class="equipment-card__body product-spec-card__body">
-          <dl class="product-spec-table">
-            <div class="product-spec-row">
-              <dt>EN 9100:2018</dt>
-              <dd>Aerospace quality management</dd>
-            </div>
-            <div class="product-spec-row">
-              <dt>ISO 9001:2015</dt>
-              <dd>Quality management</dd>
-            </div>
-            <div class="product-spec-row">
-              <dt>ISO 14001:2015</dt>
-              <dd>Environmental management</dd>
-            </div>
-            <div class="product-spec-row">
-              <dt>Cyber Essentials</dt>
-              <dd>Information security</dd>
-            </div>
-            <div class="product-spec-row">
-              <dt>IPC/WHMA-A-620</dt>
-              <dd>Cable &amp; harness workmanship (operators certified)</dd>
-            </div>
-            <div class="product-spec-row">
-              <dt>JOSCAR</dt>
-              <dd>Registered, defence supply chain</dd>
-            </div>
-            <div class="product-spec-row">
-              <dt>VG 96927</dt>
-              <dd>German defence cable-assembly standard · Ionix Systems OÜ, Estonia</dd>
-            </div>
-            <div class="product-spec-row">
-              <dt>VDE</dt>
-              <dd>Approved Place of Manufacture · Ionix Systems OÜ, Estonia · 2025</dd>
-            </div>
-          </dl>
-        </div>
       </div>
 
       <div class="quality-notes">
-        <p>Naval &amp; marine work in accordance with DEF STAN 05-97 and DEFCON 659.</p>
-        <p>QAP09.0 Supplier QA Manual — our published quality requirements for suppliers (a requirements document, not a certification).</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Test regime -->
-  <section class="product-specs section--grid-texture" id="test-regime">
-    <div class="container">
-      <div class="section-head-row">
-        <div>
-          <span class="eyebrow">Technical Detail · Sheet 09·T</span>
-          <h2 class="section-title">Test regime</h2>
-        </div>
-        <a href="#contact" class="btn btn--primary">Request Consultation</a>
-      </div>
-
-      <div class="equipment-card product-spec-card">
-        <div class="equipment-card__body product-spec-card__body">
-          <dl class="product-spec-table">
-            <div class="product-spec-row">
-              <dt>Electrical ATE</dt>
-              <dd>MK Tester (×10), Adaptronic, Cirris, Ditmco</dd>
-            </div>
-            <div class="product-spec-row">
-              <dt>Power</dt>
-              <dd>Calibrated pull-off testing</dd>
-            </div>
-            <div class="product-spec-row">
-              <dt>Fibre</dt>
-              <dd>Interferometer end-face geometry; insertion and return loss</dd>
-            </div>
-            <div class="product-spec-row">
-              <dt>RF</dt>
-              <dd>Automated phase-matching and insertion loss</dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-
-      <div class="product-split__grid" style="margin-top: 2.75rem;">
-        <div class="product-split__copy">
-          <span class="eyebrow">MK Test Systems</span>
-          <h2 class="section-title">Innovative automatic electrical test systems</h2>
-          <p>MK Test equipment checks completed wiring harnesses and electrical assemblies for faults. It does not manufacture the cables — it verifies continuity, resistance, short circuits and insulation resistance, depending on the model.</p>
-          <p>Ionix runs a bank of MK testers on the floor alongside Adaptronic, Cirris and Ditmco stations, so every build can be electrically proven before it ships.</p>
-        </div>
-        <figure class="product-split__visual">
-          <img src="../images/quality/mk-test-pass-branded.jpg" alt="MK Test station with the Ionix Systems An Amphenol Company logo, showing PASS for continuity, resistance, isolation, hi-pot and functional checks">
-        </figure>
-      </div>
-
-      <div class="product-process__grid" style="margin-top: 2.5rem;">
-        <figure class="product-process__item equipment-card">
-          <div class="equipment-card__visual">
-            <img src="../images/quality/mk-test-pass-branded.jpg" alt="Technician at an Ionix-branded MK Test station verifying a completed harness">
-          </div>
-        </figure>
-        <figure class="product-process__item equipment-card">
-          <div class="equipment-card__visual">
-            <img src="../images/quality/mk-test-pass-line.jpg" alt="MK Test systems line verifying harnesses with PASS indicated on screen">
-          </div>
-        </figure>
+        <p><strong>Naval &amp; marine</strong>Work in accordance with DEF STAN 05-97 and DEFCON 659.</p>
+        <p><strong>Suppliers</strong>QAP09.0 Supplier QA Manual — our published quality requirements for suppliers (a requirements document, not a certification).</p>
       </div>
     </div>
   </section>
