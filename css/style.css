@@ -640,11 +640,13 @@ address { font-style: normal; }
   .product-hero--partners .home-banner-title-wrap,
   .product-hero--about .home-banner-title-wrap { margin-left: 0; }
   .product-hero--harness .banner-content-wrapper,
-  .product-hero--rf .banner-content-wrapper {
+  .product-hero--rf .banner-content-wrapper,
+  .product-hero--fibre .banner-content-wrapper {
     max-width: none;
   }
   .product-hero--harness .home-banner-title-wrap,
-  .product-hero--rf .home-banner-title-wrap {
+  .product-hero--rf .home-banner-title-wrap,
+  .product-hero--fibre .home-banner-title-wrap {
     margin: 0;
     max-width: none;
     flex: 1 1 auto;
@@ -1992,18 +1994,21 @@ address { font-style: normal; }
 
 /* Product heroes with side media: title stays on the left, media on the right */
 .product-hero--harness .banner-content-wrapper,
-.product-hero--rf .banner-content-wrapper {
+.product-hero--rf .banner-content-wrapper,
+.product-hero--fibre .banner-content-wrapper {
   justify-content: space-between;
   gap: clamp(2rem, 4.5vw, 3.75rem);
 }
 .product-hero--harness .home-banner-title-wrap,
-.product-hero--rf .home-banner-title-wrap {
+.product-hero--rf .home-banner-title-wrap,
+.product-hero--fibre .home-banner-title-wrap {
   margin: 0;
   flex: 0 1 640px;
   max-width: min(640px, 100%);
 }
 .product-hero--harness .hero__overlay,
-.product-hero--rf .hero__overlay {
+.product-hero--rf .hero__overlay,
+.product-hero--fibre .hero__overlay {
   background: linear-gradient(
     105deg,
     rgba(0, 38, 77, 0.78) 0%,
@@ -2229,17 +2234,6 @@ address { font-style: normal; }
 }
 @media (max-width: 1100px) {
   .hero-grid-lines--scatter { --hero-line-span: min(360px, 42vw); }
-}
-/* Fibre: the film card stops short of the right edge on wide screens, so its two lines follow the card */
-@media (min-width: 769px) {
-  .product-hero--fibre .hero-grid-lines--scatter .hero-grid-line:nth-child(2) {
-    right: auto;
-    left: calc(min(100% - var(--grid-line-container), var(--grid-line-container) + 1254px) - var(--hero-line-span) * 0.7);
-  }
-  .product-hero--fibre .hero-grid-lines--scatter .hero-grid-line:nth-child(3) {
-    right: auto;
-    left: calc(min(100% - var(--grid-line-container), var(--grid-line-container) + 1254px) - var(--hero-line-span) * 0.17);
-  }
 }
 /* Phones: the picture sits centred above the text, so one line runs behind it and one behind the text */
 @media (max-width: 768px) {
@@ -4890,7 +4884,8 @@ address { font-style: normal; }
   .contact-steps__grid { grid-template-columns: 1fr; }
   .product-hero { padding-top: calc(140px + var(--brochure-offset, 0px)); padding-bottom: 90px; }
   .product-hero--harness .banner-content-wrapper,
-  .product-hero--rf .banner-content-wrapper {
+  .product-hero--rf .banner-content-wrapper,
+  .product-hero--fibre .banner-content-wrapper {
     gap: 1.75rem;
   }
   .hero-video-card,
@@ -6049,21 +6044,27 @@ address { font-style: normal; }
 }
 
 #constructions,
+#capabilities,
 #sites,
-.harness-photos {
+.harness-photos,
+.fibre-photos {
   padding: clamp(2.25rem, 3.6vw, 3.15rem) 0;
 }
 #constructions .product-range__intro,
+#capabilities .product-range__intro,
 #sites .product-range__intro,
-.harness-photos .product-range__intro {
+.harness-photos .product-range__intro,
+.fibre-photos .product-range__intro {
   margin-bottom: 1.5rem;
 }
 .product-range__grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-#constructions .product-range__card {
+#constructions .product-range__card,
+#capabilities .product-range__card {
   padding: 0 0 1.25rem;
   border-top: 3px solid var(--blue);
 }
-#constructions .product-range__index {
+#constructions .product-range__index,
+#capabilities .product-range__index {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -6077,15 +6078,19 @@ address { font-style: normal; }
   letter-spacing: 0.08em;
 }
 #constructions .product-range__card h3,
-#constructions .product-range__card p {
+#constructions .product-range__card p,
+#capabilities .product-range__card h3,
+#capabilities .product-range__card p {
   margin-left: 1.15rem;
   margin-right: 1.15rem;
 }
-#constructions .product-range__card h3 {
+#constructions .product-range__card h3,
+#capabilities .product-range__card h3 {
   font-size: 1.28rem;
   margin-bottom: 0.55rem;
 }
-#constructions .product-range__card p { margin-bottom: 1rem; }
+#constructions .product-range__card p,
+#capabilities .product-range__card p { margin-bottom: 1rem; }
 
 .harness-photos__grid {
   display: grid;
@@ -6118,11 +6123,106 @@ address { font-style: normal; }
   color: var(--text-muted);
 }
 
+/* Fibre page: three brochure pictures in the hero, whole-frame pictures below */
+.product-hero--fibre .fibre-hero-stack figure:nth-child(1) img {
+  object-fit: contain;
+  object-position: center;
+  background: #05080d;
+}
+.product-hero--fibre .fibre-hero-stack figure:nth-child(2) img { object-position: center 58%; }
+.product-hero--fibre .fibre-hero-stack figure:nth-child(3) img { object-position: center 42%; }
+.product-lead--split .product-lead__shot:has(img[src*="circular-connectors"]) {
+  background: #05080d;
+}
+.product-lead--split .product-lead__shot:has(img[src*="circular-connectors"]) img {
+  background: #05080d;
+}
+@media (min-width: 769px) {
+  .product-hero--fibre .hero-grid-lines--scatter .hero-grid-line:nth-child(2) {
+    right: calc(var(--grid-line-container) + 3rem + min(404px, 34.2vw) * 0.7);
+  }
+  .product-hero--fibre .hero-grid-lines--scatter .hero-grid-line:nth-child(3) {
+    right: calc(var(--grid-line-container) + 3rem + min(404px, 34.2vw) * 0.17);
+  }
+}
+@media (max-width: 1100px) {
+  .product-hero--fibre .fibre-hero-stack { margin-top: 0; }
+}
+@media (max-width: 768px) {
+  .product-hero--fibre .fibre-hero-stack {
+    order: -1;
+    width: min(364px, 100%);
+    margin: 0 auto 0.75rem;
+  }
+}
+
+.fibre-photos__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--grid-gap);
+}
+.fibre-photos figure {
+  margin: 0;
+  background: var(--white);
+  border: 1px solid var(--surface-glow-border);
+  box-shadow: var(--surface-glow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 3 / 2;
+}
+.fibre-photos figure:has(img[src*="circular-connectors"]) { background: #05080d; }
+.fibre-photos img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+.product-test-band__shot:has(img[src*="images/fibre/"]) {
+  aspect-ratio: auto;
+  overflow: hidden;
+  background: transparent;
+}
+.product-test-band__shot:has(img[src*="images/fibre/"]) img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+}
+.fibre-related .equipment-card__visual,
+.fibre-related .equipment-card__visual:has(img[src*="photoshoot"]) {
+  aspect-ratio: 16 / 10;
+  background: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.fibre-related .equipment-card__visual img,
+.fibre-related .equipment-card__visual:has(img[src*="photoshoot"]) img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
 @media (max-width: 1100px) {
   .product-range__grid--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .harness-photos__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .harness-photos__grid,
+  .fibre-photos__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
   .product-range__grid--four,
-  .harness-photos__grid { grid-template-columns: 1fr; }
+  .harness-photos__grid,
+  .fibre-photos__grid { grid-template-columns: 1fr; }
+}
+
+/* Column layout on phones: the 640px flex basis is a height there, so it leaves a gap under the buttons */
+@media (max-width: 768px) {
+  .product-hero--harness .home-banner-title-wrap,
+  .product-hero--rf .home-banner-title-wrap,
+  .product-hero--fibre .home-banner-title-wrap {
+    flex: 1 1 auto;
+  }
 }

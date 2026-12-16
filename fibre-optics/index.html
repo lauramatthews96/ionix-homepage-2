@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261216nopiccap">
+  <link rel="stylesheet" href="../css/style.css?v=20261216fibre">
   <link rel="icon" href="../images/ionix-logo.png" type="image/png">
 </head>
 <body>
@@ -78,26 +78,31 @@
             </a>
           </div>
         </div>
-        <div class="hero-video-card" data-vimeo-id="1255316349">
-          <img
-            class="hero-video-card__poster"
-            src="../images/fibre/insertion-loss-test.jpg"
-            alt="Ionix manufacturing. Watch the facility film">
-          <button type="button" class="hero-video-card__play" aria-label="Play Ionix manufacturing video">
-            <span class="hero-video-card__play-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg>
-            </span>
-          </button>
-          <div class="hero-video-card__frame" hidden></div>
+        <div class="team-hero-stack fibre-hero-stack" aria-label="Fibre connectors, polishing and insertion-loss test">
+          <figure>
+            <img src="../images/fibre/circular-connectors.png" alt="Ruggedised circular fibre optic connectors">
+          </figure>
+          <figure>
+            <img src="../images/fibre/end-face-polishing.jpg" alt="Connector end-face polishing in the fibre optic cell">
+          </figure>
+          <figure>
+            <img src="../images/fibre/insertion-loss-test.jpg" alt="Optical laser source and power meter for insertion-loss testing">
+          </figure>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="product-lead" aria-label="Fibre overview">
-    <div class="container product-lead__inner">
-      <p class="product-lead__body">A dedicated fibre optics laboratory and cleanroom support advanced processing and test. Hybrid assemblies combine fibre and copper in a single interconnect, and every fibre assembly passes three-stage inspection with 100% test certification. Working with Amphenol Fibre Systems International, we offer a European fibre design service with short turnaround.</p>
-      <p class="product-lead__callout">Up to 72 channels in a single MT connector, in the footprint of a single-channel connector.</p>
+  <section class="product-lead product-lead--split section--grid-texture" aria-label="Fibre overview">
+    <div class="product-lead__layout">
+      <div class="product-lead__copy">
+        <span class="product-lead__eyebrow">In-house fibre</span>
+        <h2 class="product-lead__heading">Up to 72 channels in a single MT connector, in the footprint of a single-channel connector.</h2>
+        <p class="product-lead__body">A dedicated fibre optics laboratory and cleanroom support advanced processing and test. Hybrid assemblies combine fibre and copper in a single interconnect, and every fibre assembly passes three-stage inspection with 100% test certification. Working with Amphenol Fibre Systems International, we offer a European fibre design service with short turnaround.</p>
+      </div>
+      <figure class="product-lead__shot">
+        <img src="../images/fibre/circular-connectors.png" alt="Ruggedised circular fibre optic connectors">
+      </figure>
     </div>
   </section>
 
@@ -106,61 +111,77 @@
       <div class="product-proof__item">
         <span class="product-proof__value">72</span>
         <span class="product-proof__label">Channels in a single MT</span>
-        <p>High-density MT capacity in the footprint of a single-channel connector.</p>
+        <p>Up to 72 channels in a single MT connector, in the footprint of a single-channel connector.</p>
       </div>
       <div class="product-proof__item">
         <span class="product-proof__value">100%</span>
         <span class="product-proof__label">Test certification</span>
-        <p>Every fibre assembly passes three-stage inspection with full test certification.</p>
+        <p>Every fibre assembly passes three-stage inspection with 100% test certification.</p>
       </div>
       <div class="product-proof__item">
         <span class="product-proof__value">Hybrid</span>
         <span class="product-proof__label">Fibre and copper</span>
-        <p>Combined in a single interconnect, designed, built and tested in-house.</p>
+        <p>Hybrid assemblies combine fibre and copper in a single interconnect.</p>
       </div>
       <div class="product-proof__item">
         <span class="product-proof__value">AFSI</span>
         <span class="product-proof__label">European design service</span>
-        <p>Short-turnaround fibre design support with Amphenol Fibre Systems International.</p>
+        <p>European fibre design service with Amphenol Fibre Systems International, with short turnaround.</p>
       </div>
     </div>
   </section>
 
-  <section class="construct-types construct-types--collage section--grid-texture" id="capabilities">
+  <section class="product-range section--grid-texture" id="capabilities">
     <div class="container">
-      <header class="construct-types__intro construct-types__intro--compact">
-        <div class="construct-types__intro-copy">
-          <span class="eyebrow">In-House Fibre Capability</span>
-          <h2 class="section-title">Laboratory, cleanroom and hybrid interconnect.</h2>
-        </div>
-        <a href="#contact" class="btn btn--primary">Discuss Fibre Build</a>
+      <header class="product-range__intro">
+        <span class="eyebrow">In-House Fibre Capability</span>
+        <h2 class="section-title">Laboratory, cleanroom and hybrid interconnect. <em>Designed, built and tested in-house.</em></h2>
       </header>
+      <div class="product-range__grid product-range__grid--four">
+        <article class="product-range__card">
+          <span class="product-range__index">01</span>
+          <h3>Fibre laboratory</h3>
+          <p>A dedicated fibre optics laboratory and cleanroom support advanced processing and test.</p>
+          <span class="product-range__fact">Laboratory and cleanroom</span>
+        </article>
+        <article class="product-range__card">
+          <span class="product-range__index">02</span>
+          <h3>Hybrid assemblies</h3>
+          <p>Hybrid assemblies combine fibre and copper in a single interconnect.</p>
+          <span class="product-range__fact">Fibre and copper</span>
+        </article>
+        <article class="product-range__card">
+          <span class="product-range__index">03</span>
+          <h3>Three-stage inspection</h3>
+          <p>Every fibre assembly passes three-stage inspection with 100% test certification.</p>
+          <span class="product-range__fact">100% test certification</span>
+        </article>
+        <article class="product-range__card">
+          <span class="product-range__index">04</span>
+          <h3>Design service</h3>
+          <p>Working with Amphenol Fibre Systems International, we offer a European fibre design service with short turnaround.</p>
+          <span class="product-range__fact">Short turnaround</span>
+        </article>
+      </div>
+    </div>
+  </section>
 
-      <div class="construct-collage construct-collage--clear construct-collage--three" aria-label="Fibre optic capabilities">
-        <article class="construct-collage__item construct-collage__item--feature">
-          <img src="../images/fibre/end-face-polishing.jpg" alt="Connector end-face polishing in the fibre optic cell">
-          <div class="construct-collage__meta">
-            <span class="construct-collage__num">01</span>
-            <h3>Fibre laboratory</h3>
-            <p>Dedicated lab and cleanroom for advanced processing and test.</p>
-          </div>
-        </article>
-        <article class="construct-collage__item construct-collage__item--wide">
+  <section class="fibre-photos section--grid-texture" aria-label="Fibre pictures">
+    <div class="container">
+      <header class="product-range__intro">
+        <span class="eyebrow">In the Fibre Cell</span>
+        <h2 class="section-title">Connectors, polishing and test. <em>100% test certification.</em></h2>
+      </header>
+      <div class="fibre-photos__grid">
+        <figure>
           <img src="../images/fibre/circular-connectors.png" alt="Ruggedised circular fibre optic connectors">
-          <div class="construct-collage__meta">
-            <span class="construct-collage__num">02</span>
-            <h3>Hybrid assemblies</h3>
-            <p>Fibre and copper in a single interconnect.</p>
-          </div>
-        </article>
-        <article class="construct-collage__item">
+        </figure>
+        <figure>
+          <img src="../images/fibre/end-face-polishing.jpg" alt="Fibre optic connector polishing machine in the Ionix fibre optic cell">
+        </figure>
+        <figure>
           <img src="../images/fibre/insertion-loss-test.jpg" alt="Optical laser source and optical power meter connected by fibre patch leads">
-          <div class="construct-collage__meta">
-            <span class="construct-collage__num">03</span>
-            <h3>Three-stage inspection</h3>
-            <p>100% test certification on every build.</p>
-          </div>
-        </article>
+        </figure>
       </div>
     </div>
   </section>
@@ -208,7 +229,7 @@
               </div>
               <div class="product-spec-row">
                 <dt>Fibre test</dt>
-                <dd>Interferometer end-face geometry · end-face and finish inspection · insertion and return loss</dd>
+                <dd>Interferometer end-face geometry, end-face and finish inspection, insertion and return loss</dd>
               </div>
               <div class="product-spec-row">
                 <dt>Inspection</dt>
@@ -234,39 +255,35 @@
   </section>
 
   <section class="product-test-band" id="verification" aria-label="Fibre verification">
-    <div class="product-test-band__bg" style="background-image: url('../images/markets/fighter-jets-natural.jpg');" aria-hidden="true"></div>
+    <div class="product-test-band__bg" style="background-image: url('../images/fibre/end-face-polishing.jpg');" aria-hidden="true"></div>
     <div class="product-test-band__overlay" aria-hidden="true"></div>
     <div class="product-test-band__check" aria-hidden="true"></div>
     <div class="container product-test-band__inner">
       <div class="product-test-band__copy">
         <span class="eyebrow eyebrow--light">Verification</span>
         <h2 class="section-title product-test-band__title">Three-stage inspection. <em>100% test certification.</em></h2>
-        <p>Every fibre assembly is processed through the dedicated fibre cell, from end-face geometry and finish inspection through insertion and return loss.</p>
-        <p>That keeps optical performance accountable before shipment, with full test certification on every build.</p>
-        <a href="#contact" class="primary-button">Talk to Engineering</a>
+        <p>Every fibre assembly passes three-stage inspection with 100% test certification. Fibre test covers interferometer end-face geometry, end-face and finish inspection, and insertion and return loss.</p>
+        <a href="../quality/#test-regime" class="primary-button">View Test Regime</a>
       </div>
       <div class="product-test-band__gallery">
         <figure class="product-test-band__shot">
           <img src="../images/fibre/end-face-polishing.jpg" alt="Fibre optic connector polishing machine in the Ionix fibre optic cell">
-          <figcaption>Connector end-face polishing in the fibre optic cell</figcaption>
         </figure>
         <figure class="product-test-band__shot">
           <img src="../images/fibre/insertion-loss-test.jpg" alt="Optical laser source and optical power meter connected by fibre patch leads">
-          <figcaption>Optical laser source and power meter for insertion-loss testing</figcaption>
         </figure>
       </div>
     </div>
   </section>
 
-  <!-- Where it is built: site facts from the capability brochure -->
-  <section class="product-range product-built section--grid-texture" id="sites" aria-label="Where it is built">
+  <section class="product-range product-built product-built--rf section--grid-texture" id="sites" aria-label="Where it is built">
     <div class="container">
       <header class="product-range__intro">
         <span class="eyebrow">Where It Is Built</span>
         <h2 class="section-title">Engineered in the UK. <em>Fibre optic and RF cells in Estonia.</em></h2>
         <p>We engineer and industrialise in the UK and manufacture at volume in Estonia and India. The Kuressaare plant houses the fibre optic and RF cells.</p>
       </header>
-      <div class="product-range__grid product-range__grid--three">
+      <div class="product-range__grid product-range__grid--four">
         <article class="product-range__card">
           <span class="product-range__index">UK · HQ</span>
           <h3>Warrington</h3>
@@ -275,19 +292,23 @@
         <article class="product-range__card">
           <span class="product-range__index">Estonia</span>
           <h3>Kuressaare</h3>
-          <p>Fibre optic and RF cells. Volume manufacturing for commercial aerospace and defence. 6,100 m².</p>
+          <p>Volume manufacturing for commercial aerospace and defence; fibre optic and RF cells. 6,100 m².</p>
         </article>
         <article class="product-range__card">
-          <span class="product-range__index">Approvals</span>
-          <h3>Ionix Systems OÜ, Estonia</h3>
-          <p>VDE Approved Place of Manufacture, 2025. VG 96927, the German defence cable-assembly standard.</p>
-          <a href="../quality/#certifications" class="product-range__link">View all certificates <span aria-hidden="true">→</span></a>
+          <span class="product-range__index">Estonia</span>
+          <h3>Tallinn</h3>
+          <p>Volume manufacturing for defence; +5,000 m² available. 1,200 m².</p>
+        </article>
+        <article class="product-range__card">
+          <span class="product-range__index">India</span>
+          <h3>Bangalore</h3>
+          <p>Volume manufacturing for commercial aerospace. 1,727 m².</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="product-related section--grid-texture" aria-label="Related capabilities">
+  <section class="product-related fibre-related section--grid-texture" aria-label="Related capabilities">
     <div class="container">
       <div class="section-head-row">
         <div>
@@ -298,7 +319,7 @@
       <div class="equipment-grid">
         <article class="equipment-card">
           <div class="equipment-card__visual">
-            <img src="../images/real/harness-loom.jpg" alt="Open-loom cable harness assembly">
+            <img src="../images/photoshoot/DSC00113.jpg" alt="Finished cable harnesses with circular connectors">
           </div>
           <div class="equipment-card__body">
             <div class="equipment-card__tags"><span class="tag">Cable Harnesses</span></div>
@@ -311,12 +332,12 @@
         </article>
         <article class="equipment-card">
           <div class="equipment-card__visual">
-            <img src="../images/rf/rf-formed-detail.jpg" alt="Precision-formed semi-rigid RF assemblies">
+            <img src="../images/rf/semi-rigid-assemblies.png" alt="Precision-formed semi-rigid RF assemblies">
           </div>
           <div class="equipment-card__body">
             <div class="equipment-card__tags"><span class="tag">Radio Frequency</span></div>
             <h3>RF Assemblies</h3>
-            <p>Ruggedised RF assemblies: low-loss, phase-matched, wide-band, semi-rigid and high-power.</p>
+            <p>Ruggedised RF assemblies, designed, built and tested in-house: low-loss, phase-matched, wide-band, semi-rigid and high-power.</p>
             <a href="../rf-assemblies/" class="equipment-card__arrow" aria-label="View RF Assemblies">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
@@ -454,6 +475,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=20261216nopiccap"></script>
+  <script src="../js/main.js?v=20261216fibre"></script>
 </body>
 </html>
