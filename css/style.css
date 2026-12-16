@@ -6125,8 +6125,8 @@ address { font-style: normal; }
 
 /* Fibre page: three brochure pictures in the hero, whole-frame pictures below */
 .product-hero--fibre .fibre-hero-stack figure:nth-child(1) img { object-position: 62% 48%; }
-.product-hero--fibre .fibre-hero-stack figure:nth-child(2) img { object-position: center 58%; }
-.product-hero--fibre .fibre-hero-stack figure:nth-child(3) img { object-position: center 42%; }
+.product-hero--fibre .fibre-hero-stack figure:nth-child(2) img { object-position: center 62%; }
+.product-hero--fibre .fibre-hero-stack figure:nth-child(3) img { object-position: 42% 48%; }
 .product-lead--split .product-lead__shot:has(img[src*="circular-connectors"]) {
   background: #05080d;
 }
@@ -6200,8 +6200,20 @@ address { font-style: normal; }
   object-fit: cover;
   object-position: center;
 }
-.fibre-related .equipment-card__visual:has(img[src*="DSC00113"]) img {
-  object-position: center 48%;
+.fibre-related .equipment-card__visual:has(img[src*="DSC09874"]) img {
+  object-position: center 58%;
+}
+.product-related .equipment-card__visual:has(img[src*="DSC09874"]),
+.product-related .equipment-card__visual:has(img[src*="rf-connector-assemble"]) {
+  aspect-ratio: 2.35 / 1;
+  background: #07111f;
+}
+.product-related .equipment-card__visual:has(img[src*="DSC09874"]) img,
+.product-related .equipment-card__visual:has(img[src*="rf-connector-assemble"]) img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 @media (max-width: 1100px) {
