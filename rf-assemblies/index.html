@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261216rfoverview">
+  <link rel="stylesheet" href="../css/style.css?v=20261216rfboxes">
   <link rel="icon" href="../images/ionix-logo.png" type="image/png">
 </head>
 <body>
@@ -148,26 +148,31 @@
           <span class="product-range__index">01</span>
           <h3>Low-loss</h3>
           <p>Assemblies engineered to protect signal integrity over longer RF paths.</p>
+          <span class="product-range__fact">Signal integrity</span>
         </article>
         <article class="product-range__card">
           <span class="product-range__index">02</span>
           <h3>Phase-matched</h3>
           <p>Matched sets verified on automated phase-matching test equipment.</p>
+          <span class="product-range__fact">Automated phase matching</span>
         </article>
         <article class="product-range__card">
           <span class="product-range__index">03</span>
           <h3>Wide-band</h3>
           <p>Broadband RF interconnect for systems that span demanding frequency ranges.</p>
+          <span class="product-range__fact">Wide frequency range</span>
         </article>
         <article class="product-range__card">
           <span class="product-range__index">04</span>
           <h3>Semi-rigid</h3>
           <p>Precision-formed lines with stainless connectors for fixed, repeatable routing.</p>
+          <span class="product-range__fact">Stainless connectors</span>
         </article>
         <article class="product-range__card">
           <span class="product-range__index">05</span>
           <h3>High-power</h3>
           <p>Ruggedised builds for higher-power RF duty in harsh operating environments.</p>
+          <span class="product-range__fact">Ruggedised builds</span>
         </article>
       </div>
     </div>
@@ -181,39 +186,36 @@
         <h2 class="section-title">Where RF assemblies earn their place.</h2>
         <p class="sectors__intro">Defence, aerospace, military communications, rail, industrial and critical infrastructure.</p>
       </div>
-      <div class="sectors__grid sectors__grid--three">
-        <a href="#contact" class="sector-card" aria-label="Defence and military communications RF">
-          <img src="../images/markets/fighter-jets-formation.jpg" alt="" class="sector-card__img">
-          <span class="sector-card__overlay" aria-hidden="true"></span>
-          <span class="sector-card__arrow" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      <div class="rf-apps">
+        <a href="#contact" class="rf-app">
+          <span class="rf-app__photo">
+            <img src="../images/markets/fighter-jets-formation.jpg" alt="Fighter aircraft in formation">
           </span>
-          <div class="sector-card__meta">
-            <h3>Defence</h3>
-            <p>Military platforms, defence vehicles and communications. JOSCAR registered for defence supply chains.</p>
-          </div>
+          <span class="rf-app__body">
+            <span class="rf-app__index">01</span>
+            <span class="rf-app__title">Defence</span>
+            <span class="rf-app__text">Military platforms, defence vehicles and communications. JOSCAR registered for defence supply chains.</span>
+          </span>
         </a>
-        <a href="#contact" class="sector-card" aria-label="Aerospace RF applications">
-          <img src="../images/markets/commercial-airliner-sky.jpg" alt="" class="sector-card__img">
-          <span class="sector-card__overlay" aria-hidden="true"></span>
-          <span class="sector-card__arrow" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <a href="#contact" class="rf-app">
+          <span class="rf-app__photo">
+            <img src="../images/markets/commercial-airliner-sky.jpg" alt="Commercial airliner in flight">
           </span>
-          <div class="sector-card__meta">
-            <h3>Aerospace</h3>
-            <p>Flight-ready RF assemblies for demanding airframes.</p>
-          </div>
+          <span class="rf-app__body">
+            <span class="rf-app__index">02</span>
+            <span class="rf-app__title">Aerospace</span>
+            <span class="rf-app__text">Flight-ready RF assemblies for demanding airframes.</span>
+          </span>
         </a>
-        <a href="#contact" class="sector-card" aria-label="Industrial rail and critical infrastructure RF">
-          <img src="../images/rf/app-industrial-rail.jpg" alt="" class="sector-card__img">
-          <span class="sector-card__overlay" aria-hidden="true"></span>
-          <span class="sector-card__arrow" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <a href="#contact" class="rf-app">
+          <span class="rf-app__photo">
+            <img src="../images/rf/app-industrial-rail.jpg" alt="Rail lines and electrical infrastructure at dusk">
           </span>
-          <div class="sector-card__meta">
-            <h3>Industrial &amp; Infrastructure</h3>
-            <p>Rail, industrial and critical-infrastructure RF interconnect.</p>
-          </div>
+          <span class="rf-app__body">
+            <span class="rf-app__index">03</span>
+            <span class="rf-app__title">Industrial &amp; Infrastructure</span>
+            <span class="rf-app__text">Rail, industrial and critical-infrastructure RF interconnect.</span>
+          </span>
         </a>
       </div>
     </div>
@@ -228,7 +230,7 @@
         </div>
         <a href="#contact" class="btn btn--primary">Request Consultation</a>
       </div>
-      <div class="product-specs__layout">
+      <div class="product-specs__layout product-specs__layout--full">
         <div class="equipment-card product-spec-card">
           <div class="equipment-card__body product-spec-card__body">
             <dl class="product-spec-table">
@@ -282,9 +284,6 @@
             </dl>
           </div>
         </div>
-        <figure class="product-specs__visual" id="process">
-          <img src="../images/rf/rf-connector-assemble.jpg" alt="Ionix technician assembling an RF connector at the workbench">
-        </figure>
       </div>
     </div>
   </section>
@@ -313,7 +312,7 @@
   </section>
 
   <!-- Where it is built: site facts from the capability brochure -->
-  <section class="product-range product-built section--grid-texture" id="sites" aria-label="Where it is built">
+  <section class="product-range product-built product-built--rf section--grid-texture" id="sites" aria-label="Where it is built">
     <div class="container">
       <header class="product-range__intro">
         <span class="eyebrow">Where It Is Built</span>
@@ -508,6 +507,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=20261216rfoverview"></script>
+  <script src="../js/main.js?v=20261216rfboxes"></script>
 </body>
 </html>
