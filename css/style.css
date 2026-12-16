@@ -536,14 +536,14 @@ address { font-style: normal; }
 
 .banner-product-link-block {
   width: 100%;
-  height: 260px;
+  height: auto;
   overflow: hidden;
 }
 
 .banner-product-image {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   object-position: center;
 }
 .hero-stat-value {
@@ -690,22 +690,19 @@ address { font-style: normal; }
 }
 .about__img {
   width: 100%;
+  height: auto;
   display: block;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
 }
-.about__img--left {
-  aspect-ratio: 4 / 5;
-  object-position: 62% 38%;
-}
-.about__img--center {
-  width: 100%;
-  height: 100%;
-  min-height: 570px;
-  object-position: center 42%;
-}
+.about__img--left,
+.about__img--center,
 .about__img--right {
-  aspect-ratio: 16 / 9;
-  object-position: center 62%;
+  aspect-ratio: auto;
+  min-height: 0;
+  height: auto;
+  object-position: center;
+  align-self: start;
 }
 .about__caption {
   color: var(--text-muted);
@@ -3663,12 +3660,36 @@ address { font-style: normal; }
     rgba(0, 20, 44, 0.92) 100%
   );
 }
-/* Photoshoot frames: keep the subject in the square and portrait crops */
-.quality-hero-stack figure:nth-child(1) img { object-position: center 40%; }
-.quality-hero-stack figure:nth-child(2) img { object-position: center 50%; }
-.quality-hero-stack figure:nth-child(3) img { object-position: center 48%; }
-.quality-process .market-row__media img { object-position: 68% 40%; }
-.quality-process .market-row:nth-child(even) .market-row__media img { object-position: 78% 42%; }
+/* Photoshoot frames: show the whole photograph, in its own shape */
+.quality-hero-stack {
+  grid-template-columns: 1fr;
+}
+.quality-hero-stack figure {
+  aspect-ratio: auto;
+}
+.quality-hero-stack figure:nth-child(3) { grid-column: auto; }
+.quality-hero-stack img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+}
+.quality-process .market-row {
+  align-items: center;
+}
+.quality-process .market-row__media {
+  aspect-ratio: auto;
+  align-self: center;
+  overflow: hidden;
+}
+.quality-process .market-row__media img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  transform: none;
+}
+.quality-process .market-row:hover .market-row__media img { transform: none; }
 .quality-process,
 .quality-test,
 .quality-certs { scroll-margin-top: 90px; }
@@ -3698,9 +3719,11 @@ address { font-style: normal; }
 .quality-test__copy .markets-also__grid { margin-top: 2rem; }
 .quality-test__photos {
   display: grid;
-  gap: 1.5rem;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem 1rem;
+  align-items: start;
 }
-.quality-test__photos figure { margin: 0; }
+.quality-test__photos figure { margin: 0; min-width: 0; }
 .quality-test__photos img {
   width: 100%;
   height: auto;
@@ -4542,8 +4565,9 @@ address { font-style: normal; }
 }
 .product-split__visual img {
   width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
   display: block;
 }
 .product-split__visual figcaption {
@@ -4672,10 +4696,11 @@ address { font-style: normal; }
     grid-template-columns: 1fr;
   }
   .about__img--center {
-    min-height: 320px;
-    aspect-ratio: 16 / 10;
+    min-height: 0;
+    aspect-ratio: auto;
     height: auto;
   }
+  .quality-test__photos { grid-template-columns: 1fr; }
   .locations-contact__grid { grid-template-columns: 1fr; gap: 3rem; }
   .locations-contact__sites { grid-template-columns: 1fr; }
   .insights__carousel { gap: 0.65rem; }
@@ -5502,4 +5527,81 @@ address { font-style: normal; }
   .team-board { grid-template-columns: 1fr; }
   .team-sites li { grid-template-columns: 1fr auto; }
   .team-sites li p { grid-column: 1 / -1; }
+}
+
+/* Photoshoot content pictures: the whole frame, in the photo's own shape.
+   Hero backgrounds stay cropped. RF and fibre pictures are left as they are. */
+.equipment-card__visual:has(img[src*="photoshoot"]) {
+  aspect-ratio: auto;
+  overflow: hidden;
+  background: transparent;
+}
+.equipment-card__visual:has(img[src*="photoshoot"]) img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+}
+.product-related .equipment-card__visual:has(img[src*="photoshoot"]) {
+  aspect-ratio: auto;
+}
+.construct-collage:has(img[src*="photoshoot"]) {
+  height: auto;
+  min-height: 0;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+}
+.construct-collage:has(img[src*="photoshoot"]) .construct-collage__item,
+.construct-collage:has(img[src*="photoshoot"]) .construct-collage__item--feature,
+.construct-collage:has(img[src*="photoshoot"]) .construct-collage__item--wide {
+  grid-column: auto;
+  grid-row: auto;
+  height: auto;
+  min-height: 0;
+}
+.construct-collage:has(img[src*="photoshoot"]) .construct-collage__item img {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  transform: none;
+}
+.construct-collage:has(img[src*="photoshoot"]) .construct-collage__item:hover img {
+  transform: none;
+}
+.product-specs__visual:has(img[src*="photoshoot"]) {
+  aspect-ratio: auto;
+  overflow: hidden;
+  background: transparent;
+  min-height: 0;
+  max-height: none;
+}
+.product-specs__visual:has(img[src*="photoshoot"]) img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+}
+.product-process--floor .product-process__item:has(img[src*="photoshoot"]) {
+  aspect-ratio: auto;
+  overflow: hidden;
+  background: transparent;
+}
+.product-process--floor .product-process__item:has(img[src*="photoshoot"]) img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+}
+.product-test-band__shot:has(img[src*="photoshoot"]) {
+  aspect-ratio: auto;
+  overflow: hidden;
+  background: transparent;
+}
+.product-test-band__shot:has(img[src*="photoshoot"]) img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
 }
