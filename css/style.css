@@ -2091,7 +2091,8 @@ address { font-style: normal; }
   max-width: 640px;
   margin-left: 2rem;
 }
-.product-hero--about .hero-grid-lines--loose {
+/* Loose lines sit at uneven positions and run behind the hero content */
+.hero-grid-lines--loose {
   z-index: 1;
 }
 .team-hero-stack {
@@ -3304,11 +3305,41 @@ address { font-style: normal; }
 }
 
 /* ===== Markets page ===== */
-/* Wider title area so each sentence of the heading sits on its own line */
-.markets-hero .home-banner-title-wrap,
+/* Markets hero: heading on the left, the three sector pictures on the right (same layout as the Team page) */
+.markets-hero .home-banner-title-wrap {
+  flex: 1 1 560px;
+  max-width: 760px;
+  margin-left: 2rem;
+}
 .markets-hero .home-banner-title { max-width: none; }
-.markets-hero .home-1-h1 { max-width: 11.6em; }
 .markets-hero .home-1-h1 em { display: block; text-wrap: balance; }
+/* Uneven lines: one off to each side, two running behind the pictures (never along a picture edge) */
+.markets-hero .hero-grid-line:nth-child(1) {
+  left: max(10px, calc(var(--grid-line-container) - 58px));
+  opacity: 0.6;
+}
+.markets-hero .hero-grid-line:nth-child(2) {
+  right: calc(var(--grid-line-container) + 3rem + min(404px, 34.2vw) * 0.7);
+  opacity: 0.85;
+}
+.markets-hero .hero-grid-line:nth-child(3) {
+  right: calc(var(--grid-line-container) + 3rem + min(404px, 34.2vw) * 0.17);
+  opacity: 0.5;
+}
+.markets-hero .hero-grid-line:nth-child(4) {
+  right: max(10px, calc(var(--grid-line-container) - 64px));
+  opacity: 0.45;
+}
+.markets-hero-stack figure:nth-child(1) img { object-position: center 38%; }
+.markets-hero-stack figure:nth-child(2) img { object-position: center 62%; }
+.markets-hero-stack figure:nth-child(3) img { object-position: center 55%; }
+@media (min-width: 769px) {
+  .markets-hero .home-1-h1 { font-size: clamp(2.4rem, 4.1vw, 4.1rem); }
+}
+@media (max-width: 768px) {
+  .markets-hero .home-banner-title-wrap { flex: 0 0 auto; margin-left: 0; }
+  .markets-hero .banner-content-wrapper { gap: 0.5rem; }
+}
 .markets-detail {
   padding: var(--section-y) 0;
 }
@@ -3339,6 +3370,10 @@ address { font-style: normal; }
 .market-row__media {
   position: relative;
   margin: 0;
+  /* Fill the column and match the panel height; never grow wider than the column */
+  justify-self: stretch;
+  align-self: stretch;
+  min-width: 0;
   aspect-ratio: 4 / 5;
   overflow: hidden;
   background: var(--gray-bg);
