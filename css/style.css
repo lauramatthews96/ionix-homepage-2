@@ -83,6 +83,7 @@ address { font-style: normal; }
   text-transform: uppercase;
   color: var(--white);
   background: var(--blue);
+  box-shadow: 0 0 18px rgba(0, 94, 184, 0.45);
 }
 .eyebrow { margin-bottom: 1.35rem; }
 .section-head-row--center .eyebrow,
@@ -91,7 +92,9 @@ address { font-style: normal; }
 .home-banner-text-wrap > .small-label {
   color: var(--blue);
   background: var(--white);
+  box-shadow: 0 0 20px rgba(140, 200, 255, 0.55);
 }
+.product-lead__eyebrow { box-shadow: 0 0 18px rgba(0, 94, 184, 0.45); }
 
 .section-title {
   font-size: clamp(2.25rem, 4.1vw, 3.5rem);
