@@ -3725,7 +3725,7 @@ address { font-style: normal; }
   );
 }
 .quality-test .section-title { text-wrap: balance; }
-/* The two test-station photos from the brochure, beside the test list */
+/* In-use MK Test photos beside the test list */
 .quality-test__layout {
   position: relative;
   z-index: 1;
