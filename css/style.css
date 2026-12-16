@@ -3660,20 +3660,10 @@ address { font-style: normal; }
     rgba(0, 20, 44, 0.92) 100%
   );
 }
-/* Photoshoot frames: show the whole photograph, in its own shape */
-.quality-hero-stack {
-  grid-template-columns: 1fr;
-}
-.quality-hero-stack figure {
-  aspect-ratio: auto;
-}
-.quality-hero-stack figure:nth-child(3) { grid-column: auto; }
-.quality-hero-stack img {
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-  object-position: center;
-}
+/* Three squares, same formation as the team and markets heroes */
+.quality-hero-stack figure:nth-child(1) img { object-position: center 42%; }
+.quality-hero-stack figure:nth-child(2) img { object-position: center 48%; }
+.quality-hero-stack figure:nth-child(3) img { object-position: 40% 52%; }
 .quality-process .market-row {
   align-items: center;
 }
