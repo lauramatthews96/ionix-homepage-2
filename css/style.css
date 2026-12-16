@@ -88,6 +88,12 @@ address { font-style: normal; }
   color: var(--text);
   max-width: 960px;
 }
+.section-title em,
+.certifications__title em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--blue);
+}
 .section-head-row {
   display: flex;
   align-items: flex-end;
@@ -952,6 +958,14 @@ address { font-style: normal; }
   line-height: 1.07;
   letter-spacing: -1.25px;
   max-width: 15ch;
+}
+.pillars__title em,
+.locations-contact__title em,
+.product-test-band__title em,
+.home-1-h1 em {
+  font-style: italic;
+  font-weight: 500;
+  color: #d7e8fb;
 }
 .pillars__cta { flex-shrink: 0; }
 .pillars__bar {
