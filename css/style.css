@@ -169,7 +169,8 @@ address { font-style: normal; }
 /* ===== HERO + NAV — Loadex home-banner-section ===== */
 .home-banner-section {
   position: relative;
-  z-index: 1;
+  /* Holds the fixed navbar, so it must stack above every later section */
+  z-index: 300;
   padding-top: calc(148px + var(--brochure-offset, 0px));
   padding-bottom: 72px;
   color: var(--light);
