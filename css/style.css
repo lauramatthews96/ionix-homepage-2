@@ -6192,18 +6192,16 @@ address { font-style: normal; }
 }
 .fibre-related .equipment-card__visual,
 .fibre-related .equipment-card__visual:has(img[src*="photoshoot"]) {
-  aspect-ratio: 16 / 10;
-  background: var(--white);
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  aspect-ratio: 2.35 / 1;
+  background: #07111f;
+  display: block;
   overflow: hidden;
 }
 .fibre-related .equipment-card__visual img,
 .fibre-related .equipment-card__visual:has(img[src*="photoshoot"]) img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
 }
 
