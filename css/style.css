@@ -1396,6 +1396,18 @@ address { font-style: normal; }
   display: flex;
   flex-direction: column;
 }
+/* Two labels sit side by side in this section: the second is light blue so the pair don't match,
+   and its heading takes the italic blue accent */
+.locations-contact__form-col .eyebrow--light {
+  color: #04213f;
+  background: #5eb4ff;
+  box-shadow: 0 0 20px rgba(94, 180, 255, 0.5);
+}
+.locations-contact__form-col .locations-contact__title {
+  font-style: italic;
+  font-weight: 400;
+  color: #5eb4ff;
+}
 
 .locations-contact__form-col .contact-form {
   flex: 1;
