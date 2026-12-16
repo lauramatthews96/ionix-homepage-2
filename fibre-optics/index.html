@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261216homecerts">
+  <link rel="stylesheet" href="../css/style.css?v=20261216rffibre">
   <link rel="icon" href="../images/ionix-logo.png" type="image/png">
 </head>
 <body>
@@ -100,7 +100,7 @@
   </section>
 
   <section class="product-proof" aria-label="Fibre optic proof points">
-    <div class="container product-proof__grid">
+    <div class="container product-proof__grid product-proof__grid--four">
       <div class="product-proof__item">
         <span class="product-proof__value">72</span>
         <span class="product-proof__label">Channels in a single MT</span>
@@ -110,6 +110,11 @@
         <span class="product-proof__value">100%</span>
         <span class="product-proof__label">Test certification</span>
         <p>Every fibre assembly passes three-stage inspection with full test certification.</p>
+      </div>
+      <div class="product-proof__item">
+        <span class="product-proof__value">Hybrid</span>
+        <span class="product-proof__label">Fibre and copper</span>
+        <p>Combined in a single interconnect, designed, built and tested in-house.</p>
       </div>
       <div class="product-proof__item">
         <span class="product-proof__value">AFSI</span>
@@ -131,7 +136,7 @@
 
       <div class="construct-collage construct-collage--clear" aria-label="Fibre optic capabilities">
         <article class="construct-collage__item construct-collage__item--feature">
-          <img src="../images/fibre/end-face-polishing.jpg" alt="Domaille fibre end-face polishing equipment in the laboratory">
+          <img src="../images/fibre/end-face-polishing.jpg" alt="Connector end-face polishing in the fibre optic cell">
           <div class="construct-collage__meta">
             <span class="construct-collage__num">01</span>
             <h3>Fibre laboratory</h3>
@@ -181,11 +186,47 @@
             <dl class="product-spec-table">
               <div class="product-spec-row">
                 <dt>Optical</dt>
-                <dd>MT · TACBeam (MIL-DTL-83526) · LuxBeam (EN4869) · TVOP · ARINC 801 · TFOCA-II® · M28876 · D38999 · expanded beam</dd>
+                <dd>
+                  <ul class="spec-chips">
+                    <li>MT</li>
+                    <li>TACBeam <span>MIL-DTL-83526</span></li>
+                    <li>LuxBeam <span>EN4869</span></li>
+                    <li>TVOP</li>
+                    <li>ARINC 801</li>
+                    <li>TFOCA-II®</li>
+                    <li>M28876</li>
+                    <li>D38999</li>
+                    <li>Expanded beam</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="product-spec-row">
+                <dt>Density</dt>
+                <dd>Up to 72 channels in a single MT connector, in the footprint of a single-channel connector</dd>
+              </div>
+              <div class="product-spec-row">
+                <dt>Hybrid</dt>
+                <dd>Fibre and copper combined in a single interconnect</dd>
+              </div>
+              <div class="product-spec-row">
+                <dt>Facility</dt>
+                <dd>Dedicated fibre optics laboratory and cleanroom for advanced processing and test</dd>
               </div>
               <div class="product-spec-row">
                 <dt>Fibre test</dt>
                 <dd>Interferometer end-face geometry · end-face and finish inspection · insertion and return loss</dd>
+              </div>
+              <div class="product-spec-row">
+                <dt>Inspection</dt>
+                <dd>Three-stage inspection with 100% test certification on every fibre assembly</dd>
+              </div>
+              <div class="product-spec-row">
+                <dt>Design service</dt>
+                <dd>European fibre design service with Amphenol Fibre Systems International, with short turnaround</dd>
+              </div>
+              <div class="product-spec-row">
+                <dt>Fibre cell</dt>
+                <dd>Kuressaare, Estonia</dd>
               </div>
               <div class="product-spec-row">
                 <dt>Applications</dt>
@@ -245,6 +286,35 @@
         <figure class="product-test-band__shot">
           <img src="../images/fibre/insertion-loss-test.jpg" alt="Insertion and return loss testing on a fibre assembly">
         </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Where it is built: site facts from the capability brochure -->
+  <section class="product-range product-built section--grid-texture" id="sites" aria-label="Where it is built">
+    <div class="container">
+      <header class="product-range__intro">
+        <span class="eyebrow">Where It Is Built</span>
+        <h2 class="section-title">Engineered in the UK. <em>Fibre optic and RF cells in Estonia.</em></h2>
+        <p>We engineer and industrialise in the UK and manufacture at volume in Estonia and India. The Kuressaare plant houses the fibre optic and RF cells.</p>
+      </header>
+      <div class="product-range__grid product-range__grid--three">
+        <article class="product-range__card">
+          <span class="product-range__index">UK · HQ</span>
+          <h3>Warrington</h3>
+          <p>NPI, engineering and manufacturing; military work. 70+ people, 1,600 m².</p>
+        </article>
+        <article class="product-range__card">
+          <span class="product-range__index">Estonia</span>
+          <h3>Kuressaare</h3>
+          <p>Fibre optic and RF cells. Volume manufacturing for commercial aerospace and defence. 6,100 m².</p>
+        </article>
+        <article class="product-range__card">
+          <span class="product-range__index">Approvals</span>
+          <h3>Ionix Systems OÜ, Estonia</h3>
+          <p>VDE Approved Place of Manufacture, 2025. VG 96927, the German defence cable-assembly standard.</p>
+          <a href="../quality/#certifications" class="product-range__link">View all certificates <span aria-hidden="true">→</span></a>
+        </article>
       </div>
     </div>
   </section>
@@ -416,6 +486,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=20261216homecerts"></script>
+  <script src="../js/main.js?v=20261216rffibre"></script>
 </body>
 </html>

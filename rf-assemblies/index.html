@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261216homecerts">
+  <link rel="stylesheet" href="../css/style.css?v=20261216rffibre">
   <link rel="icon" href="../images/ionix-logo.png" type="image/png">
 </head>
 <body>
@@ -108,7 +108,7 @@
   </section>
 
   <section class="product-proof" aria-label="RF proof points">
-    <div class="container product-proof__grid">
+    <div class="container product-proof__grid product-proof__grid--four">
       <div class="product-proof__item">
         <span class="product-proof__value">5</span>
         <span class="product-proof__label">Assembly types</span>
@@ -117,7 +117,12 @@
       <div class="product-proof__item">
         <span class="product-proof__value">ATE</span>
         <span class="product-proof__label">Phase &amp; insertion loss</span>
-        <p>Automated phase-matching and insertion-loss testers on every qualifying build.</p>
+        <p>RF assemblies verified on automated phase-matching and insertion-loss testers.</p>
+      </div>
+      <div class="product-proof__item">
+        <span class="product-proof__value">4</span>
+        <span class="product-proof__label">Connector types</span>
+        <p>N-Type, BNC, TNC and SMA, with solder and crimp terminations.</p>
       </div>
       <div class="product-proof__item">
         <span class="product-proof__value">In-house</span>
@@ -182,7 +187,7 @@
           </span>
           <div class="sector-card__meta">
             <h3>Defence</h3>
-            <p>Military communications and mission-critical RF links.</p>
+            <p>Military platforms, defence vehicles and communications. JOSCAR registered for defence supply chains.</p>
           </div>
         </a>
         <a href="#contact" class="sector-card" aria-label="Aerospace RF applications">
@@ -225,12 +230,47 @@
           <div class="equipment-card__body product-spec-card__body">
             <dl class="product-spec-table">
               <div class="product-spec-row">
+                <dt>Assembly types</dt>
+                <dd>
+                  <ul class="spec-chips">
+                    <li>Low-loss</li>
+                    <li>Phase-matched</li>
+                    <li>Wide-band</li>
+                    <li>Semi-rigid</li>
+                    <li>High-power</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="product-spec-row">
                 <dt>RF connectors</dt>
-                <dd>N-Type · BNC · TNC · SMA; solder and crimp terminations</dd>
+                <dd>
+                  <ul class="spec-chips">
+                    <li>N-Type</li>
+                    <li>BNC</li>
+                    <li>TNC</li>
+                    <li>SMA</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="product-spec-row">
+                <dt>Terminations</dt>
+                <dd>Solder and crimp</dd>
               </div>
               <div class="product-spec-row">
                 <dt>RF test</dt>
                 <dd>Automated phase-matching and insertion-loss testers</dd>
+              </div>
+              <div class="product-spec-row">
+                <dt>Inspection</dt>
+                <dd>Three-stage inspection; every assembly ships with complete test certification</dd>
+              </div>
+              <div class="product-spec-row">
+                <dt>Traceability</dt>
+                <dd>Every finished product traces back to the raw-material manufacturer’s certificate of conformance</dd>
+              </div>
+              <div class="product-spec-row">
+                <dt>RF cell</dt>
+                <dd>Kuressaare, Estonia</dd>
               </div>
               <div class="product-spec-row">
                 <dt>Applications</dt>
@@ -290,6 +330,35 @@
         <figure class="product-test-band__shot">
           <img src="../images/rf/rf-test-bench.jpg" alt="RF test equipment on the Ionix bench">
         </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Where it is built: site facts from the capability brochure -->
+  <section class="product-range product-built section--grid-texture" id="sites" aria-label="Where it is built">
+    <div class="container">
+      <header class="product-range__intro">
+        <span class="eyebrow">Where It Is Built</span>
+        <h2 class="section-title">Engineered in the UK. <em>Fibre optic and RF cells in Estonia.</em></h2>
+        <p>We engineer and industrialise in the UK and manufacture at volume in Estonia and India. The Kuressaare plant houses the fibre optic and RF cells.</p>
+      </header>
+      <div class="product-range__grid product-range__grid--three">
+        <article class="product-range__card">
+          <span class="product-range__index">UK · HQ</span>
+          <h3>Warrington</h3>
+          <p>NPI, engineering and manufacturing; military work. 70+ people, 1,600 m².</p>
+        </article>
+        <article class="product-range__card">
+          <span class="product-range__index">Estonia</span>
+          <h3>Kuressaare</h3>
+          <p>Fibre optic and RF cells. Volume manufacturing for commercial aerospace and defence. 6,100 m².</p>
+        </article>
+        <article class="product-range__card">
+          <span class="product-range__index">Approvals</span>
+          <h3>Ionix Systems OÜ, Estonia</h3>
+          <p>VDE Approved Place of Manufacture, 2025. VG 96927, the German defence cable-assembly standard.</p>
+          <a href="../quality/#certifications" class="product-range__link">View all certificates <span aria-hidden="true">→</span></a>
+        </article>
       </div>
     </div>
   </section>
@@ -461,6 +530,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=20261216homecerts"></script>
+  <script src="../js/main.js?v=20261216rffibre"></script>
 </body>
 </html>
