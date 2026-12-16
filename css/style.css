@@ -5421,7 +5421,7 @@ address { font-style: normal; }
   grid-template-columns: auto minmax(0, 1fr);
   grid-template-rows: 1fr auto;
   column-gap: 2.6cqw;
-  --quote-size: 3.85cqw;
+  --quote-size: 4.5cqw;
   --quote-scale: 1;
   margin: 0;
   padding: 3cqw 3.4cqw;
@@ -5445,17 +5445,15 @@ address { font-style: normal; }
 .team-voices__quote blockquote { margin: 0; }
 .team-voices__quote blockquote p {
   margin: -0.12em 0 0;
-  font-size: min(calc(var(--quote-size) * var(--quote-scale)), 3rem);
-  /* Fixed optical size, so the letters keep the same proportions and the lines
-     break in the same places at every screen size */
-  font-variation-settings: "opsz" 36;
-  font-weight: 500;
-  line-height: 1.16;
-  letter-spacing: -0.032em;
+  font-family: 'Instrument Serif', Georgia, "Times New Roman", serif;
+  font-size: min(calc(var(--quote-size) * var(--quote-scale)), 3.25rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
   color: #07111f;
 }
-.team-voices__quote--lg { --quote-size: 4.3cqw; }
-.team-voices__quote--xl { --quote-size: 5.4cqw; }
+.team-voices__quote--lg { --quote-size: 4.9cqw; }
+.team-voices__quote--xl { --quote-size: 6cqw; }
 .team-voices__quote figcaption {
   display: flex;
   flex-wrap: wrap;
@@ -5624,6 +5622,8 @@ address { font-style: normal; }
     width: 11cqw;
     margin-bottom: 4.5cqw;
   }
+  /* Avoid a single word left alone on the last line */
+  .team-voices__quote blockquote p { text-wrap: pretty; }
   .team-voices__people { grid-template-columns: 1fr; }
   .team-voices__people li:nth-child(even) { border-left: 0; }
   .team-voices__people li + li { border-top: 1px solid rgba(255, 255, 255, 0.12); }
