@@ -2180,8 +2180,8 @@ address { font-style: normal; }
   background-position: center 48%;
 }
 .product-hero--quality .hero__bg {
-  background-image: url('../images/quality/mk-test-pass-branded.jpg');
-  background-position: 58% center;
+  background-image: url('../images/real/factory-benches.jpg');
+  background-position: center 55%;
 }
 .product-hero--partners .home-banner-title-wrap {
   margin-left: 2.75rem;
@@ -3693,27 +3693,28 @@ address { font-style: normal; }
 
 /* ===== Quality page ===== */
 /* Hero: same layout as Markets (heading left, three square pictures right) */
-/* Deeper wash on the right so the bright test screen in the photo does not fight the pictures */
+/* Deeper wash so the busy shop-floor photo stays quiet behind the heading and pictures */
 .quality-hero .hero__overlay {
   background: linear-gradient(
     95deg,
-    rgba(0, 38, 77, 0.74) 0%,
-    rgba(0, 34, 70, 0.82) 45%,
-    rgba(0, 20, 44, 0.93) 100%
+    rgba(0, 34, 70, 0.84) 0%,
+    rgba(0, 30, 62, 0.86) 45%,
+    rgba(0, 20, 44, 0.92) 100%
   );
 }
-.quality-hero-stack figure:nth-child(1) img { object-position: 30% center; }
-.quality-hero-stack figure:nth-child(2) img { object-position: 62% center; }
-.quality-hero-stack figure:nth-child(3) img { object-position: 78% center; }
-.quality-process .market-row__media img { object-position: 38% center; }
-.quality-process .market-row:nth-child(even) .market-row__media img { object-position: 72% center; }
+/* Every picture on this page is from the photoshoot (images/real) */
+.quality-hero-stack figure:nth-child(1) img { object-position: 70% center; }
+.quality-hero-stack figure:nth-child(2) img { object-position: 36% center; }
+.quality-hero-stack figure:nth-child(3) img { object-position: 38% center; }
+.quality-process .market-row__media img { object-position: 86% center; }
+.quality-process .market-row:nth-child(even) .market-row__media img { object-position: 44% center; }
 .quality-process,
 .quality-test,
 .quality-certs { scroll-margin-top: 90px; }
 
 /* Test regime: dark picture band with one tile per kind of test */
 .quality-test .markets-also__bg {
-  background: url('../images/quality/adaptronic-test.jpg') center 45% / cover no-repeat;
+  background: url('../images/real/assembly-floor.jpg') center 55% / cover no-repeat;
 }
 .quality-test .markets-also__overlay {
   background: linear-gradient(
