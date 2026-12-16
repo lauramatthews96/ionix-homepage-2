@@ -5421,7 +5421,7 @@ address { font-style: normal; }
   grid-template-columns: auto minmax(0, 1fr);
   grid-template-rows: 1fr auto;
   column-gap: 2.6cqw;
-  --quote-size: 3.95cqw;
+  --quote-size: 3.6cqw;
   --quote-scale: 1;
   margin: 0;
   padding: 3cqw 3.4cqw;
@@ -5455,8 +5455,8 @@ address { font-style: normal; }
   letter-spacing: -0.028em;
   color: var(--blue);
 }
-.team-voices__quote--lg { --quote-size: 4.4cqw; }
-.team-voices__quote--xl { --quote-size: 5.5cqw; }
+.team-voices__quote--lg { --quote-size: 4.05cqw; }
+.team-voices__quote--xl { --quote-size: 5cqw; }
 .team-voices__quote figcaption {
   display: flex;
   flex-wrap: wrap;
