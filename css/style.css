@@ -695,17 +695,17 @@ address { font-style: normal; }
 }
 .about__img--left {
   aspect-ratio: 4 / 5;
-  object-position: 40% center;
+  object-position: 62% 38%;
 }
 .about__img--center {
   width: 100%;
   height: 100%;
   min-height: 570px;
-  object-position: center 35%;
+  object-position: center 42%;
 }
 .about__img--right {
   aspect-ratio: 16 / 9;
-  object-position: 55% 45%;
+  object-position: center 62%;
 }
 .about__caption {
   color: var(--text-muted);
@@ -2164,8 +2164,8 @@ address { font-style: normal; }
 }
 
 .product-hero--harness .hero__bg {
-  background-image: url('../images/harness/harness-tie-wrap.jpg');
-  background-position: 42% center;
+  background-image: url('../images/photoshoot/DSC00055.jpg');
+  background-position: center 45%;
 }
 .product-hero--rf .hero__bg {
   background-image: url('../images/rf/rf-vna-assemble.jpg');
@@ -2180,8 +2180,8 @@ address { font-style: normal; }
   background-position: center 48%;
 }
 .product-hero--quality .hero__bg {
-  background-image: url('../images/real/factory-benches.jpg');
-  background-position: center 55%;
+  background-image: url('../images/photoshoot/DSC09902.jpg');
+  background-position: center 48%;
 }
 .product-hero--partners .home-banner-title-wrap {
   margin-left: 2.75rem;
@@ -2277,8 +2277,8 @@ address { font-style: normal; }
   background-position: center 40%;
 }
 .product-hero--manufacturing .hero__bg {
-  background-image: url('../images/facility/kardex-shuttle-xp500.jpg');
-  background-position: 58% center;
+  background-image: url('../images/photoshoot/DSC09880.jpg');
+  background-position: center 40%;
 }
 
 .mfg-cap-list {
@@ -3603,7 +3603,7 @@ address { font-style: normal; }
   pointer-events: none;
 }
 .markets-also__bg {
-  background: url('../images/rf/app-industrial-rail.jpg') center 62% / cover no-repeat;
+  background: url('../images/photoshoot/DSC09906.jpg') center 50% / cover no-repeat;
 }
 .markets-also__overlay {
   background: linear-gradient(
@@ -3702,19 +3702,19 @@ address { font-style: normal; }
     rgba(0, 20, 44, 0.92) 100%
   );
 }
-/* Every picture on this page is from the photoshoot (images/real) */
-.quality-hero-stack figure:nth-child(1) img { object-position: 70% center; }
-.quality-hero-stack figure:nth-child(2) img { object-position: 36% center; }
-.quality-hero-stack figure:nth-child(3) img { object-position: 38% center; }
-.quality-process .market-row__media img { object-position: 86% center; }
-.quality-process .market-row:nth-child(even) .market-row__media img { object-position: 44% center; }
+/* Photoshoot frames: keep the subject in the square and portrait crops */
+.quality-hero-stack figure:nth-child(1) img { object-position: center 40%; }
+.quality-hero-stack figure:nth-child(2) img { object-position: center 50%; }
+.quality-hero-stack figure:nth-child(3) img { object-position: center 48%; }
+.quality-process .market-row__media img { object-position: 68% 40%; }
+.quality-process .market-row:nth-child(even) .market-row__media img { object-position: 78% 42%; }
 .quality-process,
 .quality-test,
 .quality-certs { scroll-margin-top: 90px; }
 
 /* Test regime: dark picture band with one tile per kind of test */
 .quality-test .markets-also__bg {
-  background: url('../images/real/assembly-floor.jpg') center 55% / cover no-repeat;
+  background: url('../images/photoshoot/DSC00040.jpg') center 48% / cover no-repeat;
 }
 .quality-test .markets-also__overlay {
   background: linear-gradient(
@@ -3725,7 +3725,7 @@ address { font-style: normal; }
   );
 }
 .quality-test .section-title { text-wrap: balance; }
-/* In-use MK Test photos beside the test list */
+/* Real MK test photos beside the test list */
 .quality-test__layout {
   position: relative;
   z-index: 1;
