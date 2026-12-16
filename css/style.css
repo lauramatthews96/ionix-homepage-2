@@ -2164,8 +2164,8 @@ address { font-style: normal; }
   background-position: 58% center;
 }
 .product-hero--fibre .hero__bg {
-  background-image: url('../images/fibre/fibre-assembly-lab.jpg');
-  background-position: 55% center;
+  background-image: url('../images/fibre/end-face-polishing.jpg');
+  background-position: 60% center;
 }
 .product-hero--markets .hero__bg {
   background-image: url('../images/photoshoot/DSC09988.jpg');
@@ -2881,6 +2881,27 @@ address { font-style: normal; }
   grid-column: 2 / span 2;
   grid-row: 1;
 }
+/* Three pictures: one tall on the left, two wide ones stacked on the right */
+.construct-collage--three { grid-template-rows: 1fr 1fr; }
+.construct-collage--three .construct-collage__item:nth-child(3) {
+  grid-column: 2 / span 2;
+  grid-row: 2;
+}
+.construct-collage--three .construct-collage__item:nth-child(3) img { object-position: center 64%; }
+@media (max-width: 1100px) {
+  .construct-collage.construct-collage--three { grid-template-rows: repeat(3, minmax(220px, 27vw)); min-height: 0; }
+  .construct-collage--three .construct-collage__item:nth-child(3) {
+    grid-column: 1 / span 2;
+    grid-row: 3;
+  }
+}
+@media (max-width: 640px) {
+  .construct-collage.construct-collage--three { grid-template-rows: repeat(3, 230px); }
+  .construct-collage--three .construct-collage__item:nth-child(3) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
 .construct-collage__item img {
   position: absolute;
   inset: 0;
@@ -2942,6 +2963,8 @@ address { font-style: normal; }
   gap: clamp(1.25rem, 2.5vw, 2rem);
   align-items: center;
 }
+/* Table on its own, with no picture beside it */
+.product-specs__layout--full { grid-template-columns: minmax(0, 1fr); }
 .product-spec-card {
   max-width: none;
   height: auto;
@@ -3121,6 +3144,11 @@ address { font-style: normal; }
   line-height: 1.4;
   text-transform: uppercase;
   text-wrap: balance;
+}
+/* Small screens: captioned photos go one per row, whole frame, so the label never covers the picture */
+@media (max-width: 640px) {
+  .product-test-band__gallery:has(figcaption) { grid-template-columns: 1fr; }
+  .product-test-band__gallery:has(figcaption) .product-test-band__shot { aspect-ratio: 3 / 2; }
 }
 .product-process__caption {
   padding: 1.15rem 1.5rem 1.4rem;
