@@ -660,7 +660,7 @@ address { font-style: normal; }
   max-width: 1000px;
   margin-bottom: 3.25rem;
 }
-.about__headline em { font-style: normal; color: var(--blue); }
+.about__headline em { font-style: italic; font-weight: 400; color: var(--blue); }
 .about__mosaic {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr) minmax(0, 1fr);
@@ -964,8 +964,8 @@ address { font-style: normal; }
 .product-test-band__title em,
 .home-1-h1 em {
   font-style: italic;
-  font-weight: 500;
-  color: #d7e8fb;
+  font-weight: 400;
+  color: #5eb4ff;
 }
 .pillars__cta { flex-shrink: 0; }
 .pillars__bar {
@@ -2063,8 +2063,8 @@ address { font-style: normal; }
 }
 .product-hero--partners .home-1-h1 em {
   font-style: italic;
-  font-weight: 500;
-  color: #d7e8fb;
+  font-weight: 400;
+  color: #5eb4ff;
 }
 .product-hero--about .hero__bg {
   background-image: url('../images/about/uk-team.jpg');
