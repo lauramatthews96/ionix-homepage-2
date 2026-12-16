@@ -6124,11 +6124,7 @@ address { font-style: normal; }
 }
 
 /* Fibre page: three brochure pictures in the hero, whole-frame pictures below */
-.product-hero--fibre .fibre-hero-stack figure:nth-child(1) img {
-  object-fit: contain;
-  object-position: center;
-  background: #05080d;
-}
+.product-hero--fibre .fibre-hero-stack figure:nth-child(1) img { object-position: 62% 48%; }
 .product-hero--fibre .fibre-hero-stack figure:nth-child(2) img { object-position: center 58%; }
 .product-hero--fibre .fibre-hero-stack figure:nth-child(3) img { object-position: center 42%; }
 .product-lead--split .product-lead__shot:has(img[src*="circular-connectors"]) {
