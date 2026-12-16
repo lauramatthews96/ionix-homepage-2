@@ -5421,7 +5421,7 @@ address { font-style: normal; }
   grid-template-columns: auto minmax(0, 1fr);
   grid-template-rows: 1fr auto;
   column-gap: 2.6cqw;
-  --quote-size: 4.5cqw;
+  --quote-size: 3.95cqw;
   --quote-scale: 1;
   margin: 0;
   padding: 3cqw 3.4cqw;
@@ -5445,15 +5445,18 @@ address { font-style: normal; }
 .team-voices__quote blockquote { margin: 0; }
 .team-voices__quote blockquote p {
   margin: -0.12em 0 0;
-  font-family: 'Instrument Serif', Georgia, "Times New Roman", serif;
+  /* Same blue italic as the second sentence of the section headings. The optical
+     size is fixed so the lines break in the same places at every screen size. */
   font-size: min(calc(var(--quote-size) * var(--quote-scale)), 3.25rem);
+  font-style: italic;
+  font-variation-settings: "opsz" 40;
   font-weight: 400;
-  line-height: 1.1;
-  letter-spacing: -0.01em;
-  color: #07111f;
+  line-height: 1.12;
+  letter-spacing: -0.028em;
+  color: var(--blue);
 }
-.team-voices__quote--lg { --quote-size: 4.9cqw; }
-.team-voices__quote--xl { --quote-size: 6cqw; }
+.team-voices__quote--lg { --quote-size: 4.4cqw; }
+.team-voices__quote--xl { --quote-size: 5.5cqw; }
 .team-voices__quote figcaption {
   display: flex;
   flex-wrap: wrap;
@@ -5624,6 +5627,16 @@ address { font-style: normal; }
   }
   /* Avoid a single word left alone on the last line */
   .team-voices__quote blockquote p { text-wrap: pretty; }
+  /* Name above job role, so a long role never wraps with a stray divider */
+  .team-voices__quote figcaption {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.15rem;
+  }
+  .team-voices__quote figcaption span {
+    padding-left: 0;
+    border-left: 0;
+  }
   .team-voices__people { grid-template-columns: 1fr; }
   .team-voices__people li:nth-child(even) { border-left: 0; }
   .team-voices__people li + li { border-top: 1px solid rgba(255, 255, 255, 0.12); }
