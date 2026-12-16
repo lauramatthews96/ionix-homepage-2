@@ -22,7 +22,7 @@
       link.addEventListener('click', function () {
         var href = link.getAttribute('href') || '';
         // Only close the drawer for in-page anchors. Full page links must
-        // navigate uninterrupted — closing mid-click can cancel the load.
+        // navigate uninterrupted: closing mid-click can cancel the load.
         if (href.charAt(0) === '#') {
           siteNav.classList.remove('open');
           navToggle.setAttribute('aria-expanded', 'false');

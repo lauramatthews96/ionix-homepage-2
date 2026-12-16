@@ -18,7 +18,7 @@
 
   /**
    * @param {string} slug
-   * @param {'root'|'blog'|'article'} from — path context for relative links
+   * @param {'root'|'blog'|'article'} from: path context for relative links
    */
   function articleHref(slug, from) {
     if (from === 'blog') return slug + '/';

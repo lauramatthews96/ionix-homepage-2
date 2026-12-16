@@ -1,6 +1,6 @@
 /**
  * Static technical insights content.
- * PLACEHOLDER — confirm with Ionix before launch: real titles, dates, and bodies may not exist yet.
+ * PLACEHOLDER: confirm with Ionix before launch: real titles, dates, and bodies may not exist yet.
  * Swap this file (or a future CMS feed) without changing listing/article templates.
  */
 window.IONIX_ARTICLES = [
@@ -15,7 +15,7 @@ window.IONIX_ARTICLES = [
     imageAlt: 'Cable harness assembly with multi-pin connectors',
     excerpt: 'Early harness decisions lock in routing, connectors and test strategy long before a first article hits the bench.',
     body: [
-      '<p>In aerospace programmes, the interconnect is rarely the headline system — until a late design change forces a harness rewrite, a connector re-qualification or a schedule slip. The difference between a clean first article and a costly rework loop is usually decided months earlier, when routing, shielding and build strategy are still on paper.</p>',
+      '<p>In aerospace programmes, the interconnect is rarely the headline system until a late design change forces a harness rewrite, a connector re-qualification or a schedule slip. The difference between a clean first article and a costly rework loop is usually decided months earlier, when routing, shielding and build strategy are still on paper.</p>',
       '<h2>Design for manufacture, not just for the drawing</h2>',
       '<p>A harness that meets the schematic can still be impractical to build, inspect or repair. Branching geometry, breakout lengths and connector orientation need to be agreed with manufacturing before tooling and work instructions are frozen. Prototype builds are the cheapest place to surface those constraints.</p>',
       '<blockquote class="article-pullquote">Share a drawing early. A short engineering review often saves a full redesign later.</blockquote>',
@@ -39,24 +39,24 @@ window.IONIX_ARTICLES = [
       '<h2>Match the cable to the environment</h2>',
       '<p>Low-loss dielectrics and carefully controlled impedance help on paper; they only hold in service if the assembly can tolerate the bend radii, clamp points and thermal cycle the platform demands. Over-specifying a cable that cannot be formed or routed cleanly creates scrap and unstable measurements.</p>',
       '<figure class="article-figure"><img src="/images/rf/rf-test-bench.jpg" alt="RF test bench"><figcaption>Electrical verification confirms that material and process choices survive the build, not only the datasheet.</figcaption></figure>',
-      '<p>A disciplined RF build process pairs material selection with forming, termination and 100% electrical test against the agreed specification — so quality evidence travels with the assembly.</p>'
+      '<p>A disciplined RF build process pairs material selection with forming, termination and 100% electrical test against the agreed specification, so quality evidence travels with the assembly.</p>'
     ].join('\n')
   },
   {
     slug: 'as9100-explained-for-customers',
-    title: 'AS9100 Explained — What It Means for Our Customers',
+    title: 'AS9100 Explained: What It Means for Our Customers',
     category: 'Defence',
     date: '2026-01-21',
     dateLabel: 'Jan 21, 2026',
     readTime: '7 min read',
     image: '/images/sector-defense.jpg',
     imageAlt: 'Defence tactical vehicle in rugged terrain',
-    excerpt: 'AS9100 is more than a wall certificate — it shapes how configuration, traceability and non-conformance are handled on every build.',
+    excerpt: 'AS9100 is more than a wall certificate. It shapes how configuration, traceability and non-conformance are handled on every build.',
     body: [
       '<p>AS9100 / EN9100 sets the quality-management baseline many aerospace and defence primes expect from interconnect suppliers. For customers, the practical question is not whether a certificate exists, but how that system shows up in change control, traceability and release documentation.</p>',
       '<h2>Configuration and traceability</h2>',
       '<p>Part numbers, revision status, materials and process records need to stay aligned from quotation through first article and series delivery. When a connector or wire lot changes, the quality system should make the impact visible before product ships.</p>',
-      '<blockquote class="article-pullquote">Certification matters most when something changes — and the record can prove what shipped.</blockquote>',
+      '<blockquote class="article-pullquote">Certification matters most when something changes, and the record can prove what shipped.</blockquote>',
       '<p>Ionix maintains accredited quality systems across its manufacturing footprint and supports programmes with the test evidence and documentation packs primes expect at FAI and beyond.</p>'
     ].join('\n')
   },
@@ -90,7 +90,7 @@ window.IONIX_ARTICLES = [
     body: [
       '<p>Defence platforms punish interconnects: vibration, thermal shock, moisture and the need for field-maintainable interfaces. Connector series, backshells and strain-relief methods have to be chosen for the environment, not only for pin count.</p>',
       '<h2>Prove it before series</h2>',
-      '<p>Prototype and first-article stages are where environmental and electrical requirements are validated together. Clear acceptance criteria — continuity, insulation resistance, VSWR where relevant — keep qualification honest.</p>',
+      '<p>Prototype and first-article stages are where environmental and electrical requirements are validated together. Clear acceptance criteria (continuity, insulation resistance and VSWR, where relevant) keep qualification honest.</p>',
       '<p>Documented processes and full test certification then support scheduled series delivery without reinventing the evidence pack on every lot.</p>'
     ].join('\n')
   },
@@ -105,7 +105,7 @@ window.IONIX_ARTICLES = [
     imageAlt: 'Naval and marine platform context',
     excerpt: 'Salt, moisture and long maintenance intervals raise the bar for sealing, materials and inspection at sea.',
     body: [
-      '<p>Marine and naval environments combine moisture, salt and long intervals between deep maintenance. Jacket materials, connector sealing and corrosion-resistant finishes are not optional extras — they are part of the reliability case.</p>',
+      '<p>Marine and naval environments combine moisture, salt and long intervals between deep maintenance. Jacket materials, connector sealing and corrosion-resistant finishes are not optional extras. They are part of the reliability case.</p>',
       '<h2>Design for inspection and life</h2>',
       '<p>Assemblies that can be inspected, tested and replaced without dismantling half the platform reduce through-life cost. That starts with connector access, labelling and documentation that matches how the vessel is actually maintained.</p>'
     ].join('\n')
@@ -138,7 +138,7 @@ window.IONIX_ARTICLES = [
     excerpt: 'A short note on engaging with Ionix engineering and commercial teams around live aerospace and defence programmes.',
     body: [
       '<p>Industry events remain one of the fastest ways to walk drawings, samples and schedule constraints with the people who will quote and build the work. Face-to-face reviews often surface interface details that never make the first email.</p>',
-      '<p>Whether at a major show or a dedicated programme workshop, bring the latest revision, preferred connector families and any known environmental or test requirements — that is enough to start a useful engineering conversation.</p>'
+      '<p>Whether at a major show or a dedicated programme workshop, bring the latest revision, preferred connector families and any known environmental or test requirements. That is enough to start a useful engineering conversation.</p>'
     ].join('\n')
   }
 ];
