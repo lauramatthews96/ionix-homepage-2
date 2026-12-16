@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261216connector">
+  <link rel="stylesheet" href="css/style.css?v=20261216homecerts">
   <link rel="icon" href="images/ionix-logo.png" type="image/png">
 </head>
 <body>
@@ -421,8 +421,8 @@
     </div>
   </section>
 
-  <!-- Certifications -->
-  <section class="certifications section--surface" id="certifications">
+  <!-- Certifications: the approvals at a glance, with the documents on the Quality page -->
+  <section class="certifications section--grid-texture home-certs" id="certifications">
     <div class="container">
       <div class="section-head-row">
         <div class="certifications__intro">
@@ -432,145 +432,51 @@
             <span class="certifications__lead-locations">Across Manchester and Estonia</span>
           </p>
         </div>
-        <a href="quality/" class="btn btn--primary">View Quality &amp; Assurance</a>
+        <a href="quality/#certifications" class="btn btn--primary">View All Certificates</a>
       </div>
 
-      <div class="cert-tabs" role="tablist" aria-label="Certification categories">
-        <button class="cert-tabs__btn is-active" type="button" role="tab" aria-selected="true" aria-controls="panel-uk" id="tab-uk" data-panel="panel-uk">UK</button>
-        <button class="cert-tabs__btn" type="button" role="tab" aria-selected="false" aria-controls="panel-estonia" id="tab-estonia" data-panel="panel-estonia">Estonia</button>
-        <button class="cert-tabs__btn" type="button" role="tab" aria-selected="false" aria-controls="panel-quality" id="tab-quality" data-panel="panel-quality">Quality</button>
-        <button class="cert-tabs__btn" type="button" role="tab" aria-selected="false" aria-controls="panel-governance" id="tab-governance" data-panel="panel-governance">Governance</button>
-      </div>
-
-      <div class="cert-panels">
-        <div class="cert-panel is-active" role="tabpanel" id="panel-uk" aria-labelledby="tab-uk">
-          <div class="cert-grid">
-            <article class="cert-card">
-              <a href="downloads/certificates/Covid-19-Safety-Statement.pdf" target="_blank" rel="noopener noreferrer" class="cert-card__link">
-                <div class="cert-card__preview"><img src="images/certs/Covid-19-Safety-Statement.jpg?v=20261215certs" alt="Covid-19 Safety Statement document preview"></div>
-                <div class="cert-card__info">
-                  <h3 class="cert-card__title">Covid-19 Safety Statement</h3>
-                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
-                </div>
-              </a>
-            </article>
-            <article class="cert-card">
-              <a href="downloads/certificates/ISO-9100-2015-EN-9100-2018.pdf" target="_blank" rel="noopener noreferrer" class="cert-card__link">
-                <div class="cert-card__preview"><img src="images/certs/ISO-9100-2015-EN-9100-2018.jpg?v=20261215certs" alt="EN 9100:2018 certificate preview"></div>
-                <div class="cert-card__info">
-                  <h3 class="cert-card__title">EN 9100:2018</h3>
-                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
-                </div>
-              </a>
-            </article>
-            <article class="cert-card">
-              <a href="downloads/certificates/Cyber-Essentials.pdf" target="_blank" rel="noopener noreferrer" class="cert-card__link">
-                <div class="cert-card__preview"><img src="images/certs/Cyber-Essentials.jpg?v=20261215certs" alt="Cyber Essentials certificate preview"></div>
-                <div class="cert-card__info">
-                  <h3 class="cert-card__title">Cyber Essentials</h3>
-                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
-                </div>
-              </a>
-            </article>
-            <article class="cert-card">
-              <a href="downloads/certificates/ISO14001-2015.pdf" target="_blank" rel="noopener noreferrer" class="cert-card__link">
-                <div class="cert-card__preview"><img src="images/certs/ISO14001-2015.jpg?v=20261215certs" alt="ISO 14001:2015 certificate preview"></div>
-                <div class="cert-card__info">
-                  <h3 class="cert-card__title">ISO 14001:2015</h3>
-                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
-                </div>
-              </a>
-            </article>
-          </div>
-        </div>
-
-        <div class="cert-panel" role="tabpanel" id="panel-estonia" aria-labelledby="tab-estonia" hidden>
-          <div class="cert-grid">
-            <article class="cert-card">
-              <a href="downloads/certificates/ISO14001-2015.pdf" target="_blank" rel="noopener noreferrer" class="cert-card__link">
-                <div class="cert-card__preview"><img src="images/certs/ISO14001-2015.jpg?v=20261215certs" alt="ISO 14001:2015 certificate preview"></div>
-                <div class="cert-card__info">
-                  <h3 class="cert-card__title">ISO 14001:2015</h3>
-                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
-                </div>
-              </a>
-            </article>
-            <article class="cert-card">
-              <a href="downloads/certificates/ISO-9100-2015-EN-9100-2018.pdf" target="_blank" rel="noopener noreferrer" class="cert-card__link">
-                <div class="cert-card__preview"><img src="images/certs/ISO-9100-2015-EN-9100-2018.jpg?v=20261215certs" alt="EN 9100:2018 certificate preview"></div>
-                <div class="cert-card__info">
-                  <h3 class="cert-card__title">EN 9100:2018</h3>
-                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
-                </div>
-              </a>
-            </article>
-          </div>
-        </div>
-
-        <div class="cert-panel" role="tabpanel" id="panel-quality" aria-labelledby="tab-quality" hidden>
-          <div class="cert-grid">
-            <article class="cert-card">
-              <a href="https://www.ionix-systems.com/Resources/Literature/View/Health-And-Safety-Policy" target="_blank" rel="noopener noreferrer" class="cert-card__link">
-                <div class="cert-card__preview"><img src="images/certs/Health-And-Safety-Policy.jpg" alt="Health and Safety Policy document preview"></div>
-                <div class="cert-card__info">
-                  <h3 class="cert-card__title">Health &amp; Safety Policy</h3>
-                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
-                </div>
-              </a>
-            </article>
-            <article class="cert-card">
-              <a href="https://www.ionix-systems.com/Resources/Literature/View/Environment-Policy" target="_blank" rel="noopener noreferrer" class="cert-card__link">
-                <div class="cert-card__preview"><img src="images/certs/Environment-Policy.jpg" alt="Environment Policy document preview"></div>
-                <div class="cert-card__info">
-                  <h3 class="cert-card__title">Environment Policy</h3>
-                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
-                </div>
-              </a>
-            </article>
-            <article class="cert-card">
-              <a href="https://www.ionix-systems.com/Resources/Literature/View/QAP09-0-Supplier-QA-Manual" target="_blank" rel="noopener noreferrer" class="cert-card__link">
-                <div class="cert-card__preview"><img src="images/certs/QAP09-0-Supplier-QA-Manual.jpg" alt="Supplier Quality Manual preview"></div>
-                <div class="cert-card__info">
-                  <h3 class="cert-card__title">Supplier QA Manual</h3>
-                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
-                </div>
-              </a>
-            </article>
-            <article class="cert-card">
-              <a href="https://www.ionix-systems.com/Resources/Literature/View/Quality-Policy" target="_blank" rel="noopener noreferrer" class="cert-card__link">
-                <div class="cert-card__preview"><img src="images/certs/Quality-Policy.jpg" alt="Quality Policy document preview"></div>
-                <div class="cert-card__info">
-                  <h3 class="cert-card__title">Quality Policy</h3>
-                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
-                </div>
-              </a>
-            </article>
-          </div>
-        </div>
-
-        <div class="cert-panel" role="tabpanel" id="panel-governance" aria-labelledby="tab-governance" hidden>
-          <div class="cert-grid">
-            <article class="cert-card">
-              <a href="https://www.ionix-systems.com/Resources/Literature/View/Code-of-Business-Conduct-and-Ethics" target="_blank" rel="noopener noreferrer" class="cert-card__link">
-                <div class="cert-card__preview"><img src="images/certs/Code-of-Business-Conduct-and-Ethics.jpg" alt="Code of Business Conduct and Ethics preview"></div>
-                <div class="cert-card__info">
-                  <h3 class="cert-card__title">Code of Conduct</h3>
-                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
-                </div>
-              </a>
-            </article>
-            <article class="cert-card">
-              <a href="https://www.ionix-systems.com/Resources/Literature/View/Slavery-and-Human-Trafficking-Statement" target="_blank" rel="noopener noreferrer" class="cert-card__link">
-                <div class="cert-card__preview"><img src="images/certs/Slavery-and-Human-Trafficking-Statement.jpg" alt="Slavery and Human Trafficking Statement preview"></div>
-                <div class="cert-card__info">
-                  <h3 class="cert-card__title">Modern Slavery Statement</h3>
-                  <span class="cert-card__action">View <span aria-hidden="true">→</span></span>
-                </div>
-              </a>
-            </article>
-          </div>
-        </div>
-      </div>
+      <ul class="approvals-grid" aria-label="Approvals at a glance">
+        <li class="approval-tile">
+          <span class="approval-tile__mark"><img src="images/certs/EN-9100-mark.jpg" alt="EN 9100 mark"></span>
+          <h3>EN 9100:2018</h3>
+          <p>Aerospace quality management</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark"><img src="images/certs/ISO-9001-2015.jpg" alt="ISO 9001:2015 mark"></span>
+          <h3>ISO 9001:2015</h3>
+          <p>Quality management</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark approval-tile__mark--text" aria-hidden="true">ISO 14001</span>
+          <h3>ISO 14001:2015</h3>
+          <p>Environmental management</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark"><img src="images/certs/Cyber-Essentials-mark.png" alt="Cyber Essentials mark"></span>
+          <h3>Cyber Essentials</h3>
+          <p>Information security</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark"><img src="images/certs/IPC-WHMA-A-620.png" alt="IPC/WHMA-A-620 mark"></span>
+          <h3>IPC/WHMA-A-620</h3>
+          <p>Cable &amp; harness workmanship</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark"><img src="images/certs/JOSCAR.png" alt="JOSCAR mark"></span>
+          <h3>JOSCAR</h3>
+          <p>Registered, defence supply chain</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark approval-tile__mark--text" aria-hidden="true">VG 96927</span>
+          <h3>VG 96927</h3>
+          <p>German defence cable-assembly standard&nbsp;·&nbsp;Estonia</p>
+        </li>
+        <li class="approval-tile">
+          <span class="approval-tile__mark"><img src="images/certs/VDE.svg" alt="VDE mark"></span>
+          <h3>VDE</h3>
+          <p>Approved Place of Manufacture&nbsp;·&nbsp;Estonia</p>
+        </li>
+      </ul>
     </div>
   </section>
 
@@ -636,6 +542,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261216connector"></script>
+  <script src="js/main.js?v=20261216homecerts"></script>
 </body>
 </html>
