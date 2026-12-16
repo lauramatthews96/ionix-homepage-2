@@ -2208,6 +2208,44 @@ address { font-style: normal; }
 .hero-grid-lines--loose {
   z-index: 1;
 }
+/* Uneven hero lines for the inner pages: one off to each side of the content and two further in,
+   which run behind the picture or the text. None sits along the edge of the text or of a picture. */
+.hero-grid-lines--scatter { --hero-line-span: min(440px, 40vw); }
+.hero-grid-lines--scatter .hero-grid-line:nth-child(1) {
+  left: max(10px, calc(var(--grid-line-container) - 58px));
+  opacity: 0.6;
+}
+.hero-grid-lines--scatter .hero-grid-line:nth-child(2) {
+  right: calc(var(--grid-line-container) + var(--hero-line-span) * 0.7);
+  opacity: 0.85;
+}
+.hero-grid-lines--scatter .hero-grid-line:nth-child(3) {
+  right: calc(var(--grid-line-container) + var(--hero-line-span) * 0.17);
+  opacity: 0.5;
+}
+.hero-grid-lines--scatter .hero-grid-line:nth-child(4) {
+  right: max(10px, calc(var(--grid-line-container) - 64px));
+  opacity: 0.45;
+}
+@media (max-width: 1100px) {
+  .hero-grid-lines--scatter { --hero-line-span: min(360px, 42vw); }
+}
+/* Fibre: the film card stops short of the right edge on wide screens, so its two lines follow the card */
+@media (min-width: 769px) {
+  .product-hero--fibre .hero-grid-lines--scatter .hero-grid-line:nth-child(2) {
+    right: auto;
+    left: calc(min(100% - var(--grid-line-container), var(--grid-line-container) + 1254px) - var(--hero-line-span) * 0.7);
+  }
+  .product-hero--fibre .hero-grid-lines--scatter .hero-grid-line:nth-child(3) {
+    right: auto;
+    left: calc(min(100% - var(--grid-line-container), var(--grid-line-container) + 1254px) - var(--hero-line-span) * 0.17);
+  }
+}
+/* Phones: the picture sits centred above the text, so one line runs behind it and one behind the text */
+@media (max-width: 768px) {
+  .hero-grid-lines--scatter .hero-grid-line:nth-child(2) { right: auto; left: 38%; }
+  .hero-grid-lines--scatter .hero-grid-line:nth-child(3) { right: auto; left: 86%; }
+}
 .team-hero-stack {
   position: relative;
   z-index: 2;
