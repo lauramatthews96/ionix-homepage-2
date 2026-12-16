@@ -5563,6 +5563,9 @@ address { font-style: normal; }
   letter-spacing: 0.08em;
   text-transform: uppercase;
   white-space: nowrap;
+  /* Bright blue with a soft glow so it reads as the thing to press */
+  color: #6cbcff;
+  text-shadow: 0 0 8px rgba(94, 180, 255, 0.75), 0 0 20px rgba(94, 180, 255, 0.45);
 }
 .team-voices__play {
   display: flex;
