@@ -186,6 +186,42 @@
     });
   });
 
+  // Team interviews: choosing a person swaps the video and the quote
+  document.querySelectorAll('.team-voices').forEach(function (voices) {
+    var player = voices.querySelector('.team-voices__player');
+    var iframe = player ? player.querySelector('iframe') : null;
+    var people = voices.querySelectorAll('.team-voices__person');
+    var quotes = voices.querySelectorAll('.team-voices__quote');
+    if (!iframe || !people.length) return;
+
+    people.forEach(function (person) {
+      person.addEventListener('click', function () {
+        if (person.classList.contains('is-active')) return;
+        people.forEach(function (other) {
+          other.classList.remove('is-active');
+          other.setAttribute('aria-pressed', 'false');
+        });
+        person.classList.add('is-active');
+        person.setAttribute('aria-pressed', 'true');
+
+        var quoteId = person.getAttribute('data-quote');
+        quotes.forEach(function (quote) {
+          quote.classList.toggle('is-active', quote.id === quoteId);
+        });
+
+        iframe.src = 'https://player.vimeo.com/video/' + person.getAttribute('data-video') +
+          '?title=0&byline=0&portrait=0';
+        iframe.title = person.getAttribute('data-title') || 'Interview';
+
+        // On small screens the list sits under the video, so bring the video back into view
+        var box = player.getBoundingClientRect();
+        if (box.top < 0 || box.bottom > window.innerHeight) {
+          player.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  });
+
   var brochureKey = 'ionix-brochure-bar-v4';
   if (!window.localStorage || localStorage.getItem(brochureKey) !== '1') {
     var scriptEl = document.currentScript || document.querySelector('script[src*="js/main.js"]');
