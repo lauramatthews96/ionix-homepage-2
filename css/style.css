@@ -2115,7 +2115,7 @@ address { font-style: normal; }
   align-self: center;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.4rem;
+  gap: 0.7rem;
   width: min(440px, 40vw);
   overflow: hidden;
 }
