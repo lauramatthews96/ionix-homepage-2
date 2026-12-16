@@ -1845,7 +1845,7 @@ address { font-style: normal; }
 }
 .site-footer__grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 2.1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 2.2fr);
   gap: 2.5rem;
   padding: 2.75rem 0 3.25rem;
 }
@@ -1923,7 +1923,7 @@ address { font-style: normal; }
 }
 .site-footer__linkedin:hover { color: #9ccaf7; }
 @media (max-width: 1100px) {
-  .site-footer__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .site-footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .site-footer__contact { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) {
