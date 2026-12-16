@@ -68,17 +68,30 @@ address { font-style: normal; }
 }
 
 /* Typography */
-.eyebrow {
+/* Section labels sit in a solid box: blue on light sections, white on dark ones */
+.eyebrow,
+.home-banner-text-wrap > .small-label {
   display: block;
+  width: fit-content;
+  max-width: 100%;
+  padding: 0.5rem 0.85rem;
   font-family: var(--font-labels);
   font-size: var(--fs-ui);
   font-weight: 500;
-  letter-spacing: 0.02em;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--blue);
-  margin-bottom: 1.35rem;
+  color: var(--white);
+  background: var(--blue);
 }
-.eyebrow--light { color: rgba(255,255,255,0.6); }
+.eyebrow { margin-bottom: 1.35rem; }
+.section-head-row--center .eyebrow,
+.product-range__intro .eyebrow { margin-inline: auto; }
+.eyebrow--light,
+.home-banner-text-wrap > .small-label {
+  color: var(--blue);
+  background: var(--white);
+}
 
 .section-title {
   font-size: clamp(2.25rem, 4.1vw, 3.5rem);
