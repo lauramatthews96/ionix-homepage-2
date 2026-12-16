@@ -2055,8 +2055,8 @@ address { font-style: normal; }
   background-position: 55% center;
 }
 .product-hero--markets .hero__bg {
-  background-image: url('../images/markets/aerospace.jpg');
-  background-position: center 40%;
+  background-image: url('../images/markets/commercial-airliner-sky.jpg');
+  background-position: center 48%;
 }
 .product-hero--quality .hero__bg {
   background-image: url('../images/quality/mk-test-pass-branded.jpg');
@@ -3305,55 +3305,218 @@ address { font-style: normal; }
 
 /* ===== Markets page ===== */
 .markets-hero .home-1-h1 { max-width: 12ch; }
-.markets-also {
-  padding: 2.75rem 0;
-  background: var(--white);
-  border-bottom: 1px solid var(--gray-border);
-}
-.markets-also__label {
-  display: block;
-  font-family: var(--font-labels);
-  font-size: var(--fs-xs);
-  font-weight: 500;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--blue);
-  margin-bottom: 1rem;
-}
-.markets-also__list {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.65rem;
-  margin: 0;
-  padding: 0;
-}
-.markets-also__list li {
-  padding: 0.55rem 0.95rem;
-  border: 1px solid var(--gray-border);
-  background: var(--section-surface);
-  font-family: var(--font-labels);
-  font-size: var(--fs-xs);
-  font-weight: 500;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  color: var(--text);
-}
 .markets-detail {
   padding: var(--section-y) 0;
 }
-.markets-detail .sector-card {
-  aspect-ratio: 3 / 4.4;
+/* One row per primary market: picture beside its details, alternating sides */
+.market-rows {
+  display: grid;
+  gap: clamp(3.5rem, 6vw, 6rem);
 }
-.markets-detail .sector-card__meta p {
-  max-height: none;
-  opacity: 1;
-  margin-top: 0.35rem;
-  font-size: var(--fs-sm);
+.market-row {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+  scroll-margin-top: 190px;
+}
+.market-row:nth-child(even) .market-row__media { order: 2; }
+.market-row__media {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--gray-bg);
+  box-shadow: 0 18px 48px rgba(15, 23, 42, 0.16);
+}
+.market-row__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+.market-row:hover .market-row__media img { transform: scale(1.04); }
+.market-row__media figcaption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 0.6rem 0.95rem;
+  background: var(--white);
+  font-family: var(--font-labels);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+.market-row__index {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-family: var(--font-labels);
+  font-size: var(--fs-ui);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--blue);
+}
+.market-row__copy h3 {
+  margin-bottom: 1rem;
+  font-size: clamp(2rem, 3.4vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.028em;
+}
+.market-row__lead {
+  max-width: 34rem;
+  margin: 0 0 1.75rem;
+  font-size: clamp(1.15rem, 1.5vw, 1.35rem);
+  line-height: 1.45;
+  color: var(--text);
+}
+.market-row__facts {
+  margin: 0 0 1.9rem;
+  border-top: 1px solid var(--gray-border);
+}
+.market-row__facts > div {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--gray-border);
+}
+.market-row__facts dt {
+  padding-top: 0.2rem;
+  font-family: var(--font-labels);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+.market-row__facts dd {
+  margin: 0;
+  font-size: var(--fs-body);
   line-height: 1.5;
+  color: var(--text);
 }
-.markets-detail .sectors__grid--three .sector-card__meta {
-  padding-right: 1rem;
+.market-row__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+.market-row__link {
+  padding-bottom: 2px;
+  border-bottom: 1px solid currentColor;
+  font-family: var(--font-labels);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+.market-row__link:hover { color: var(--blue-dark); }
+
+/* Also serving: dark picture band with the four secondary sectors */
+.markets-also {
+  position: relative;
+  padding: clamp(4rem, 7vw, 6.5rem) 0;
+  background: #07111f;
+  color: var(--white);
+  overflow: hidden;
+}
+.markets-also__bg,
+.markets-also__overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.markets-also__bg {
+  background: url('../images/rf/app-industrial-rail.jpg') center 62% / cover no-repeat;
+}
+.markets-also__overlay {
+  background: linear-gradient(
+    100deg,
+    rgba(0, 24, 52, 0.95) 0%,
+    rgba(0, 40, 82, 0.86) 50%,
+    rgba(0, 32, 68, 0.7) 100%
+  );
+}
+.markets-also__inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+.markets-also__copy .section-title {
+  margin-bottom: 1.15rem;
+  font-size: clamp(2rem, 3.4vw, 2.9rem);
+  color: var(--white);
+}
+.markets-also__copy p {
+  max-width: 34rem;
+  margin: 0;
+  color: rgba(246, 246, 246, 0.82);
+}
+.markets-also__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.markets-also__grid li {
+  min-height: 9.5rem;
+  padding: 1.4rem 1.4rem 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.markets-also__index {
+  display: block;
+  margin-bottom: 0.7rem;
+  font-family: var(--font-labels);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: #7eb6ef;
+}
+.markets-also__grid h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+.markets-also__grid a {
+  display: inline-block;
+  margin-top: 0.9rem;
+  padding-bottom: 2px;
+  border-bottom: 1px solid currentColor;
+  font-family: var(--font-labels);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #9ccaf7;
+}
+.markets-also__grid a:hover { color: var(--white); }
+.markets-capabilities .equipment-card__body p { font-size: var(--fs-ui); }
+
+@media (max-width: 900px) {
+  .market-row,
+  .markets-also__inner { grid-template-columns: 1fr; }
+  .market-row:nth-child(even) .market-row__media { order: 0; }
+  .market-row__media { aspect-ratio: 4 / 3; }
+  .market-row { scroll-margin-top: 150px; }
+}
+@media (max-width: 520px) {
+  .market-row__facts > div { grid-template-columns: 1fr; gap: 0.25rem; }
+  .markets-also__grid { grid-template-columns: 1fr; }
+  .markets-also__grid li { min-height: 0; }
 }
 
 /* ===== Quality page ===== */

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261216glow">
+  <link rel="stylesheet" href="../css/style.css?v=20261216markets">
   <link rel="icon" href="../images/ionix-logo.png" type="image/png">
 </head>
 <body>
@@ -79,56 +79,217 @@
     </div>
   </section>
 
-  <section class="markets-also" aria-label="Also serving">
-    <div class="container">
-      <span class="markets-also__label">Also serving</span>
-      <ul class="markets-also__list">
-        <li>eVTOL &amp; advanced air mobility</li>
-        <li>Rail &amp; infrastructure</li>
-        <li>Energy &amp; industrial</li>
-        <li>Medical</li>
-      </ul>
+  <section class="product-proof markets-proof" aria-label="Approvals behind each market">
+    <div class="container product-proof__grid product-proof__grid--four">
+      <div class="product-proof__item">
+        <span class="product-proof__value">EN 9100</span>
+        <span class="product-proof__label">Aerospace</span>
+        <p>EN 9100:2018 aerospace quality management.</p>
+      </div>
+      <div class="product-proof__item">
+        <span class="product-proof__value">JOSCAR</span>
+        <span class="product-proof__label">Defence</span>
+        <p>Registered for defence supply chains.</p>
+      </div>
+      <div class="product-proof__item">
+        <span class="product-proof__value">DEF STAN</span>
+        <span class="product-proof__label">Naval &amp; marine</span>
+        <p>Quality systems in accordance with DEF STAN 05-97; data managed in line with DEFCON 659.</p>
+      </div>
+      <div class="product-proof__item">
+        <span class="product-proof__value">100%</span>
+        <span class="product-proof__label">Every build</span>
+        <p>Functional test before shipment, on every build.</p>
+      </div>
     </div>
   </section>
 
-  <section class="sectors markets-detail section--surface" id="primary-markets">
+  <section class="markets-detail section--surface" id="primary-markets">
     <div class="container">
       <div class="sectors__head">
         <span class="eyebrow">Primary Markets</span>
         <h2 class="section-title">Built for the platforms where reliability is non-negotiable.</h2>
       </div>
-      <div class="sectors__grid sectors__grid--three">
-        <article class="sector-card" aria-label="Aerospace">
-          <img src="../images/markets/aerospace.jpg" alt="" class="sector-card__img">
-          <span class="sector-card__overlay" aria-hidden="true"></span>
-          <span class="sector-card__arrow" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </span>
-          <div class="sector-card__meta">
+      <div class="market-rows">
+        <article class="market-row" id="aerospace">
+          <figure class="market-row__media">
+            <img src="../images/sector-aerospace.jpg?v=20261215a" alt="Airliner in a maintenance hangar" width="768" height="1024">
+            <figcaption>Commercial aviation</figcaption>
+          </figure>
+          <div class="market-row__copy">
+            <span class="market-row__index">01</span>
             <h3>Aerospace</h3>
-            <p>Airliners, business jets, and military fixed-wing and rotary aircraft. Airframe, engine, nacelle, wing, thrust-reverser and refuelling electrics, flight-test instrumentation and IFE harnesses.</p>
+            <p class="market-row__lead">Airliners, business jets, and military fixed-wing and rotary aircraft.</p>
+            <dl class="market-row__facts">
+              <div>
+                <dt>On the aircraft</dt>
+                <dd>Airframe, engine, nacelle, wing, thrust-reverser and refuelling electrics</dd>
+              </div>
+              <div>
+                <dt>Also built</dt>
+                <dd>Flight-test instrumentation and IFE harnesses</dd>
+              </div>
+              <div>
+                <dt>In service</dt>
+                <dd>Flying today on leading long-haul commercial aircraft and business jets</dd>
+              </div>
+              <div>
+                <dt>Approval</dt>
+                <dd>EN 9100:2018 aerospace quality management</dd>
+              </div>
+            </dl>
+            <div class="market-row__links">
+              <a href="../cable-harnesses/" class="btn btn--primary">View Cable Harnesses</a>
+              <a href="../blog/routing-constraints-in-airframe-harnesses/" class="market-row__link">Read: routing constraints in airframe harnesses</a>
+            </div>
           </div>
         </article>
-        <article class="sector-card" aria-label="Defence">
-          <img src="../images/markets/defence.jpg" alt="" class="sector-card__img">
-          <span class="sector-card__overlay" aria-hidden="true"></span>
-          <span class="sector-card__arrow" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </span>
-          <div class="sector-card__meta">
+
+        <article class="market-row" id="defence">
+          <figure class="market-row__media">
+            <img src="../images/sector-defense.jpg?v=20261215b" alt="Armoured military vehicle crossing rough terrain" width="768" height="1024">
+            <figcaption>Land defence vehicles</figcaption>
+          </figure>
+          <div class="market-row__copy">
+            <span class="market-row__index">02</span>
             <h3>Defence</h3>
-            <p>Military platforms, defence vehicles and communications. Rugged harnesses, RF assemblies and box builds. JOSCAR registered for defence supply chains.</p>
+            <p class="market-row__lead">Military platforms, defence vehicles and communications.</p>
+            <dl class="market-row__facts">
+              <div>
+                <dt>What we build</dt>
+                <dd>Rugged harnesses, RF assemblies and box builds</dd>
+              </div>
+              <div>
+                <dt>Supply chain</dt>
+                <dd>JOSCAR registered for defence supply chains</dd>
+              </div>
+              <div>
+                <dt>Standard</dt>
+                <dd>VG 96927, the German defence cable-assembly standard, held by Ionix Systems OÜ in Estonia</dd>
+              </div>
+              <div>
+                <dt>Volume</dt>
+                <dd>Volume manufacturing for defence in Tallinn, Estonia</dd>
+              </div>
+            </dl>
+            <div class="market-row__links">
+              <a href="../rf-assemblies/" class="btn btn--primary">View RF Assemblies</a>
+              <a href="../blog/rugged-interconnect-for-defence-platforms/" class="market-row__link">Read: rugged interconnect for defence platforms</a>
+            </div>
           </div>
         </article>
-        <article class="sector-card" aria-label="Naval and marine">
-          <img src="../images/markets/naval.jpg" alt="" class="sector-card__img">
-          <span class="sector-card__overlay" aria-hidden="true"></span>
-          <span class="sector-card__arrow" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </span>
-          <div class="sector-card__meta">
+
+        <article class="market-row" id="naval">
+          <figure class="market-row__media">
+            <img src="../images/sector-naval.jpg?v=20261215c" alt="Aircraft carrier under way at sea" width="768" height="1024">
+            <figcaption>Naval &amp; marine</figcaption>
+          </figure>
+          <div class="market-row__copy">
+            <span class="market-row__index">03</span>
             <h3>Naval &amp; Marine</h3>
-            <p>Cable assemblies, sub-assemblies and box build. Quality systems in accordance with DEF STAN 05-97; data managed in line with DEFCON 659.</p>
+            <p class="market-row__lead">Cable assemblies, sub-assemblies and box build.</p>
+            <dl class="market-row__facts">
+              <div>
+                <dt>Quality systems</dt>
+                <dd>In accordance with DEF STAN 05-97</dd>
+              </div>
+              <div>
+                <dt>Data</dt>
+                <dd>Managed in line with DEFCON 659</dd>
+              </div>
+              <div>
+                <dt>Test</dt>
+                <dd>100% functional test before shipment, on every build</dd>
+              </div>
+            </dl>
+            <div class="market-row__links">
+              <a href="../quality/" class="btn btn--primary">View Quality &amp; Approvals</a>
+              <a href="../blog/interconnect-reliability-at-sea/" class="market-row__link">Read: interconnect reliability at sea</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="markets-also" aria-label="Also serving">
+    <div class="markets-also__bg" aria-hidden="true"></div>
+    <div class="markets-also__overlay" aria-hidden="true"></div>
+    <div class="container markets-also__inner">
+      <div class="markets-also__copy">
+        <span class="eyebrow eyebrow--light">Also serving</span>
+        <h2 class="section-title">Other demanding sectors, built to the same standard.</h2>
+        <p>Our power cable assemblies are built in thousands every week and go into aerospace, electric vehicles, generator sets, wind-turbine converters and rail.</p>
+      </div>
+      <ul class="markets-also__grid">
+        <li>
+          <span class="markets-also__index">01</span>
+          <h3>eVTOL &amp; advanced air mobility</h3>
+        </li>
+        <li>
+          <span class="markets-also__index">02</span>
+          <h3>Rail &amp; infrastructure</h3>
+        </li>
+        <li>
+          <span class="markets-also__index">03</span>
+          <h3>Energy &amp; industrial</h3>
+        </li>
+        <li>
+          <span class="markets-also__index">04</span>
+          <h3>Medical</h3>
+          <a href="../blog/medical-cable-assembly-considerations/">Read the medical article</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="core-services section--grid-texture markets-capabilities" aria-label="Capabilities for every market">
+    <div class="container">
+      <div class="section-head-row">
+        <div>
+          <span class="eyebrow">Capabilities</span>
+          <h2 class="section-title">Specialist interconnect solutions, built to exact standards.</h2>
+        </div>
+        <a href="../manufacturing/" class="btn btn--primary">View Manufacturing</a>
+      </div>
+      <div class="equipment-grid">
+        <article class="equipment-card">
+          <div class="equipment-card__visual">
+            <img src="../images/real/harness-pair.jpg" alt="Cable harness assembly with multi-pin connectors">
+          </div>
+          <div class="equipment-card__body">
+            <div class="equipment-card__tags"><span class="tag">Cable Harnesses</span></div>
+            <h3>Cable Harnesses</h3>
+            <p>Custom-engineered wiring harnesses built to exact specifications for the most demanding applications.</p>
+            <a href="../cable-harnesses/" class="equipment-card__arrow" aria-label="View Cable Harnesses">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="equipment-card">
+          <div class="equipment-card__visual">
+            <img src="../images/service-rf.png" alt="RF coaxial cable assembly">
+          </div>
+          <div class="equipment-card__body">
+            <div class="equipment-card__tags"><span class="tag">RF Assemblies</span></div>
+            <h3>RF Assemblies</h3>
+            <p>High-performance RF cable assemblies including low-loss, phase-matched, wide frequency spectrum, semi-rigid and high-power builds.</p>
+            <a href="../rf-assemblies/" class="equipment-card__arrow" aria-label="View RF Assemblies">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="equipment-card">
+          <div class="equipment-card__visual">
+            <img src="../images/service-fibre.png" alt="Fibre optic connector assembly">
+          </div>
+          <div class="equipment-card__body">
+            <div class="equipment-card__tags"><span class="tag">Fibre Optics</span></div>
+            <h3>Fibre Optic Assemblies</h3>
+            <p>European fibre optic interconnect design and manufacture, including our high-density MT Fibre Optic Assembly supporting up to 72 channels.</p>
+            <a href="../fibre-optics/" class="equipment-card__arrow" aria-label="View Fibre Optic Assemblies">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
           </div>
         </article>
       </div>
