@@ -1396,12 +1396,13 @@ address { font-style: normal; }
   display: flex;
   flex-direction: column;
 }
-/* Two labels sit side by side in this section: the second is light blue so the pair don't match,
-   and its heading takes the italic blue accent */
-.locations-contact__form-col .eyebrow--light {
-  color: #04213f;
-  background: #5eb4ff;
-  box-shadow: 0 0 20px rgba(94, 180, 255, 0.5);
+/* Two labels sit side by side in this section so they don't match: the left one is the very dark
+   navy of the top banner, the right one stays white, and the right heading takes the italic blue accent */
+.locations-contact__map-col .eyebrow--light {
+  color: var(--white);
+  background: #07111f;
+  border: 1px solid rgba(158, 206, 255, 0.35);
+  box-shadow: 0 0 18px rgba(80, 170, 255, 0.35);
 }
 .locations-contact__form-col .locations-contact__title {
   font-style: italic;
