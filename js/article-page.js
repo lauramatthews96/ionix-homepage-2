@@ -53,7 +53,7 @@
     ? (
       '<div class="news-story__gallery">' +
         gallery.map(function (item) {
-          return '<figure><img src="../../' + item.image + '" alt="' + (item.alt || '') + '"></figure>';
+          return '<figure><img src="../../' + item.image + '" alt="' + (item.alt || '') + '" loading="lazy" decoding="async"></figure>';
         }).join('') +
       '</div>'
     )

@@ -41,7 +41,7 @@
     }
     return (
       '<div class="insight-card__media insight-card__media--' + escapeAttr(fit) + '">' +
-        '<img src="' + escapeAttr(imageSrc(article, from)) + '" alt="' + escapeAttr(article.imageAlt || '') + '">' +
+        '<img src="' + escapeAttr(imageSrc(article, from)) + '" alt="' + escapeAttr(article.imageAlt || '') + '" loading="lazy" decoding="async">' +
       '</div>'
     );
   }
