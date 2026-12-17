@@ -5,34 +5,15 @@
   var filters = document.getElementById('blog-filters');
   var empty = document.getElementById('blog-empty');
   var moreBtn = document.getElementById('blog-load-more');
-  var featuredBox = document.getElementById('news-featured');
   if (!grid || !window.IonixArticles) return;
 
   var activeCategory = 'all';
-  var visibleCount = IonixArticles.PAGE_SIZE;
-
-  function featuredArticle() {
-    return IonixArticles.all().find(function (a) { return a.featured; }) || null;
-  }
+  var visibleCount = IonixArticles.all().length;
 
   function filtered() {
     var all = IonixArticles.all();
-    var featured = featuredArticle();
-    var list = activeCategory === 'all'
-      ? all
-      : all.filter(function (a) { return a.category === activeCategory; });
-    if (featured && (activeCategory === 'all' || featured.category === activeCategory)) {
-      list = list.filter(function (a) { return a.slug !== featured.slug; });
-    }
-    return list;
-  }
-
-  function renderFeatured() {
-    if (!featuredBox) return;
-    var featured = featuredArticle();
-    var show = featured && (activeCategory === 'all' || featured.category === activeCategory);
-    featuredBox.hidden = !show;
-    featuredBox.innerHTML = show ? IonixArticles.featuredHTML(featured, 'blog') : '';
+    if (activeCategory === 'all') return all;
+    return all.filter(function (a) { return a.category === activeCategory; });
   }
 
   function renderFilters() {
@@ -50,13 +31,12 @@
     filters.querySelectorAll('.blog-filter').forEach(function (btn) {
       btn.addEventListener('click', function () {
         activeCategory = btn.getAttribute('data-category') || 'all';
-        visibleCount = IonixArticles.PAGE_SIZE;
+        visibleCount = IonixArticles.all().length;
         filters.querySelectorAll('.blog-filter').forEach(function (b) {
           var on = b === btn;
           b.classList.toggle('pill--active', on);
           b.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
-        renderFeatured();
         renderGrid();
       });
     });
@@ -69,7 +49,7 @@
       return IonixArticles.cardHTML(a, 'blog');
     }).join('');
 
-    if (empty) empty.hidden = page.length > 0 || (featuredBox && !featuredBox.hidden);
+    if (empty) empty.hidden = page.length > 0;
 
     if (moreBtn) {
       var hasMore = list.length > visibleCount;
@@ -87,6 +67,5 @@
   }
 
   renderFilters();
-  renderFeatured();
   renderGrid();
 })();

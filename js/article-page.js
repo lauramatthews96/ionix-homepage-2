@@ -41,33 +41,27 @@
     : '';
 
   var fit = article.imageFit || (article.image ? 'photo' : 'none');
-  var hero = article.image
+  var media = article.image
     ? (
-      '<figure class="article-hero article-hero--' + fit + '">' +
-        '<div class="container">' +
-          '<img src="' + IonixArticles.imageSrc(article, 'article') + '" alt="' + (article.imageAlt || '') + '">' +
-        '</div>' +
+      '<figure class="news-story__media">' +
+        '<img src="' + IonixArticles.imageSrc(article, 'article') + '" alt="' + (article.imageAlt || '') + '">' +
       '</figure>'
     )
     : '';
 
   root.innerHTML =
-    '<article class="article-page news-article">' +
-      '<header class="article-header section--grid-texture">' +
-        '<div class="container article-header__inner">' +
-          '<a href="../" class="article-header__back">Back to news</a>' +
-          '<span class="insight-card__category">' + article.category + '</span>' +
-          '<h1 class="article-header__title">' + article.title + '</h1>' +
-          '<div class="article-header__meta">' +
+    '<article class="article-page news-article section--grid-texture">' +
+      '<div class="container">' +
+        '<a href="../" class="article-header__back">Back to news</a>' +
+        '<div class="news-story news-story--' + fit + '">' +
+          media +
+          '<div class="news-story__copy">' +
+            '<span class="insight-card__category">' + article.category + '</span>' +
+            '<h1 class="article-header__title">' + article.title + '</h1>' +
             '<time datetime="' + article.date + '">' + article.dateLabel + '</time>' +
-          '</div>' +
-        '</div>' +
-      '</header>' +
-      hero +
-      '<div class="article-body section--grid-texture">' +
-        '<div class="container">' +
-          '<div class="article-body__inner">' +
-            article.body +
+            '<div class="article-body__inner">' +
+              article.body +
+            '</div>' +
           '</div>' +
         '</div>' +
       '</div>' +
