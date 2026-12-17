@@ -743,7 +743,7 @@ body.video-open { overflow: hidden; }
     align-items: stretch;
   }
   .product-hero--partners .home-banner-title-wrap,
-  .product-hero--about .home-banner-title-wrap { margin-left: 0; }
+  .product-hero--about .home-banner-title-wrap { margin-left: 0; max-width: none; }
   .product-hero--harness .banner-content-wrapper,
   .product-hero--rf .banner-content-wrapper,
   .product-hero--fibre .banner-content-wrapper {
@@ -2287,8 +2287,13 @@ body.video-open { overflow: hidden; }
   background-position: center 48%;
 }
 .product-hero--partners .home-banner-title-wrap {
-  margin-left: 2.75rem;
+  flex: 1 1 560px;
+  max-width: 640px;
+  margin-left: 2rem;
 }
+.partners-hero-stack figure:nth-child(1) img { object-position: 72% 46%; }
+.partners-hero-stack figure:nth-child(2) img { object-position: center 38%; }
+.partners-hero-stack figure:nth-child(3) img { object-position: center 42%; }
 .product-hero--partners .hero__bg {
   background-image: url('../images/partners/paris-air-show.jpg?v=20261215ff');
   background-position: center 40%;
