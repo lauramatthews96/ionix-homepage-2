@@ -38,6 +38,27 @@ window.IONIX_ARTICLES = [
     ].join('\n')
   },
   {
+    slug: 'mspo-kielce-2026',
+    title: 'Ionix Systems at MSPO in Kielce',
+    category: 'Events',
+    date: '2026-09-11',
+    dateLabel: '11 September 2026',
+    image: 'images/news/mspo-kielce-2026.jpg',
+    imageAlt: 'Ionix Systems and Amphenol colleagues at MSPO in Kielce',
+    imageFit: 'photo',
+    excerpt: 'Ionix Systems attended the International Defence Industry Exhibition, MSPO, in Kielce, Poland.',
+    body: [
+      '<p>Dziękuję, Poland.</p>',
+      '<p>Ionix Systems was pleased to attend the International Defence Industry Exhibition, MSPO, in Kielce, Poland.</p>',
+      '<p>Held from 8 to 11 September 2026 at the Targi Kielce Exhibition Centre, the 34th edition broke all previous records. Driven by Poland\'s unprecedented defence spending, projected at nearly 4.8% of its GDP, about $53.8 billion, and broader European rearmament, attendees and analysts viewed the event as a vital operational meeting ground rather than a mere trade show.</p>',
+      '<p>It was great to meet some of our customers, for whom we are immensely grateful.</p>',
+      '<p>It was also exciting to meet potential new customers, as Ionix Systems continues its growth in the defence sector.</p>',
+      '<p>As always, it was a pleasure to see our Amphenol colleagues and Amphenol sister companies. Can we introduce you?</p>',
+      '<p>If we missed you, please contact Craig Waterson to discuss your requirements: <a href="mailto:craig.waterson@ionix-systems.com">craig.waterson@ionix-systems.com</a>.</p>',
+      '<p>See you next year. Do widzenia.</p>'
+    ].join('\n')
+  },
+  {
     slug: 'vde-approved-place-of-manufacture-estonia',
     title: 'VDE approved place of manufacture in Estonia',
     category: 'Approvals',

@@ -6363,6 +6363,7 @@ address { font-style: normal; }
   object-fit: contain;
 }
 .news-story--photo .news-story__media {
+  align-self: start;
   padding: 0;
   background: #07111f;
 }
