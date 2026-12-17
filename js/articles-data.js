@@ -55,6 +55,24 @@ window.IONIX_ARTICLES = [
     ].join('\n')
   },
   {
+    slug: 'see-you-at-farnborough-2026',
+    title: 'See you at Farnborough International Air Show',
+    category: 'Events',
+    date: '2026-07-16',
+    dateLabel: '16 July 2026',
+    image: 'images/news/farnborough-see-you-2026.jpg',
+    imageAlt: 'See you at Farnborough International Airshow, 21 to 23 July 2026, Hall 1, Stand 1210',
+    imageFit: 'document',
+    excerpt: 'Simon Martienssen, Roger Taylor and Craig Waterson will be at Farnborough International Air Show from 21 to 23 July 2026.',
+    body: [
+      '<p>See you at Farnborough International Air Show.</p>',
+      '<p>Simon Martienssen, Roger Taylor and Craig Waterson are in attendance Tuesday to Thursday, 21–23 July 2026, at Hall 1, Stand 1210.</p>',
+      '<p>We are keen to discuss all things aerospace, especially your cable harness, RF and fibre requirements.</p>',
+      '<p>Contact Craig Waterson to arrange a meeting now. We may not be at the stand all day, and we would hate to miss you.</p>',
+      '<p><a href="mailto:craig.waterson@ionix-systems.com">craig.waterson@ionix-systems.com</a><br><a href="mailto:sales@ionix-systems.com">sales@ionix-systems.com</a><br><a href="tel:+447345450345">+44 07345 450345</a></p>'
+    ].join('\n')
+  },
+  {
     slug: 'christopher-millar-30-years',
     title: 'Christopher Millar marks 30 years of service',
     category: 'Company',
