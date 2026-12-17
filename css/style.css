@@ -2131,8 +2131,8 @@ body.video-open { overflow: hidden; }
 
 /* ===== Product / content page heroes: full-bleed, page-specific ===== */
 .product-hero {
-  padding-top: calc(188px + var(--brochure-offset, 0px));
-  padding-bottom: 118px;
+  padding-top: calc(168px + var(--brochure-offset, 0px));
+  padding-bottom: 96px;
 }
 .product-hero .banner-content-wrapper {
   min-height: 420px;
@@ -5218,7 +5218,7 @@ body.video-open { overflow: hidden; }
     padding-top: calc(112px + var(--brochure-offset, 0px));
     padding-bottom: 1.6rem;
   }
-  .product-hero { padding-top: calc(140px + var(--brochure-offset, 0px)); padding-bottom: 90px; }
+  .product-hero { padding-top: calc(124px + var(--brochure-offset, 0px)); padding-bottom: 72px; }
   .product-hero--harness .banner-content-wrapper,
   .product-hero--rf .banner-content-wrapper,
   .product-hero--fibre .banner-content-wrapper {
@@ -6927,8 +6927,8 @@ body.video-open { overflow: hidden; }
   }
 
   .product-hero {
-    padding-top: calc(108px + var(--brochure-offset, 0px));
-    padding-bottom: 1.85rem;
+    padding-top: calc(100px + var(--brochure-offset, 0px));
+    padding-bottom: 1.4rem;
   }
   .product-hero .banner-content-wrapper,
   .banner-content-wrapper {
