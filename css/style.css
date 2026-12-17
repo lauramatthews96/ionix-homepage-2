@@ -1160,11 +1160,7 @@ body.video-open { overflow: hidden; }
 .pillars__bar {
   position: relative;
   z-index: 2;
-  background: rgba(7, 17, 31, 0.72);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border-top: 1px solid rgba(0, 94, 184, 0.35);
-  padding: 1.35rem 0 1.5rem;
+  padding: 0 0 1.5rem;
 }
 .pillars__grid {
   display: grid;
@@ -1173,7 +1169,7 @@ body.video-open { overflow: hidden; }
 }
 .pillar {
   padding: 1.15rem 1.15rem 1.25rem;
-  background: rgba(8, 20, 36, 0.72);
+  background: #07111f;
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-top: 3px solid var(--blue);
 }
@@ -5314,7 +5310,7 @@ body.video-open { overflow: hidden; }
     max-width: none;
     font-size: clamp(1.85rem, 7.4vw, 2.35rem);
   }
-  .pillars__bar { padding: 1.55rem 0 1.7rem; }
+  .pillars__bar { padding: 0 0 1.4rem; }
   .locations-contact .pill {
     min-height: 44px;
     padding: 0.7rem 1rem;
