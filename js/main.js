@@ -166,7 +166,7 @@
     updateInsightsNav();
   }
 
-  var heroPlay = document.querySelector('.hero-video-thumb');
+  var heroPlay = document.querySelector('.hero-play-button');
   var videoLightbox = document.getElementById('video-lightbox');
   if (heroPlay && videoLightbox) {
     var videoFrame = videoLightbox.querySelector('.video-lightbox__frame');

@@ -174,6 +174,30 @@ address { font-style: normal; }
   transition: var(--transition);
 }
 .arrow-button:hover { opacity: 0.9; }
+button.arrow-button {
+  border: 0;
+  cursor: pointer;
+}
+.hero-play-button {
+  padding-left: 14px;
+  gap: 10px;
+}
+.hero-play-button__icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--blue);
+  color: var(--white);
+  padding-left: 2px;
+  flex-shrink: 0;
+}
+.hero-play-button:hover .hero-play-button__icon,
+.hero-play-button:focus-visible .hero-play-button__icon {
+  background: var(--blue-dark);
+}
 
 .tag {
   display: inline-block;
@@ -540,41 +564,6 @@ address { font-style: normal; }
   overflow: hidden;
 }
 
-.hero-video-thumb {
-  position: relative;
-  display: block;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: pointer;
-  line-height: 0;
-}
-.hero-video-thumb:focus-visible {
-  outline: 2px solid var(--white);
-  outline-offset: 3px;
-}
-.hero-video-thumb__play {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 64px;
-  height: 64px;
-  margin: 0;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--blue);
-  color: var(--white);
-  box-shadow: 0 8px 22px rgba(0, 20, 40, 0.35);
-  transform: translate(-50%, -50%);
-  padding-left: 3px;
-}
-.hero-video-thumb:hover .hero-video-thumb__play,
-.hero-video-thumb:focus-visible .hero-video-thumb__play {
-  background: var(--blue-dark);
-}
-
 .banner-product-image {
   width: 100%;
   height: auto;
@@ -593,9 +582,7 @@ address { font-style: normal; }
   display: flex;
   flex-direction: column;
   gap: 6px;
-  max-width: 200px;
-  position: relative;
-  left: 20px;
+  max-width: none;
 }
 
 .video-lightbox {
@@ -671,13 +658,7 @@ body.video-open { overflow: hidden; }
     margin: 0;
     padding: 0 0 1.15rem;
     min-height: 0;
-  }
-  .home-banner-section:not(.product-hero) .banner-product-top-info-wrap,
-  .home-banner-section:not(.product-hero) .banner-product-bottom-info-wrap {
-    display: none;
-  }
-  .home-banner-section:not(.product-hero) .banner-product-frame {
-    border: 0;
+    gap: 10px;
   }
   .home-banner-section { padding-top: calc(112px + var(--brochure-offset, 0px)); padding-bottom: 64px; }
   /* Extra product links: collapse earlier so items stay clickable */
