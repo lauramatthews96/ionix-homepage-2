@@ -6619,6 +6619,29 @@ body.video-open { overflow: hidden; }
   color: var(--text-muted);
 }
 
+/* RF page: three-picture hero, same formation as the harness and fibre pages */
+.product-hero--rf .rf-hero-stack figure:nth-child(1) img { object-position: 68% 46%; }
+.product-hero--rf .rf-hero-stack figure:nth-child(2) img { object-position: 58% 62%; }
+.product-hero--rf .rf-hero-stack figure:nth-child(3) img { object-position: 62% 52%; }
+@media (min-width: 769px) {
+  .product-hero--rf .hero-grid-lines--scatter .hero-grid-line:nth-child(2) {
+    right: calc(var(--grid-line-container) + 3rem + 12px + min(404px, 34.2vw) * 0.7);
+  }
+  .product-hero--rf .hero-grid-lines--scatter .hero-grid-line:nth-child(3) {
+    right: calc(var(--grid-line-container) + 3rem + 12px + min(404px, 34.2vw) * 0.17);
+  }
+}
+@media (max-width: 1100px) {
+  .product-hero--rf .rf-hero-stack { margin-top: 0; }
+}
+@media (max-width: 768px) {
+  .product-hero--rf .rf-hero-stack {
+    order: -1;
+    width: min(364px, 100%);
+    margin: 0 auto 0.75rem;
+  }
+}
+
 /* Fibre page: hero pictures, with polishing and insertion-loss test from the fibre cell */
 .product-hero--fibre .fibre-hero-stack figure:nth-child(1) img { object-position: 68% 52%; }
 .product-hero--fibre .fibre-hero-stack figure:nth-child(2) img { object-position: center 58%; }
@@ -7113,6 +7136,7 @@ body.video-open { overflow: hidden; }
   }
   .team-hero-stack,
   .product-hero--harness .harness-hero-stack,
+  .product-hero--rf .rf-hero-stack,
   .product-hero--fibre .fibre-hero-stack {
     width: 100%;
     max-width: none;
