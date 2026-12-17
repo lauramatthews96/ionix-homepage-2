@@ -400,11 +400,6 @@ button.hero-play-button {
   position: relative;
   list-style: none;
 }
-@media (min-width: 1101px) {
-  .nav-item + .nav-item {
-    border-left: 1px solid var(--gray-border);
-  }
-}
 .nav-link--toggle {
   display: inline-flex;
   align-items: center;
