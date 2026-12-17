@@ -459,6 +459,7 @@ button.arrow-button {
   letter-spacing: 0.03em;
   text-transform: uppercase;
   text-decoration: none;
+  margin-left: 1.25rem;
   transition: background 0.35s ease;
 }
 .nav-button:hover {
@@ -732,7 +733,7 @@ body.video-open { overflow: hidden; }
     pointer-events: auto;
   }
   .nav-dropdown__link { padding: 0.55rem 0; }
-  .nav-button { width: 100%; height: auto; padding: 14px; margin-top: 1rem; }
+  .nav-button { width: 100%; height: auto; padding: 14px; margin-top: 1rem; margin-left: 0; }
 }
 
 @media (max-width: 768px) {
