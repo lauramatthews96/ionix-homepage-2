@@ -6427,11 +6427,13 @@ body.video-open { overflow: hidden; }
   object-position: center 58%;
 }
 .product-related .equipment-card__visual:has(img[src*="DSC09874"]),
+.product-related .equipment-card__visual:has(img[src*="DSC09961"]),
 .product-related .equipment-card__visual:has(img[src*="rf-connector-assemble"]) {
   aspect-ratio: 2.35 / 1;
   background: #07111f;
 }
 .product-related .equipment-card__visual:has(img[src*="DSC09874"]) img,
+.product-related .equipment-card__visual:has(img[src*="DSC09961"]) img,
 .product-related .equipment-card__visual:has(img[src*="rf-connector-assemble"]) img {
   width: 100%;
   height: 100%;
