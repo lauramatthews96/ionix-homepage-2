@@ -5067,6 +5067,37 @@ body.video-open { overflow: hidden; }
 }
 #specifications .product-spec-row:nth-child(odd) { background: #f7fafc; }
 
+/* RF verification: specification table sits where the two pictures were */
+.product-test-band--spec {
+  padding: clamp(2.75rem, 4.5vw, 3.75rem) 0;
+}
+.product-test-band--spec .product-test-band__inner {
+  grid-template-columns: minmax(0, 0.88fr) minmax(340px, 1.12fr);
+  align-items: start;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+.product-test-band__spec .eyebrow { margin-bottom: 0.55rem; }
+.product-test-band__spec-title {
+  margin: 0 0 0.85rem;
+  color: var(--white);
+  font-size: clamp(1.45rem, 2vw, 1.85rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+.product-test-band--spec .product-spec-row {
+  padding: 0.68rem 1rem;
+}
+.product-test-band--spec .equipment-card:hover {
+  border-color: var(--surface-glow-border);
+  box-shadow: var(--surface-glow);
+}
+@media (max-width: 1100px) {
+  .product-test-band--spec .product-test-band__inner {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 1100px) {
   #range .product-range__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   #range .product-range__card { grid-column: span 2; }
