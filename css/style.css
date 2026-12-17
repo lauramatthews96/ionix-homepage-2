@@ -3908,7 +3908,7 @@ body.video-open { overflow: hidden; }
 /* Also serving: dark picture band with the four secondary sectors */
 .markets-also {
   position: relative;
-  padding: clamp(4rem, 7vw, 6.5rem) 0;
+  padding: var(--section-y) 0;
   background: #07111f;
   color: var(--white);
   overflow: hidden;
@@ -3963,6 +3963,27 @@ body.video-open { overflow: hidden; }
   background: rgba(255, 255, 255, 0.07);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
+}
+.markets-also:not(.quality-test) .markets-also__grid {
+  gap: 0.85rem;
+}
+.markets-also:not(.quality-test) .markets-also__grid li {
+  min-height: 0;
+  padding: 1.15rem 1.2rem 1.25rem;
+  background: #07111f;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-top: 3px solid var(--blue);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.markets-also:not(.quality-test) .markets-also__grid h3 {
+  font-size: 1.22rem;
+}
+.markets-also:not(.quality-test) .markets-also__grid p {
+  margin-top: 0.55rem;
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+  color: rgba(246, 246, 246, 0.78);
 }
 .markets-also__index {
   display: block;
@@ -4044,6 +4065,9 @@ body.video-open { overflow: hidden; }
 .quality-certs { scroll-margin-top: 90px; }
 
 /* Test regime: dark picture band with one tile per kind of test */
+.quality-test.markets-also {
+  padding: clamp(4rem, 7vw, 6.5rem) 0;
+}
 .quality-test .markets-also__bg {
   background: url('../images/photoshoot/DSC00040.jpg') center 48% / cover no-repeat;
 }
