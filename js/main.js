@@ -166,6 +166,47 @@
     updateInsightsNav();
   }
 
+  var heroPlay = document.querySelector('.hero-video-thumb');
+  var videoLightbox = document.getElementById('video-lightbox');
+  if (heroPlay && videoLightbox) {
+    var videoFrame = videoLightbox.querySelector('.video-lightbox__frame');
+    var videoClose = videoLightbox.querySelector('.video-lightbox__close');
+    var lastFocus = null;
+
+    function closeHeroVideo() {
+      if (videoLightbox.hidden) return;
+      videoLightbox.hidden = true;
+      videoFrame.innerHTML = '';
+      document.body.classList.remove('video-open');
+      if (lastFocus) lastFocus.focus();
+    }
+
+    function openHeroVideo() {
+      var videoId = heroPlay.getAttribute('data-hero-video');
+      if (!videoId || !videoFrame) return;
+      lastFocus = document.activeElement;
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://player.vimeo.com/video/' + videoId +
+        '?autoplay=1&title=0&byline=0&portrait=0';
+      iframe.title = 'Ionix manufacturing video';
+      iframe.allow = 'autoplay; fullscreen; picture-in-picture';
+      iframe.setAttribute('allowfullscreen', '');
+      videoFrame.innerHTML = '';
+      videoFrame.appendChild(iframe);
+      videoLightbox.hidden = false;
+      document.body.classList.add('video-open');
+      if (videoClose) videoClose.focus();
+    }
+
+    heroPlay.addEventListener('click', openHeroVideo);
+    videoLightbox.querySelectorAll('[data-video-close]').forEach(function (closer) {
+      closer.addEventListener('click', closeHeroVideo);
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') closeHeroVideo();
+    });
+  }
+
   document.querySelectorAll('.hero-video-card').forEach(function (card) {
     var playBtn = card.querySelector('.hero-video-card__play');
     var frame = card.querySelector('.hero-video-card__frame');

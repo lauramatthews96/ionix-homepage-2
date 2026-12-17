@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261216news17">
+  <link rel="stylesheet" href="css/style.css?v=20261217hero">
   <link rel="icon" href="images/ionix-logo.png" type="image/png">
 </head>
 <body>
@@ -96,17 +96,16 @@
             <span class="hero-stat-value">AS/EN 9100 Certified</span>
           </div>
           <div class="banner-product-frame">
-            <div class="banner-product-link-block">
+            <button type="button" class="banner-product-link-block hero-video-thumb" data-hero-video="1255316349" aria-label="Play the Ionix manufacturing video">
               <img src="images/photoshoot/DSC00146.jpg" alt="Circular connector face on a finished assembly" class="banner-product-image">
-            </div>
+              <span class="hero-video-thumb__play" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+              </span>
+            </button>
           </div>
           <div class="banner-product-bottom-info-wrap">
             <span class="small-label">Sectors</span>
             <span class="hero-stat-value">4 Sectors Served</span>
-          </div>
-          <div class="banner-product-side-info-wrap">
-            <span class="small-label">Heritage</span>
-            <span class="hero-stat-value">60 Years</span>
           </div>
         </div>
       </div>
@@ -542,6 +541,14 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261216news17"></script>
+  <div class="video-lightbox" id="video-lightbox" hidden>
+    <div class="video-lightbox__backdrop" data-video-close></div>
+    <div class="video-lightbox__dialog" role="dialog" aria-modal="true" aria-label="Ionix manufacturing video">
+      <button type="button" class="video-lightbox__close" data-video-close aria-label="Close video">Close</button>
+      <div class="video-lightbox__frame"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js?v=20261217hero"></script>
 </body>
 </html>
