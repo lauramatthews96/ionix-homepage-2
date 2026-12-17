@@ -91,6 +91,23 @@ window.IONIX_ARTICLES = [
     ].join('\n')
   },
   {
+    slug: 'eurosatory-2026',
+    title: 'Ionix Systems at Eurosatory in Paris',
+    category: 'Events',
+    date: '2026-06-12',
+    dateLabel: '12 June 2026',
+    image: 'images/news/eurosatory-2026.jpg',
+    imageAlt: 'Visitors at the Eurosatory entrance in Paris',
+    imageFit: 'photo',
+    excerpt: 'Simon Martienssen and Craig Waterson will be at Eurosatory in Paris, Hall 6, Stand D58.',
+    body: [
+      '<p>Eurosatory, Paris, 15–19 June 2026.</p>',
+      '<p>Simon Martienssen and Craig Waterson from Ionix Systems, an Amphenol company, are in attendance Monday to Wednesday.</p>',
+      '<p>Come and say Bonjour at Hall 6, Stand D58.</p>',
+      '<p>We want to talk about defence and security, aerospace, your requirements and challenges, interconnect including cable harness, RF and fibre, the latest Amphenol offerings, and EN 9100, VG and JOSCAR.</p>'
+    ].join('\n')
+  },
+  {
     slug: 'christopher-millar-30-years',
     title: 'Christopher Millar marks 30 years of service',
     category: 'Company',
