@@ -38,6 +38,23 @@ window.IONIX_ARTICLES = [
     ].join('\n')
   },
   {
+    slug: 'bangalore-colleagues-uk-visit',
+    title: 'Shailaja Koujageri and Yashoda K visit the UK headquarters',
+    category: 'Company',
+    date: '2026-09-08',
+    dateLabel: '8 September 2026',
+    image: 'images/news/bangalore-visit-2026.jpg',
+    imageAlt: 'Colleagues from the Bangalore facility at the Ionix Systems UK headquarters',
+    imageFit: 'photo',
+    excerpt: 'Shailaja Koujageri and Yashoda K from the Bangalore facility visited the UK headquarters.',
+    body: [
+      '<p>We are delighted to have welcomed Shailaja Koujageri and Yashoda K to our UK headquarters this week.</p>',
+      '<p>It was a fantastic opportunity to collaborate closely with our talented team from our Bangalore facility. Together, we have been laying the groundwork for exciting future growth, transferring vital new skill sets, and aligning our strategic plans as we look ahead to 2027.</p>',
+      '<p>Cross-border collaboration like this is at the heart of our engineering and manufacturing capability, combining global expertise to drive innovation and deliver excellence for our customers.</p>',
+      '<p>Thank you, Shailaja and Yashoda, for a highly productive week. We look forward to continuing our shared journey.</p>'
+    ].join('\n')
+  },
+  {
     slug: 'mspo-kielce-2026',
     title: 'Ionix Systems at MSPO in Kielce',
     category: 'Events',
