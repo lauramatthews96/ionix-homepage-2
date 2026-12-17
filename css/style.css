@@ -6326,17 +6326,6 @@ address { font-style: normal; }
   pointer-events: none;
   align-self: flex-start;
   width: fit-content;
-  min-height: 0;
-  padding: 0;
-  background: transparent;
-  color: var(--blue);
-  box-shadow: none;
-}
-.insight-card .insight-card__btn:hover {
-  background: transparent;
-  color: var(--blue-dark);
-  box-shadow: none;
-  transform: none;
 }
 .news-article {
   padding: calc(188px + var(--brochure-offset, 0px)) 0 2.5rem;
