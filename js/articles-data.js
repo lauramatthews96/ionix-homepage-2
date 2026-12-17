@@ -38,6 +38,23 @@ window.IONIX_ARTICLES = [
     ].join('\n')
   },
   {
+    slug: 'christopher-millar-30-years',
+    title: 'Christopher Millar marks 30 years of service',
+    category: 'Company',
+    date: '2026-09-02',
+    dateLabel: '2 September 2026',
+    image: 'images/news/christopher-millar-30-years.jpg',
+    imageAlt: 'Christopher Millar, General Manager at Ionix Systems',
+    imageFit: 'photo',
+    excerpt: 'Ionix Systems congratulates General Manager Christopher Millar on 30 years of service.',
+    body: [
+      '<p>Ionix Systems would like to congratulate our General Manager, Christopher Millar, on reaching the incredible milestone of 30 years of service.</p>',
+      '<p>Over the past three decades, Chris’s dedication, guidance, and steady leadership have been central to our growth and success.</p>',
+      '<p>As we look ahead to an exciting future as part of the Amphenol Commercial Air Group and the broader Amphenol Corporation, Chris’s experience and vision will continue to be invaluable in driving our next chapter of growth.</p>',
+      '<p>Thank you, Chris, for 30 years of exceptional service. Please join us in celebrating this outstanding achievement.</p>'
+    ].join('\n')
+  },
+  {
     slug: 'bangalore-colleagues-uk-visit',
     title: 'Shailaja Koujageri and Yashoda K visit the UK headquarters',
     category: 'Company',
