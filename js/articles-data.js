@@ -38,6 +38,23 @@ window.IONIX_ARTICLES = [
     ].join('\n')
   },
   {
+    slug: 'farnborough-airshow-2026',
+    title: 'Ionix Systems at Farnborough International Air Show',
+    category: 'Events',
+    date: '2026-07-22',
+    dateLabel: '22 July 2026',
+    image: 'images/news/farnborough-2026.jpg',
+    imageAlt: 'The Ionix Systems stand at Farnborough International Air Show',
+    imageFit: 'photo',
+    excerpt: 'Ionix Systems was at Farnborough International Air Show, Hall 1, Stand 1210.',
+    body: [
+      '<p>Ionix has sites in the UK and Estonia.</p>',
+      '<p>Do you want to discuss your cable harness requirements with a Rolls-Royce High Performing Supplier?</p>',
+      '<p>Get in touch with Craig Waterson and Simon Martienssen now.</p>',
+      '<p>We are currently at Farnborough International Air Show, Hall 1, Stand 1210.</p>'
+    ].join('\n')
+  },
+  {
     slug: 'christopher-millar-30-years',
     title: 'Christopher Millar marks 30 years of service',
     category: 'Company',
