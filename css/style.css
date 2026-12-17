@@ -2384,6 +2384,51 @@ body.video-open { overflow: hidden; }
 }
 .team-hero-stack figure:nth-child(2) img { object-position: center 46%; }
 .team-hero-stack figure:nth-child(3) img { object-position: center 48%; }
+.hero-interview {
+  grid-column: 1;
+  grid-row: 2;
+  align-self: end;
+  justify-self: stretch;
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 0;
+  padding: 0;
+  border: 1px solid rgba(246, 246, 246, 0.28);
+  background: #07111f;
+  cursor: pointer;
+  overflow: hidden;
+  line-height: 0;
+}
+.hero-interview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+  display: block;
+}
+.hero-interview__play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 36px;
+  height: 36px;
+  margin: -18px 0 0 -18px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--blue);
+  color: var(--white);
+  box-shadow: 0 6px 16px rgba(0, 20, 40, 0.35);
+  padding-left: 2px;
+}
+.hero-interview:hover .hero-interview__play,
+.hero-interview:focus-visible .hero-interview__play {
+  background: var(--blue-dark);
+}
 .team-hero-stack figcaption {
   position: absolute;
   left: 0;

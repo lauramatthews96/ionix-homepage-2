@@ -173,7 +173,7 @@
     updateInsightsNav();
   }
 
-  var heroPlay = document.querySelector('.hero-play-button');
+  var heroPlay = document.querySelector('.hero-play-button, .hero-interview');
   var videoLightbox = document.getElementById('video-lightbox');
   if (heroPlay && videoLightbox) {
     var videoFrame = videoLightbox.querySelector('.video-lightbox__frame');
@@ -195,7 +195,7 @@
       var iframe = document.createElement('iframe');
       iframe.src = 'https://player.vimeo.com/video/' + videoId +
         '?autoplay=1&title=0&byline=0&portrait=0';
-      iframe.title = 'Ionix manufacturing video';
+      iframe.title = heroPlay.getAttribute('data-hero-video-title') || 'Ionix manufacturing video';
       iframe.allow = 'autoplay; fullscreen; picture-in-picture';
       iframe.setAttribute('allowfullscreen', '');
       videoFrame.innerHTML = '';
