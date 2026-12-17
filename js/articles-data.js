@@ -73,6 +73,24 @@ window.IONIX_ARTICLES = [
     ].join('\n')
   },
   {
+    slug: 'en9100-recertification-2026',
+    title: 'Ionix Systems passes its EN 9100 recertification',
+    category: 'Approvals',
+    date: '2026-07-14',
+    dateLabel: '14 July 2026',
+    image: 'images/news/bsi-as-en-9100.png',
+    imageAlt: 'BSI AS/EN 9100 certified mark for aviation, space and defence',
+    imageFit: 'document',
+    excerpt: 'Ionix Systems has passed its EN 9100 recertification.',
+    body: [
+      '<p>Ionix Systems are pleased to report that we have passed our EN 9100 recertification.</p>',
+      '<p>Having an ISO 9001 certification provides businesses with an internationally recognised playbook to optimise operations, reduce errors, and demonstrate a verified commitment to quality. It is widely used by organisations across all industries to build customer trust, ensure consistent service delivery, and secure new contracts.</p>',
+      '<p>Are you on the lookout for a quality harness supplier?</p>',
+      '<p>Discuss your requirements with a trusted Rolls-Royce High Performing Supplier now.</p>',
+      '<p><a href="mailto:craig.waterson@ionix-systems.com">craig.waterson@ionix-systems.com</a><br><a href="mailto:sales@ionix-systems.com">sales@ionix-systems.com</a><br><a href="tel:+447345450345">+44 07345 450345</a></p>'
+    ].join('\n')
+  },
+  {
     slug: 'christopher-millar-30-years',
     title: 'Christopher Millar marks 30 years of service',
     category: 'Company',
