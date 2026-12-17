@@ -4720,12 +4720,6 @@ body.video-open { overflow: hidden; }
   color: var(--white);
   transform: translateY(-50%);
 }
-.contact-page-map {
-  position: relative;
-  z-index: 1;
-  margin: 1.5rem auto 0;
-  max-width: 920px;
-}
 .contact-step__num {
   display: inline-flex;
   align-items: center;
