@@ -5,15 +5,34 @@
   var filters = document.getElementById('blog-filters');
   var empty = document.getElementById('blog-empty');
   var moreBtn = document.getElementById('blog-load-more');
+  var featuredBox = document.getElementById('news-featured');
   if (!grid || !window.IonixArticles) return;
 
   var activeCategory = 'all';
   var visibleCount = IonixArticles.PAGE_SIZE;
 
+  function featuredArticle() {
+    return IonixArticles.all().find(function (a) { return a.featured; }) || null;
+  }
+
   function filtered() {
     var all = IonixArticles.all();
-    if (activeCategory === 'all') return all;
-    return all.filter(function (a) { return a.category === activeCategory; });
+    var featured = featuredArticle();
+    var list = activeCategory === 'all'
+      ? all
+      : all.filter(function (a) { return a.category === activeCategory; });
+    if (featured && (activeCategory === 'all' || featured.category === activeCategory)) {
+      list = list.filter(function (a) { return a.slug !== featured.slug; });
+    }
+    return list;
+  }
+
+  function renderFeatured() {
+    if (!featuredBox) return;
+    var featured = featuredArticle();
+    var show = featured && (activeCategory === 'all' || featured.category === activeCategory);
+    featuredBox.hidden = !show;
+    featuredBox.innerHTML = show ? IonixArticles.featuredHTML(featured, 'blog') : '';
   }
 
   function renderFilters() {
@@ -37,6 +56,7 @@
           b.classList.toggle('pill--active', on);
           b.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
+        renderFeatured();
         renderGrid();
       });
     });
@@ -49,7 +69,7 @@
       return IonixArticles.cardHTML(a, 'blog');
     }).join('');
 
-    if (empty) empty.hidden = page.length > 0;
+    if (empty) empty.hidden = page.length > 0 || (featuredBox && !featuredBox.hidden);
 
     if (moreBtn) {
       var hasMore = list.length > visibleCount;
@@ -67,5 +87,6 @@
   }
 
   renderFilters();
+  renderFeatured();
   renderGrid();
 })();

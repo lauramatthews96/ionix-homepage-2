@@ -1,5 +1,5 @@
 /**
- * Shared insight-card rendering for homepage, /blog listing and related strips.
+ * Shared news-card rendering for the news listing and related stories.
  */
 (function (global) {
   'use strict';
@@ -16,25 +16,67 @@
     return articles().find(function (a) { return a.slug === slug; }) || null;
   }
 
-  /**
-   * @param {string} slug
-   * @param {'root'|'blog'|'article'} from: path context for relative links
-   */
   function articleHref(slug, from) {
     if (from === 'blog') return slug + '/';
     if (from === 'article') return '../' + slug + '/';
     return 'blog/' + slug + '/';
   }
 
+  function imageSrc(article, from) {
+    if (!article.image) return '';
+    if (from === 'blog') return '../' + article.image;
+    if (from === 'article') return '../../' + article.image;
+    return article.image;
+  }
+
+  function mediaHTML(article, from) {
+    var fit = article.imageFit || (article.image ? 'photo' : 'none');
+    if (!article.image || fit === 'none') {
+      return (
+        '<div class="insight-card__media insight-card__media--plain">' +
+          '<span>' + escapeHTML(article.dateLabel) + '</span>' +
+        '</div>'
+      );
+    }
+    return (
+      '<div class="insight-card__media insight-card__media--' + escapeAttr(fit) + '">' +
+        '<img src="' + escapeAttr(imageSrc(article, from)) + '" alt="' + escapeAttr(article.imageAlt || '') + '">' +
+      '</div>'
+    );
+  }
+
   function cardHTML(article, from) {
     return (
       '<article class="insight-card" data-category="' + escapeAttr(article.category) + '">' +
-        '<img src="' + escapeAttr(article.image) + '" alt="' + escapeAttr(article.imageAlt || '') + '">' +
-        '<div class="insight-card__body">' +
+        '<a class="insight-card__link" href="' + escapeAttr(articleHref(article.slug, from)) + '">' +
+          mediaHTML(article, from) +
+          '<div class="insight-card__body">' +
+            '<span class="insight-card__category">' + escapeHTML(article.category) + '</span>' +
+            '<h3>' + escapeHTML(article.title) + '</h3>' +
+            '<time datetime="' + escapeAttr(article.date) + '">' + escapeHTML(article.dateLabel) + '</time>' +
+            '<p class="insight-card__excerpt">' + escapeHTML(article.excerpt || '') + '</p>' +
+            '<span class="insight-card__btn">Read story</span>' +
+          '</div>' +
+        '</a>' +
+      '</article>'
+    );
+  }
+
+  function featuredHTML(article, from) {
+    var fit = article.imageFit || 'photo';
+    var media = article.image
+      ? '<figure class="news-featured__media news-featured__media--' + escapeAttr(fit) + '"><img src="' + escapeAttr(imageSrc(article, from)) + '" alt="' + escapeAttr(article.imageAlt || '') + '"></figure>'
+      : '';
+    return (
+      '<article class="news-featured">' +
+        media +
+        '<div class="news-featured__copy">' +
+          '<span class="eyebrow">Latest news</span>' +
           '<span class="insight-card__category">' + escapeHTML(article.category) + '</span>' +
-          '<h3>' + escapeHTML(article.title) + '</h3>' +
+          '<h2>' + escapeHTML(article.title) + '</h2>' +
           '<time datetime="' + escapeAttr(article.date) + '">' + escapeHTML(article.dateLabel) + '</time>' +
-          '<a href="' + escapeAttr(articleHref(article.slug, from)) + '" class="insight-card__btn">Read Full Article</a>' +
+          '<p>' + escapeHTML(article.excerpt || '') + '</p>' +
+          '<a href="' + escapeAttr(articleHref(article.slug, from)) + '" class="btn btn--primary">Read the story</a>' +
         '</div>' +
       '</article>'
     );
@@ -65,7 +107,9 @@
     all: articles,
     bySlug: bySlug,
     cardHTML: cardHTML,
+    featuredHTML: featuredHTML,
     articleHref: articleHref,
+    imageSrc: imageSrc,
     related: related,
     categories: function () { return (global.IONIX_ARTICLE_CATEGORIES || []).slice(); }
   };

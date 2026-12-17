@@ -13,7 +13,7 @@
   var root = document.getElementById('article-root');
   if (!article || !root) {
     if (root) {
-      root.innerHTML = '<div class="container article-missing"><p>This article could not be found.</p><p><a href="../" class="btn btn--primary">Back to all articles</a></p></div>';
+      root.innerHTML = '<div class="container article-missing"><p>This story could not be found.</p><p><a href="../" class="btn btn--primary">Back to news</a></p></div>';
     }
     return;
   }
@@ -22,49 +22,53 @@
   var meta = document.querySelector('meta[name="description"]');
   if (meta) meta.setAttribute('content', article.excerpt || article.title);
 
-  var readTime = article.readTime
-    ? '<span class="article-header__meta-item">' + article.readTime + '</span>'
-    : '';
-
   var related = IonixArticles.related(article, 3);
   var relatedHTML = related.length
     ? (
-      '<section class="article-related section--grid-texture" aria-label="Related articles">' +
+      '<section class="article-related section--grid-texture" aria-label="More news">' +
         '<div class="container">' +
           '<header class="article-related__intro">' +
-            '<span class="eyebrow">Related Articles</span>' +
-            '<h2 class="section-title">Continue reading</h2>' +
+            '<span class="eyebrow">More news</span>' +
+            '<h2 class="section-title">Other stories from Ionix. <em>Approvals, awards and events.</em></h2>' +
           '</header>' +
           '<div class="blog-grid">' +
             related.map(function (a) { return IonixArticles.cardHTML(a, 'article'); }).join('') +
           '</div>' +
-          '<p class="article-related__all"><a href="../" class="btn btn--primary">View All Articles</a></p>' +
+          '<p class="article-related__all"><a href="../" class="btn btn--primary">View all news</a></p>' +
         '</div>' +
       '</section>'
     )
     : '';
 
+  var fit = article.imageFit || (article.image ? 'photo' : 'none');
+  var hero = article.image
+    ? (
+      '<figure class="article-hero article-hero--' + fit + '">' +
+        '<div class="container">' +
+          '<img src="' + IonixArticles.imageSrc(article, 'article') + '" alt="' + (article.imageAlt || '') + '">' +
+        '</div>' +
+      '</figure>'
+    )
+    : '';
+
   root.innerHTML =
-    '<article class="article-page">' +
-      '<header class="article-header">' +
+    '<article class="article-page news-article">' +
+      '<header class="article-header section--grid-texture">' +
         '<div class="container article-header__inner">' +
-          '<a href="../" class="article-header__back">← All articles</a>' +
+          '<a href="../" class="article-header__back">Back to news</a>' +
           '<span class="insight-card__category">' + article.category + '</span>' +
           '<h1 class="article-header__title">' + article.title + '</h1>' +
           '<div class="article-header__meta">' +
             '<time datetime="' + article.date + '">' + article.dateLabel + '</time>' +
-            readTime +
           '</div>' +
         '</div>' +
       '</header>' +
-      '<figure class="article-hero">' +
+      hero +
+      '<div class="article-body section--grid-texture">' +
         '<div class="container">' +
-          '<img src="' + article.image + '" alt="' + (article.imageAlt || '') + '">' +
-        '</div>' +
-      '</figure>' +
-      '<div class="article-body">' +
-        '<div class="container article-body__inner">' +
-          article.body +
+          '<div class="article-body__inner">' +
+            article.body +
+          '</div>' +
         '</div>' +
       '</div>' +
     '</article>' +

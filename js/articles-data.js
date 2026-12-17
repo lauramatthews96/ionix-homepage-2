@@ -1,153 +1,431 @@
 /**
- * Static technical insights content.
- * PLACEHOLDER: confirm with Ionix before launch: real titles, dates, and bodies may not exist yet.
- * Swap this file (or a future CMS feed) without changing listing/article templates.
+ * Ionix Systems news, taken from the company news archive.
  */
 window.IONIX_ARTICLES = [
   {
-    slug: 'why-cable-harness-design-matters',
-    title: 'Why Cable Harness Design Matters Before Production Begins',
-    category: 'Aerospace',
-    date: '2026-01-21',
-    dateLabel: 'Jan 21, 2026',
-    readTime: '6 min read',
-    image: '/images/service-harness.png',
-    imageAlt: 'Cable harness assembly with multi-pin connectors',
-    excerpt: 'Early harness decisions lock in routing, connectors and test strategy long before a first article hits the bench.',
+    slug: 'vde-approved-place-of-manufacture-estonia',
+    title: 'VDE approved place of manufacture in Estonia',
+    category: 'Approvals',
+    date: '2025-07-03',
+    dateLabel: '3 July 2025',
+    featured: true,
+    image: 'images/news/vde-estonia-2025.jpg',
+    imageAlt: 'VDE Approved Place of Manufacture certificate for Ionix Systems OÜ, Kuressaare',
+    imageFit: 'document',
+    excerpt: 'The Estonia site has been recognised as a VDE Approved Place of Manufacture.',
     body: [
-      '<p>In aerospace programmes, the interconnect is rarely the headline system until a late design change forces a harness rewrite, a connector re-qualification or a schedule slip. The difference between a clean first article and a costly rework loop is usually decided months earlier, when routing, shielding and build strategy are still on paper.</p>',
-      '<h2>Design for manufacture, not just for the drawing</h2>',
-      '<p>A harness that meets the schematic can still be impractical to build, inspect or repair. Branching geometry, breakout lengths and connector orientation need to be agreed with manufacturing before tooling and work instructions are frozen. Prototype builds are the cheapest place to surface those constraints.</p>',
-      '<blockquote class="article-pullquote">Share a drawing early. A short engineering review often saves a full redesign later.</blockquote>',
-      '<p>Ionix engineering teams routinely review customer drawings and BOMs under NDA, calling out cost, lead-time and test implications before series pricing is locked. That conversation is most valuable before the first production lot is scheduled.</p>',
-      '<h2>What to bring to the first conversation</h2>',
-      '<p>Drawings, environmental requirements, preferred connector families and any sample assemblies already in use give the clearest path to a quotation and a realistic prototype plan. Where interfaces are still fluid, a controlled prototype stage is often the right next step.</p>'
+      '<p>We are proud to announce that our site in Estonia has officially been recognised as a VDE Approved Place of Manufacture.</p>',
+      '<p>This certification reflects the quality, consistency and technical standard of our manufacturing operations. VDE approval is one of the most respected marks in electrical and electronic standards. Achieving this status means our Estonia facility meets the production quality and traceability required for VDE-certified products.</p>',
+      '<h2>What this means for our customers</h2>',
+      '<ul>',
+        '<li>Production of VDE-certified components directly from Estonia</li>',
+        '<li>Faster lead times and more agile delivery across European markets</li>',
+        '<li>Confidence in our commitment to quality and regulatory compliance</li>',
+        '<li>Support for scaling production of complex interconnect systems</li>',
+      '</ul>',
+      '<p>Thank you to the team who made this possible. Their dedication and expertise have brought us to this next chapter.</p>'
     ].join('\n')
   },
   {
-    slug: 'material-selection-rf-assembly-performance',
-    title: 'How Material Selection Impacts RF Assembly Performance',
-    category: 'Quality',
-    date: '2026-01-21',
-    dateLabel: 'Jan 21, 2026',
-    readTime: '5 min read',
-    image: '/images/service-rf.png',
-    imageAlt: 'RF coaxial cable assembly',
-    excerpt: 'Cable dielectric, connector plating and bend control all show up in insertion loss and VSWR long before final test.',
+    slug: 'welcomes-amphenol-india',
+    title: 'Ionix Systems welcomes Amphenol India',
+    category: 'Company',
+    date: '2024-06-14',
+    dateLabel: '14 June 2024',
+    image: 'images/news/amphenol-india-2024.jpg',
+    imageAlt: 'Ionix Systems and Amphenol India colleagues together',
+    imageFit: 'photo',
+    excerpt: 'Amphenol India colleagues visited Ionix, continuing a partnership built on joint projects.',
     body: [
-      '<p>RF performance is not only a function of connector choice. Dielectric materials, jacket systems, plating and the mechanical path the cable takes through the platform all influence insertion loss, phase stability and return loss over temperature and vibration.</p>',
-      '<h2>Match the cable to the environment</h2>',
-      '<p>Low-loss dielectrics and carefully controlled impedance help on paper; they only hold in service if the assembly can tolerate the bend radii, clamp points and thermal cycle the platform demands. Over-specifying a cable that cannot be formed or routed cleanly creates scrap and unstable measurements.</p>',
-      '<figure class="article-figure"><img src="/images/rf/rf-test-bench.jpg" alt="RF test bench"><figcaption>Electrical verification confirms that material and process choices survive the build, not only the datasheet.</figcaption></figure>',
-      '<p>A disciplined RF build process pairs material selection with forming, termination and 100% electrical test against the agreed specification, so quality evidence travels with the assembly.</p>'
+      '<p>Ionix Systems is thrilled to extend a warm welcome to our business partners from Amphenol India. Continued collaboration has been instrumental in our work towards innovation and excellence. Together, we have achieved significant milestones delivering on joint projects.</p>',
+      '<p>Our partnership is built on trust, commitment and mutual growth. We are excited to continue our joint efforts and look forward to many more years of collaboration.</p>'
     ].join('\n')
   },
   {
-    slug: 'as9100-explained-for-customers',
-    title: 'AS9100 Explained: What It Means for Our Customers',
-    category: 'Defence',
-    date: '2026-01-21',
-    dateLabel: 'Jan 21, 2026',
-    readTime: '7 min read',
-    image: '/images/sector-defense.jpg',
-    imageAlt: 'Defence tactical vehicle in rugged terrain',
-    excerpt: 'AS9100 is more than a wall certificate. It shapes how configuration, traceability and non-conformance are handled on every build.',
+    slug: 'aircraft-interiors-expo-2024',
+    title: 'Ionix exhibiting at Aircraft Interiors Expo, May 2024',
+    category: 'Events',
+    date: '2024-04-19',
+    dateLabel: '19 April 2024',
+    image: 'images/news/aircraft-interiors-2024.jpg',
+    imageAlt: 'Aircraft Interiors Expo banner for the Amphenol stand',
+    imageFit: 'mark',
+    excerpt: 'Ionix exhibited at Aircraft Interiors Expo in Hamburg from 28 to 30 May 2024.',
     body: [
-      '<p>AS9100 / EN9100 sets the quality-management baseline many aerospace and defence primes expect from interconnect suppliers. For customers, the practical question is not whether a certificate exists, but how that system shows up in change control, traceability and release documentation.</p>',
-      '<h2>Configuration and traceability</h2>',
-      '<p>Part numbers, revision status, materials and process records need to stay aligned from quotation through first article and series delivery. When a connector or wire lot changes, the quality system should make the impact visible before product ships.</p>',
-      '<blockquote class="article-pullquote">Certification matters most when something changes, and the record can prove what shipped.</blockquote>',
-      '<p>Ionix maintains accredited quality systems across its manufacturing footprint and supports programmes with the test evidence and documentation packs primes expect at FAI and beyond.</p>'
+      '<p>Ionix exhibited at the Aircraft Interiors Expo from 28 to 30 May 2024 in Hamburg.</p>',
+      '<p>Visitors could meet the team on the Amphenol stand, C6120, to discuss specialist cable and harness requirements.</p>',
+      '<p><a href="https://www.aircraftinteriorsexpo.com/en-gb.html" target="_blank" rel="noopener noreferrer">Aircraft Interiors Expo</a></p>'
     ].join('\n')
   },
   {
-    slug: 'routing-constraints-in-airframe-harnesses',
-    title: 'Routing Constraints That Shape Airframe Harness Builds',
-    category: 'Aerospace',
-    date: '2026-01-14',
-    dateLabel: 'Jan 14, 2026',
-    readTime: '5 min read',
-    image: '/images/markets/aerospace.jpg',
-    imageAlt: 'Aerospace platform context for interconnect programmes',
-    excerpt: 'Clamp points, segregation rules and service loops determine whether a harness design survives installation.',
+    slug: 'rolls-royce-hpsg-2024',
+    title: 'Confirmed in the Rolls-Royce High Performing Supplier Group for 2024',
+    category: 'Awards',
+    date: '2024-04-01',
+    dateLabel: '1 April 2024',
+    image: 'images/news/rolls-royce-hpsg-2024.jpg',
+    imageAlt: 'Rolls-Royce High Performing Supplier Group letter confirming Ionix membership for 2024',
+    imageFit: 'document',
+    excerpt: 'As a founder member, Ionix Systems was confirmed in the Rolls-Royce High Performing Supplier Group for another year.',
     body: [
-      '<p>Airframe harnesses live in a crowded envelope. Segregation between power and sensitive signals, clamp spacing, chafe protection and service loops all constrain how a drawing translates into a buildable loom.</p>',
-      '<h2>Installation is part of the design</h2>',
-      '<p>A harness that cannot be dressed without stressing terminations will not stay reliable in service. Early collaboration between design authority and manufacturing helps lock routing assumptions before production tooling is committed.</p>',
-      '<p>Where platforms reuse legacy interfaces, sample assemblies and surveyed routes are often as valuable as the CAD model.</p>'
+      '<p>As a founder member, Ionix Systems is delighted to be confirmed as a member of the Rolls-Royce High Performing Supplier Group for another year.</p>',
+      '<p>Thank you to our employees and suppliers who make this possible.</p>'
     ].join('\n')
   },
   {
-    slug: 'rugged-interconnect-for-defence-platforms',
-    title: 'Building Rugged Interconnect for Defence Platforms',
-    category: 'Defence',
-    date: '2026-01-08',
-    dateLabel: 'Jan 8, 2026',
-    readTime: '6 min read',
-    image: '/images/rf/app-defence.jpg',
-    imageAlt: 'Defence interconnect application',
-    excerpt: 'Shock, vibration and field maintenance drive connector choice, strain relief and test depth on defence harnesses.',
+    slug: 'paris-airshow-2023',
+    title: 'Amphenol and Ionix Systems at the 2023 Paris Air Show',
+    category: 'Events',
+    date: '2023-07-06',
+    dateLabel: '6 July 2023',
+    image: 'images/news/paris-airshow-2023.jpg',
+    imageAlt: 'Amphenol exhibition stand at the Paris Air Show',
+    imageFit: 'photo',
+    excerpt: 'Ionix attended the Paris Air Show, showing products and capabilities on the Amphenol stand.',
     body: [
-      '<p>Defence platforms punish interconnects: vibration, thermal shock, moisture and the need for field-maintainable interfaces. Connector series, backshells and strain-relief methods have to be chosen for the environment, not only for pin count.</p>',
-      '<h2>Prove it before series</h2>',
-      '<p>Prototype and first-article stages are where environmental and electrical requirements are validated together. Clear acceptance criteria (continuity, insulation resistance and VSWR, where relevant) keep qualification honest.</p>',
-      '<p>Documented processes and full test certification then support scheduled series delivery without reinventing the evidence pack on every lot.</p>'
+      '<p>Ionix Systems attended the Paris Air Show, showcasing our products and capabilities on the Amphenol stand.</p>',
+      '<p>If you missed the show, a virtual tour of the Amphenol stand was shared afterwards: walk through the booth, see the Amphenol offer, and open further content.</p>',
+      '<p><a href="https://lnkd.in/esJsRThW" target="_blank" rel="noopener noreferrer">Virtual tour of the Amphenol stand</a></p>'
     ].join('\n')
   },
   {
-    slug: 'interconnect-reliability-at-sea',
-    title: 'Interconnect Reliability for Naval & Marine Programmes',
-    category: 'Naval & Marine',
-    date: '2025-12-12',
-    dateLabel: 'Dec 12, 2025',
-    readTime: '5 min read',
-    image: '/images/sector-naval.jpg',
-    imageAlt: 'Naval and marine platform context',
-    excerpt: 'Salt, moisture and long maintenance intervals raise the bar for sealing, materials and inspection at sea.',
+    slug: 'estonia-welcomes-amphenol-india',
+    title: 'Ionix Systems Estonia welcomes the Amphenol India team',
+    category: 'Company',
+    date: '2023-05-25',
+    dateLabel: '25 May 2023',
+    image: 'images/news/estonia-amphenol-india-2023.jpg',
+    imageAlt: 'Ionix Systems Estonia team with colleagues from Amphenol India on the production floor',
+    imageFit: 'photo',
+    excerpt: 'The Estonia team welcomed colleagues from Amphenol India to share ideas and experience.',
     body: [
-      '<p>Marine and naval environments combine moisture, salt and long intervals between deep maintenance. Jacket materials, connector sealing and corrosion-resistant finishes are not optional extras. They are part of the reliability case.</p>',
-      '<h2>Design for inspection and life</h2>',
-      '<p>Assemblies that can be inspected, tested and replaced without dismantling half the platform reduce through-life cost. That starts with connector access, labelling and documentation that matches how the vessel is actually maintained.</p>'
+      '<p>Ionix Systems Estonia was delighted to welcome the Amphenol India team, to work and build on our continuing relationship, and to share ideas and experience to better serve our customers.</p>'
     ].join('\n')
   },
   {
-    slug: 'medical-cable-assembly-considerations',
-    title: 'Cable Assembly Considerations for Medical Equipment',
-    category: 'Medical',
-    date: '2025-11-28',
-    dateLabel: 'Nov 28, 2025',
-    readTime: '4 min read',
-    image: '/images/sector-medical.jpg',
-    imageAlt: 'Medical equipment interconnect context',
-    excerpt: 'Cleanliness, flex life and documentation expectations sit alongside electrical performance in medical builds.',
+    slug: 'rolls-royce-hpsg-2023',
+    title: 'Confirmed in the Rolls-Royce High Performing Supplier Group for 2023',
+    category: 'Awards',
+    date: '2023-04-04',
+    dateLabel: '4 April 2023',
+    image: 'images/news/rolls-royce-hpsg-2023.png',
+    imageAlt: 'Rolls-Royce High Performing Supplier Group 2023 mark',
+    imageFit: 'mark',
+    excerpt: 'Ionix was confirmed as a member of the Rolls-Royce High Performing Supplier Group for another year.',
     body: [
-      '<p>Medical equipment interconnects often combine fine-pitch signals, repeated flex and heightened expectations for cleanliness and traceability. Material choices and process controls need to reflect that mix from the first prototype.</p>',
-      '<h2>Process discipline travels with the product</h2>',
-      '<p>Clear work instructions, lot traceability and defined inspection points help OEMs demonstrate control to their own regulators and customers. Early alignment on those expectations shortens the path from sample to production release.</p>'
+      '<p>Ionix Systems is delighted to be confirmed as a member of the Rolls-Royce High Performing Supplier Group for another year.</p>',
+      '<p>This is thanks to the hard work of our teams in both facilities, who have continued to support the customer in a challenging environment.</p>',
+      '<p>We thank Rolls-Royce for the opportunities that membership of this group brings, and we look forward to the High Performing Supplier Group meetings this year.</p>'
     ].join('\n')
   },
   {
-    slug: 'ionix-at-paris-air-show',
-    title: 'Meeting Programme Teams at the Paris Air Show',
-    category: 'Industry News',
-    date: '2025-06-20',
-    dateLabel: 'Jun 20, 2025',
-    readTime: '3 min read',
-    image: '/images/partners/paris-air-show.jpg',
-    imageAlt: 'Paris Air Show exhibition context',
-    excerpt: 'A short note on engaging with Ionix engineering and commercial teams around live aerospace and defence programmes.',
+    slug: 'rolls-royce-supplier-of-the-year-2021',
+    title: 'Rolls-Royce Supplier of the Year 2021',
+    category: 'Awards',
+    date: '2021-03-15',
+    dateLabel: '15 March 2021',
+    image: 'images/news/rolls-royce-supplier-2021.jpg',
+    imageAlt: 'Rolls-Royce Supplier of the Year award presentation',
+    imageFit: 'photo',
+    excerpt: 'Ionix Systems received the Rolls-Royce Supplier of the Year 2021 award.',
     body: [
-      '<p>Industry events remain one of the fastest ways to walk drawings, samples and schedule constraints with the people who will quote and build the work. Face-to-face reviews often surface interface details that never make the first email.</p>',
-      '<p>Whether at a major show or a dedicated programme workshop, bring the latest revision, preferred connector families and any known environmental or test requirements. That is enough to start a useful engineering conversation.</p>'
+      '<p>Ionix Systems Ltd, an Amphenol company, is delighted to receive the award for Rolls-Royce Supplier of the Year 2021 from Dr Sebastian Resch and Warrick Matthews at the Rolls-Royce Global Supplier Awards virtual event.</p>',
+      '<p>Ionix thanks the teams in the UK and Estonia for their ongoing hard work, continuing to achieve class-leading quality, cost and delivery performance.</p>',
+      '<p>We look forward to continuing and building on our relationship with Rolls-Royce.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'covid-19-safe-site',
+    title: 'Ionix Systems confirmed as a COVID-19 safe site',
+    category: 'Company',
+    date: '2020-05-20',
+    dateLabel: '20 May 2020',
+    imageFit: 'none',
+    excerpt: 'Ionix completed the risk assessments and government recommendations for a COVID-19 safe working environment.',
+    body: [
+      '<p>Ionix Systems Ltd carried out the necessary risk assessments and implemented the recommendations specified by the government, to keep a COVID-19 safe working environment.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'cyber-essentials-certification',
+    title: 'Ionix Systems achieves Cyber Essentials certification',
+    category: 'Approvals',
+    date: '2019-04-14',
+    dateLabel: '14 April 2019',
+    image: 'images/news/cyber-essentials.png',
+    imageAlt: 'Cyber Essentials mark',
+    imageFit: 'mark',
+    excerpt: 'Ionix Systems was awarded the government-approved Cyber Essentials certification.',
+    body: [
+      '<p>Ionix Systems Ltd, a manufacturer of specialist harness products and systems for defence and aerospace markets, is delighted to have been awarded the government-approved Cyber Essentials certification.</p>',
+      '<p>Cyber Essentials is a UK Government led and industry-backed scheme. It helps organisations protect themselves and their customers against the most common cyber threats, and demonstrates a commitment to cybersecurity.</p>',
+      '<p>The certification shows that Ionix Systems takes cybersecurity seriously, and that the necessary systems and controls are in place to reduce the risk of cyber attacks.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'aircraft-interiors-expo-2018',
+    title: 'Ionix at Aircraft Interiors Expo, Hamburg, April 2018',
+    category: 'Events',
+    date: '2018-01-30',
+    dateLabel: '30 January 2018',
+    image: 'images/news/aircraft-interiors-2018.png',
+    imageAlt: 'Aircraft Interiors Expo mark',
+    imageFit: 'mark',
+    excerpt: 'Ionix attended Aircraft Interiors Expo in Hamburg from 10 to 12 April 2018, on stand 6C120.',
+    body: [
+      '<p>Aircraft Interiors Expo is the leading event for airlines and the supply chain to source innovations, technologies and products for cabin interiors, inflight entertainment and passenger comfort.</p>',
+      '<p>Ionix was on stand 6C120 to discuss specialist harness requirements.</p>',
+      '<p><a href="http://www.aircraftinteriorsexpo.com/" target="_blank" rel="noopener noreferrer">Aircraft Interiors Expo</a></p>'
+    ].join('\n')
+  },
+  {
+    slug: 'paris-airshow-2017',
+    title: 'Ionix at the Paris Air Show, Le Bourget, June 2017',
+    category: 'Events',
+    date: '2017-10-04',
+    dateLabel: '4 October 2017',
+    image: 'images/news/paris-airshow-2017.png',
+    imageAlt: 'Paris Air Show mark',
+    imageFit: 'mark',
+    excerpt: 'Ionix presented its capabilities on the Amphenol stand at the Paris Air Show, 20 to 22 June 2017.',
+    body: [
+      '<p>Ionix Systems successfully took part in Aircraft Interiors Expo in Hamburg from 4 to 6 April 2017. The show is the world’s largest aircraft interior exhibition, covering cabin interiors, inflight entertainment and passenger comfort.</p>',
+      '<p>Ionix then joined the Amphenol stand at the Paris Air Show, presenting our range of capabilities alongside sister companies from Amphenol Military and Aerospace Operations.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'aircraft-interiors-expo-2017',
+    title: 'Ionix at Aircraft Interiors Expo, Hamburg, April 2017',
+    category: 'Events',
+    date: '2017-01-30',
+    dateLabel: '30 January 2017',
+    image: 'images/news/aircraft-interiors-2017.png',
+    imageAlt: 'Aircraft Interiors Expo mark',
+    imageFit: 'mark',
+    excerpt: 'Ionix attended Aircraft Interiors Expo in Hamburg from 4 to 6 April 2017, on the Amphenol stand.',
+    body: [
+      '<p>Ionix Systems attended the Aircraft Interiors Expo in Hamburg from 4 to 6 April.</p>',
+      '<p>The team was on the Amphenol stand, 6B110, to discuss specialised harness requirements.</p>',
+      '<p><a href="http://www.aircraftinteriorsexpo.com/" target="_blank" rel="noopener noreferrer">Aircraft Interiors Expo</a></p>'
+    ].join('\n')
+  },
+  {
+    slug: 'ipc-training-and-accreditation',
+    title: 'IPC training and accreditation for operators',
+    category: 'Approvals',
+    date: '2015-09-07',
+    dateLabel: '7 September 2015',
+    image: 'images/news/ipc-training-2015.jpg',
+    imageAlt: 'Operators holding IPC accreditation certificates',
+    imageFit: 'photo',
+    excerpt: 'Operators completed IPC A-620 and J-STD-001 training and received individual certificates.',
+    body: [
+      '<p>Ionix Systems invested in IPC training and accreditation for operators.</p>',
+      '<p>Operators attended Tallinn University, where detailed training was carried out. On completion, each operator was awarded IPC A-620 and J-STD-001 accreditation and issued with an individual certificate.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'paris-airshow-2015',
+    title: 'Ionix at the Paris Air Show, June 2015',
+    category: 'Events',
+    date: '2015-04-30',
+    dateLabel: '30 April 2015',
+    image: 'images/news/paris-airshow-2015.png',
+    imageAlt: 'Paris Air Show mark',
+    imageFit: 'mark',
+    excerpt: 'Ionix exhibited at the Paris Air Show from 15 to 21 June 2015, on stand E80.',
+    body: [
+      '<p>Ionix Systems, part of Amphenol Corporation, attended and exhibited at the Paris Air Show from 15 to 21 June 2015, at the GIFAS Pavilion, Hall 2b, stand E80.</p>',
+      '<p>The team exhibited products and technologies and was available to discuss aviation application requirements. Enquiries ahead of the show went to <a href="mailto:sales@ionix-systems.com">sales@ionix-systems.com</a>.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'new-uk-headquarters',
+    title: 'Ionix Systems relocates to new UK headquarters',
+    category: 'Company',
+    date: '2014-11-18',
+    dateLabel: '18 November 2014',
+    image: 'images/news/warrington-hq.png',
+    imageAlt: 'Ionix Systems building at the new UK headquarters',
+    imageFit: 'photo',
+    excerpt: 'UK head office and manufacturing moved to Taylor Business Park in Warrington, two weeks early.',
+    body: [
+      '<p>Earlier that year, Ionix Systems secured a new facility for the UK head office and manufacturing operations.</p>',
+      '<p>Work before the move upgraded power, heating, lighting and IT systems, so Ionix could continue to meet customer expectations on delivery and quality.</p>',
+      '<p>The transition was completed two weeks early, with no impact on production or delivery to the customer.</p>',
+      '<p>The new facility is on Taylor Business Park in Warrington, accessible from the M6 and M62.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'sunday-times-international-track-200',
+    title: 'Ionix ranked in the Sunday Times HSBC International Track 200',
+    category: 'Awards',
+    date: '2013-07-08',
+    dateLabel: '8 July 2013',
+    imageFit: 'none',
+    excerpt: 'Ionix was recognised for growth in international sales in the Sunday Times HSBC International Track 200.',
+    body: [
+      '<p>Ionix Systems’ fast-growing international sales were recognised by the fourth annual Sunday Times HSBC International Track 200. The league table ranks the top 200 UK companies by growth in international sales over the last two years of available data.</p>',
+      '<p>The International Track 200 is sponsored by HSBC and compiled by Fast Track, the Oxford-based research and networking company.</p>',
+      '<blockquote class="article-pullquote">It should be a massive boost to confidence to see so many dynamic privately owned British companies making such a positive contribution to the UK economy, despite continued tough trading conditions.</blockquote>',
+      '<p>Dan Howlett, head of corporate banking in the UK for HSBC.</p>',
+      '<blockquote class="article-pullquote">I am delighted that our strategy to grow the company has resulted in recognition as one of the top UK companies with the fastest-growing international sales.</blockquote>',
+      '<p>Bill Taylor, chairman of Ionix Systems.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'paris-airshow-2013',
+    title: 'Ionix at the Paris Air Show to pursue new business',
+    category: 'Events',
+    date: '2013-07-03',
+    dateLabel: '3 July 2013',
+    image: 'images/news/paris-airshow-2013.png',
+    imageAlt: 'Aircraft on the flight line at the Paris Air Show',
+    imageFit: 'photo',
+    excerpt: 'At the Paris Air Show, Ionix secured new business with MTU Aero Engines.',
+    body: [
+      '<p>Ionix Systems attended the Paris International Air Show from 17 to 23 June to pursue new business opportunities. During the show, a significant amount of new business was secured with MTU Aero Engines.</p>',
+      '<p>Ionix continues to grow and secure aerospace business, with a model of high quality manufacturing that delivers value for the customer.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'approval-to-supply-mtu-aero-engines',
+    title: 'Ionix gains approval to supply MTU Aero Engines',
+    category: 'Approvals',
+    date: '2013-04-03',
+    dateLabel: '3 April 2013',
+    image: 'images/news/mtu-approval-2013.png',
+    imageAlt: 'Engineers working on an aircraft engine',
+    imageFit: 'photo',
+    excerpt: 'Having met the required criteria, Ionix gained approval to supply MTU Aero Engines with harnesses.',
+    body: [
+      '<p>Ionix Systems is pleased to announce that, having met the required criteria, it has gained approval to supply MTU Aero Engines with high-performance harnesses.</p>',
+      '<p>Ionix continues to grow its customer portfolio, with a reputation for high-quality products and service at a competitive cost.</p>',
+      '<p>Ionix looks forward to working with MTU in the future.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'christopher-millar-managing-director',
+    title: 'Christopher Millar appointed Managing Director, Milaero Division',
+    category: 'Company',
+    date: '2013-02-25',
+    dateLabel: '25 February 2013',
+    imageFit: 'none',
+    excerpt: 'Christopher Millar took up the position of Managing Director of Ionix Systems, Milaero Division.',
+    body: [
+      '<p>Christopher Millar took up the position of Managing Director of Ionix Systems, Milaero Division.</p>',
+      '<p>In the four years since the formation of Ionix Systems, Chris played a significant role in the management and development of the business. He has extensive sector knowledge, having spent 18 years in the wiring harness industry, with both technical and commercial experience.</p>',
+      '<p>The appointment took effect immediately.</p>',
+      '<p>Bill Taylor, Chairman, Ionix Holdings.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'foxhound-harnesses-for-gdls-fpe',
+    title: 'New Foxhound harness work with General Dynamics Land Systems',
+    category: 'Company',
+    date: '2012-11-29',
+    dateLabel: '29 November 2012',
+    image: 'images/news/foxhound-2012.png',
+    imageAlt: 'Group gathered with a Foxhound vehicle at the supplier conference',
+    imageFit: 'photo',
+    excerpt: 'Ionix secured further electrical harness and metalwork for the next tranche of Foxhound vehicles.',
+    body: [
+      '<p>Ionix Systems secured new business with General Dynamics Land Systems, Force Protection Europe.</p>',
+      '<p>Ionix attended the GDLS-FPE supplier conference, where the 200th Foxhound vehicle was handed over to the MOD. This was achieved in a very rapid timescale.</p>',
+      '<p>During the conference, Ionix secured new business to manufacture additional electrical harnesses and metalwork for the next tranche of Foxhound vehicles.</p>',
+      '<p>Greenfold Systems Ltd, an Ionix business partner, also attended. Through the turnkey integration in place, Greenfold would provide metalwork for the future Foxhound vehicle.</p>',
+      '<p>Ionix continues to win new business, manufacturing high-quality products at the best value to the customer.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'charity-bike-ride',
+    title: 'Ionix employees raise £578 for charity',
+    category: 'Company',
+    date: '2012-10-01',
+    dateLabel: '1 October 2012',
+    image: 'images/news/charity-bike-2012.png',
+    imageAlt: 'Ionix colleagues presenting a charity cheque to Wigan and Leigh Hospice',
+    imageFit: 'photo',
+    excerpt: 'Jeanette McNulty and Alan Brough rode from Manchester to Blackpool and raised £578 for Wigan and Leigh Hospice.',
+    body: [
+      '<p>Jeanette McNulty and Alan Brough of Ionix Systems took part in a sponsored bike ride from Manchester to Blackpool and raised £578 for the Wigan and Leigh Hospice.</p>',
+      '<blockquote class="article-pullquote">We would like to say a big thank you to everyone who sponsored us for the Manchester to Blackpool bike ride in July, in support of the work done by Wigan and Leigh Hospice.</blockquote>',
+      '<p>Jeanette and Alan said they hoped to ride again the following July to continue supporting the hospice.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'edi-systems-upgrade',
+    title: 'Ionix upgrades IT systems for customer and supplier relationships',
+    category: 'Company',
+    date: '2012-03-21',
+    dateLabel: '21 March 2012',
+    imageFit: 'none',
+    excerpt: 'Ionix began a project to implement electronic data interchange with customers and suppliers.',
+    body: [
+      '<p>Ionix Systems Ltd made a significant investment in IT systems to improve business relationships with customers and suppliers.</p>',
+      '<p>Recognising the requirements of ongoing and new business relationships, Ionix started a project to implement EDI, electronic data interchange.</p>',
+      '<p>Ian Bilsland, IT Manager, said the team was working with a pilot customer on the chosen EDI solution. When that was complete, Ionix would be able to implement EDI for any customer or supplier that could support the technology.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'safran-br710-contract',
+    title: 'Additional Safran contract for BR710 thrust reverser harnesses',
+    category: 'Company',
+    date: '2011-12-05',
+    dateLabel: '5 December 2011',
+    imageFit: 'none',
+    excerpt: 'Ionix secured an additional Safran contract to supply thrust reverser harnesses for the BR710 engine into 2016.',
+    body: [
+      '<p>Ionix Systems is pleased to announce an additional contract with the Safran group, to supply thrust reverser harnesses for the BR710 engine into 2016.</p>',
+      '<blockquote class="article-pullquote">Ionix continues to win new and existing business in the aerospace and defence markets. We work with new and existing customers to deliver quality products at the best possible value.</blockquote>',
+      '<p>Chris Millar, Sales Manager.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'sc21-signatory',
+    title: 'Ionix Systems becomes a signatory of SC21',
+    category: 'Approvals',
+    date: '2011-07-05',
+    dateLabel: '5 July 2011',
+    imageFit: 'none',
+    excerpt: 'Leigh-based Ionix Systems became an SC21 signatory, recognising supply chain improvement and customer support.',
+    body: [
+      '<p>Leigh-based Ionix Systems Ltd is pleased to announce that it is now an SC21 signatory.</p>',
+      '<p>Involvement in this programme recognised Ionix Systems’ ongoing supply chain improvement, and continued delivery of customer support and service.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'ge-aviation-approval',
+    title: 'Ionix gains approval from GE Aviation',
+    category: 'Approvals',
+    date: '2011-06-01',
+    dateLabel: '1 June 2011',
+    imageFit: 'none',
+    excerpt: 'GE Aviation approved Ionix to manufacture and supply cable and harness assemblies for aerospace applications.',
+    body: [
+      '<p>Ionix Systems Ltd is pleased to announce that it has gained approval from GE Aviation to manufacture and supply cable and harness assemblies for aerospace applications.</p>',
+      '<p>Ionix continues to grow and win new business. Our experience and capabilities allow us to deliver high-quality products and give customers the best possible value.</p>',
+      '<p>Ionix is looking forward to working with GE Aviation in the future.</p>'
+    ].join('\n')
+  },
+  {
+    slug: 'northwest-aerospace-alliance',
+    title: 'Ionix Systems joins the Northwest Aerospace Alliance',
+    category: 'Approvals',
+    date: '2011-03-15',
+    dateLabel: '15 March 2011',
+    imageFit: 'none',
+    excerpt: 'Leigh-based Ionix Systems joined the Northwest Aerospace Alliance.',
+    body: [
+      '<p>Leigh-based Ionix Systems Limited is pleased to announce that it has joined the Northwest Aerospace Alliance.</p>',
+      '<p>Membership gives Ionix access to knowledge and information that supports current strengths, strategy and experience, so we can continue to meet customer expectations.</p>'
     ].join('\n')
   }
 ];
 
 window.IONIX_ARTICLE_CATEGORIES = [
-  'Aerospace',
-  'Defence',
-  'Naval & Marine',
-  'Medical',
-  'Quality',
-  'Industry News'
+  'Approvals',
+  'Awards',
+  'Events',
+  'Company'
 ];
