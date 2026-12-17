@@ -6432,6 +6432,27 @@ address { font-style: normal; }
   display: inline-block;
   margin-bottom: 0.35rem;
 }
+.news-story__gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+}
+.news-story__gallery figure {
+  margin: 0;
+  background: #07111f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+}
+.news-story__gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 460px;
+  object-fit: contain;
+}
 .article-related { padding-top: 2.4rem; }
 
 .article-related { padding: 2.2rem 0 2.6rem; }
@@ -6446,4 +6467,5 @@ address { font-style: normal; }
   .news-story__copy { padding: 1.2rem 1.15rem 1.3rem; }
   .news-article .article-header__title { max-width: none; }
   .news-story--mark .news-story__media { padding: 1.05rem 1.15rem 0.15rem; }
+  .news-story__gallery { grid-template-columns: 1fr; }
 }

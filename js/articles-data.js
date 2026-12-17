@@ -108,6 +108,27 @@ window.IONIX_ARTICLES = [
     ].join('\n')
   },
   {
+    slug: 'nyse-35-years-2026',
+    title: 'Christopher Millar at the New York Stock Exchange',
+    category: 'Company',
+    date: '2026-02-11',
+    dateLabel: '11 February 2026',
+    image: 'images/news/nyse-2026-floor.jpg',
+    imageAlt: 'Christopher Millar on the New York Stock Exchange floor',
+    imageFit: 'photo',
+    gallery: [
+      { image: 'images/news/nyse-2026-bell.jpg', alt: 'Christopher Millar at the New York Stock Exchange bell podium' },
+      { image: 'images/news/nyse-2026-podium.jpg', alt: 'Christopher Millar with an Amphenol colleague at the New York Stock Exchange podium' },
+      { image: 'images/news/nyse-2026-stand.jpg', alt: 'Christopher Millar beside the New York Stock Exchange podium' }
+    ],
+    excerpt: 'Christopher Millar joined Amphenol colleagues at the New York Stock Exchange to mark 35 years since the 1991 listing.',
+    body: [
+      '<p>Christopher Millar, GM of Ionix Systems, joined Amphenol colleagues at the New York Stock Exchange to celebrate 35 years since Amphenol’s NYSE listing in 1991. Proud to be part of a company that continues to innovate and grow.</p>',
+      '<p>Grateful for the collaboration across our teams and excited for what is ahead.</p>',
+      '<p>Thank you to our teams, partners and customers who made this milestone possible. Here is to the next chapter.</p>'
+    ].join('\n')
+  },
+  {
     slug: 'christopher-millar-30-years',
     title: 'Christopher Millar marks 30 years of service',
     category: 'Company',

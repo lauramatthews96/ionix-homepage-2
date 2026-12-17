@@ -48,6 +48,16 @@
       '</figure>'
     )
     : '';
+  var gallery = article.gallery || [];
+  var galleryHTML = gallery.length
+    ? (
+      '<div class="news-story__gallery">' +
+        gallery.map(function (item) {
+          return '<figure><img src="../../' + item.image + '" alt="' + (item.alt || '') + '"></figure>';
+        }).join('') +
+      '</div>'
+    )
+    : '';
 
   root.innerHTML =
     '<article class="article-page news-article section--grid-texture">' +
@@ -64,6 +74,7 @@
             '</div>' +
           '</div>' +
         '</div>' +
+        galleryHTML +
       '</div>' +
     '</article>' +
     relatedHTML;
