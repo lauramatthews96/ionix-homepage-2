@@ -2291,9 +2291,9 @@ body.video-open { overflow: hidden; }
   max-width: 640px;
   margin-left: 2rem;
 }
-.partners-hero-stack figure:nth-child(1) img { object-position: 72% 46%; }
+.partners-hero-stack figure:nth-child(1) img { object-position: 55% center; }
 .partners-hero-stack figure:nth-child(2) img { object-position: center 38%; }
-.partners-hero-stack figure:nth-child(3) img { object-position: center 42%; }
+.partners-hero-stack figure:nth-child(3) img { object-position: 48% 42%; }
 .product-hero--partners .hero__bg {
   background-image: url('../images/partners/paris-air-show.jpg?v=20261215ff');
   background-position: center 40%;
