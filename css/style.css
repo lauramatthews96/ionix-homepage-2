@@ -4678,7 +4678,7 @@ body.video-open { overflow: hidden; }
 }
 .contact-steps__intro {
   max-width: 820px;
-  margin-bottom: 3rem;
+  margin-bottom: 1.6rem;
 }
 .contact-steps__grid {
   list-style: none;
@@ -4686,25 +4686,39 @@ body.video-open { overflow: hidden; }
   padding: 0;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 2.6rem;
+  gap: 3rem;
 }
 .contact-step {
   position: relative;
-  padding: 1.75rem 1.5rem 1.85rem;
+  padding: 1.35rem 1.35rem 1.5rem;
   background: var(--white);
   border: 1px solid var(--surface-glow-border);
+  border-top: 3px solid var(--blue);
   box-shadow: var(--surface-glow);
 }
-.contact-step:not(:last-child)::after {
+.contact-step:not(:last-child)::before {
   content: "";
   position: absolute;
   top: 50%;
-  right: -1.72rem;
-  width: 0.72rem;
-  height: 0.72rem;
-  border-top: 2px solid var(--blue);
-  border-right: 2px solid var(--blue);
-  transform: translateY(-50%) rotate(45deg);
+  right: -3rem;
+  width: 3rem;
+  height: 2px;
+  background: var(--blue);
+  transform: translateY(-50%);
+}
+.contact-step__arrow {
+  position: absolute;
+  top: 50%;
+  right: -2.55rem;
+  z-index: 1;
+  width: 2.1rem;
+  height: 2.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--blue);
+  color: var(--white);
+  transform: translateY(-50%);
 }
 .contact-page-map {
   position: relative;
@@ -4713,14 +4727,18 @@ body.video-open { overflow: hidden; }
   max-width: 920px;
 }
 .contact-step__num {
-  display: block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  margin-bottom: 0.9rem;
+  background: var(--blue);
+  color: var(--white);
   font-family: var(--font-labels);
   font-size: var(--fs-xs);
   font-weight: 500;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--blue);
-  margin-bottom: 1rem;
 }
 .contact-step h3 {
   font-size: 1.25rem;
@@ -5105,14 +5123,24 @@ body.video-open { overflow: hidden; }
   .construct-collage__item:nth-child(3) { grid-column: 1; grid-row: 3; }
   .construct-collage__item:nth-child(4) { grid-column: 2; grid-row: 3; }
   .product-split__grid { grid-template-columns: 1fr; gap: 2rem; }
-  .contact-steps__grid { grid-template-columns: 1fr; gap: 1.7rem; }
-  .contact-step:not(:last-child)::after {
+  .contact-steps__grid { grid-template-columns: 1fr; gap: 3.2rem; }
+  .contact-step:not(:last-child)::before {
     top: auto;
     right: auto;
     left: 50%;
-    bottom: -1.22rem;
-    transform: translateX(-50%) rotate(135deg);
+    bottom: -3.2rem;
+    width: 2px;
+    height: 3.2rem;
+    transform: translateX(-50%);
   }
+  .contact-step__arrow {
+    top: auto;
+    right: auto;
+    left: 50%;
+    bottom: -2.65rem;
+    transform: translateX(-50%);
+  }
+  .contact-step__arrow svg { transform: rotate(90deg); }
   .product-hero--contact {
     padding-top: calc(112px + var(--brochure-offset, 0px));
     padding-bottom: 1.6rem;
