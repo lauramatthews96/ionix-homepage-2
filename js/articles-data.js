@@ -8,7 +8,7 @@ window.IONIX_ARTICLES = [
     category: 'Approvals',
     date: '2026-11-30',
     dateLabel: '30 November 2026',
-    image: 'images/news/joscar-renewal-2026.jpg',
+    image: 'images/news/joscar-renewal-2026-full.jpg',
     imageAlt: 'JOSCAR registration renewed notice from Ionix Systems',
     imageFit: 'document',
     excerpt: 'Ionix Systems has renewed its JOSCAR registration for another year.',
