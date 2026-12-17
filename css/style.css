@@ -2388,11 +2388,12 @@ body.video-open { overflow: hidden; }
   grid-column: 1;
   grid-row: 2;
   align-self: end;
-  justify-self: stretch;
+  justify-self: end;
   position: relative;
   z-index: 2;
   display: block;
-  width: 100%;
+  width: calc(100% * 16 / 9);
+  max-width: none;
   aspect-ratio: 16 / 9;
   margin: 0;
   padding: 0;
@@ -2413,9 +2414,9 @@ body.video-open { overflow: hidden; }
   position: absolute;
   left: 50%;
   top: 50%;
-  width: 36px;
-  height: 36px;
-  margin: -18px 0 0 -18px;
+  width: 48px;
+  height: 48px;
+  margin: -24px 0 0 -24px;
   border-radius: 50%;
   display: inline-flex;
   align-items: center;
@@ -3611,6 +3612,11 @@ body.video-open { overflow: hidden; }
   flex: 1 1 560px;
   max-width: 760px;
   margin-left: 2rem;
+}
+@media (min-width: 1101px) and (max-width: 1399px) {
+  .markets-hero .home-banner-title-wrap {
+    max-width: min(520px, calc(100% - 560px));
+  }
 }
 .markets-hero .home-banner-title { max-width: none; }
 .markets-hero .home-1-h1 em { display: block; text-wrap: balance; }
@@ -6784,6 +6790,15 @@ body.video-open { overflow: hidden; }
     margin: 0 0 0.55rem;
     padding-top: 0;
     order: -1;
+  }
+  .markets-hero-stack .hero-interview {
+    width: 100%;
+    justify-self: stretch;
+  }
+  .markets-hero-stack .hero-interview__play {
+    width: 40px;
+    height: 40px;
+    margin: -20px 0 0 -20px;
   }
 
   .testimonial-card,
