@@ -7,9 +7,10 @@
   var heroSection = document.querySelector('.home-banner-section');
 
   if (navToggle && siteNav) {
-    navToggle.addEventListener('click', function () {
-      var isOpen = siteNav.classList.toggle('open');
-      navToggle.setAttribute('aria-expanded', isOpen);
+    function setNavOpen(isOpen) {
+      siteNav.classList.toggle('open', isOpen);
+      navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      document.body.classList.toggle('nav-open', isOpen);
       if (!isOpen) {
         siteNav.querySelectorAll('.nav-item.is-open').forEach(function (item) {
           item.classList.remove('is-open');
@@ -17,17 +18,23 @@
           if (toggle) toggle.setAttribute('aria-expanded', 'false');
         });
       }
+    }
+    navToggle.addEventListener('click', function () {
+      setNavOpen(!siteNav.classList.contains('open'));
     });
     siteNav.querySelectorAll('a').forEach(function (link) {
       link.addEventListener('click', function () {
         var href = link.getAttribute('href') || '';
         // Only close the drawer for in-page anchors. Full page links must
         // navigate uninterrupted: closing mid-click can cancel the load.
-        if (href.charAt(0) === '#') {
-          siteNav.classList.remove('open');
-          navToggle.setAttribute('aria-expanded', 'false');
-        }
+        if (href.charAt(0) === '#') setNavOpen(false);
       });
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && siteNav.classList.contains('open')) setNavOpen(false);
+    });
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 1100 && siteNav.classList.contains('open')) setNavOpen(false);
     });
   }
 
@@ -282,7 +289,7 @@
     brochure.setAttribute('role', 'complementary');
     brochure.setAttribute('aria-label', 'Capability brochure');
     brochure.innerHTML =
-      '<a class="brochure-banner__action" href="' + assetBase + 'downloads/ionix-systems-capability-brochure-2026.html?v=20261214p" target="_blank" rel="noopener">' +
+      '<a class="brochure-banner__action" href="' + assetBase + 'downloads/ionix-systems-capability-brochure-2026.html?v=20261217hand" target="_blank" rel="noopener">' +
         '<span>View 2027 Capability Brochure</span>' +
         '<span class="brochure-banner__arrow" aria-hidden="true">' +
           '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v12M7 12l5 5 5-5"/></svg>' +
