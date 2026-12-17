@@ -34,7 +34,8 @@
     if (!article.image || fit === 'none') {
       return (
         '<div class="insight-card__media insight-card__media--plain">' +
-          '<span>' + escapeHTML(article.dateLabel) + '</span>' +
+          '<span class="insight-card__plain-label">' + escapeHTML(article.category) + '</span>' +
+          '<strong>' + escapeHTML(article.dateLabel) + '</strong>' +
         '</div>'
       );
     }
