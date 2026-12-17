@@ -1,7 +1,24 @@
 /**
- * Ionix Systems news, taken from the company news archive.
+ * Ionix Systems news, taken from the company news archive and later company updates.
  */
 window.IONIX_ARTICLES = [
+  {
+    slug: 'joscar-registration-renewed',
+    title: 'Ionix Systems renews its JOSCAR registration',
+    category: 'Approvals',
+    date: '2026-11-30',
+    dateLabel: '30 November 2026',
+    image: 'images/news/joscar-renewal-2026.jpg',
+    imageAlt: 'JOSCAR registration renewed notice from Ionix Systems',
+    imageFit: 'document',
+    excerpt: 'Ionix Systems has renewed its JOSCAR registration for another year.',
+    body: [
+      '<p>We are pleased to share that Ionix Systems has renewed its JOSCAR registration for another year.</p>',
+      '<p>JOSCAR is how aerospace, defence and security primes pre-qualify their supply chain. One verified registration means less paperwork for your procurement team and a faster route to getting us on your approved supplier list.</p>',
+      '<p>From armoured vehicles and helicopters to fighter jets and drones, we build the cable harnesses and assemblies that keep defence platforms running.</p>',
+      '<p>Got a requirement? Get in touch at <a href="mailto:sales@ionix-systems.com">sales@ionix-systems.com</a>.</p>'
+    ].join('\n')
+  },
   {
     slug: 'vde-approved-place-of-manufacture-estonia',
     title: 'VDE approved place of manufacture in Estonia',
