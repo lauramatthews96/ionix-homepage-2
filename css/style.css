@@ -182,6 +182,13 @@ button.arrow-button {
   padding-left: 14px;
   gap: 10px;
   border-radius: 12px;
+  background: #07111f;
+  color: var(--white);
+}
+.hero-play-button:hover,
+.hero-play-button:focus-visible {
+  opacity: 1;
+  background: #122033;
 }
 .hero-play-button__icon {
   width: 26px;
@@ -197,7 +204,7 @@ button.arrow-button {
 }
 .hero-play-button:hover .hero-play-button__icon,
 .hero-play-button:focus-visible .hero-play-button__icon {
-  background: var(--blue-dark);
+  background: #1a73d4;
 }
 
 .tag {
