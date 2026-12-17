@@ -20,6 +20,24 @@ window.IONIX_ARTICLES = [
     ].join('\n')
   },
   {
+    slug: 'tallinn-factory-opened',
+    title: 'Ionix Systems opens a new factory in Tallinn',
+    category: 'Company',
+    date: '2026-11-17',
+    dateLabel: '17 November 2026',
+    image: 'images/news/tallinn-factory-2026.jpg',
+    imageAlt: 'Tere, Tallinn notice announcing the new Ionix Systems factory',
+    imageFit: 'document',
+    excerpt: 'Ionix Systems has opened a new factory in Tallinn, alongside the established site on Saaremaa.',
+    body: [
+      '<p>We are growing in Estonia.</p>',
+      '<p>Ionix Systems has opened a new factory in Tallinn, alongside our established site on Saaremaa.</p>',
+      '<p>The investment strengthens our capacity to support customers as they scale up and to serve the growing European defence market.</p>',
+      '<p>Two Estonian factories. One Ionix standard.</p>',
+      '<p>Contact: <a href="mailto:sales@ionix-systems.com">sales@ionix-systems.com</a>.</p>'
+    ].join('\n')
+  },
+  {
     slug: 'vde-approved-place-of-manufacture-estonia',
     title: 'VDE approved place of manufacture in Estonia',
     category: 'Approvals',
