@@ -3615,12 +3615,14 @@ body.video-open { overflow: hidden; }
 }
 @media (min-width: 1280px) and (max-width: 1439px) {
   .product-hero--about .home-banner-title-wrap,
+  .product-hero--partners .home-banner-title-wrap,
   .markets-hero .home-banner-title-wrap {
     max-width: 520px;
   }
 }
 @media (min-width: 1101px) and (max-width: 1279px) {
   .product-hero--about .home-banner-title-wrap,
+  .product-hero--partners .home-banner-title-wrap,
   .markets-hero .home-banner-title-wrap {
     max-width: 380px;
   }
