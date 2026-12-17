@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261217boxes">
+  <link rel="stylesheet" href="../css/style.css?v=20261217playbtn">
   <link rel="icon" href="../images/ionix-logo.png" type="image/png">
 </head>
 <body>
@@ -179,8 +179,14 @@
       <div class="team-voices">
         <div class="team-voices__stage">
           <div class="team-voices__player">
+            <button type="button" class="team-voices__start" aria-label="Play interview with Chris Millar">
+              <img src="../images/about/chris-millar-interview.jpg" alt="" width="640" height="360">
+              <span class="team-voices__start-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+            </button>
             <iframe
-              src="https://player.vimeo.com/video/1255548248?title=0&amp;byline=0&amp;portrait=0"
+              hidden
               allow="autoplay; fullscreen; picture-in-picture"
               allowfullscreen
               title="Interview with Chris Millar"></iframe>
@@ -206,7 +212,7 @@
         </div>
         <ul class="team-voices__people" aria-label="Choose an interview">
           <li>
-            <button type="button" class="team-voices__person is-active" aria-pressed="true" data-video="1255548248" data-quote="voice-1" data-title="Interview with Chris Millar">
+            <button type="button" class="team-voices__person is-active" aria-pressed="true" data-video="1255548248" data-quote="voice-1" data-title="Interview with Chris Millar" data-poster="../images/about/chris-millar-interview.jpg">
               <img src="../images/about/chris-millar.png" alt="" width="96" height="96">
               <span class="team-voices__id">
                 <span class="team-voices__name">Chris Millar</span>
@@ -220,7 +226,7 @@
             </button>
           </li>
           <li>
-            <button type="button" class="team-voices__person" aria-pressed="false" data-video="1255617528" data-quote="voice-2" data-title="Interview with Simon Martinson">
+            <button type="button" class="team-voices__person" aria-pressed="false" data-video="1255617528" data-quote="voice-2" data-title="Interview with Simon Martinson" data-poster="../images/about/simon-martinson-interview.jpg">
               <img src="../images/about/simon-martienssen.png" alt="" width="96" height="96">
               <span class="team-voices__id">
                 <span class="team-voices__name">Simon Martinson</span>
@@ -234,7 +240,7 @@
             </button>
           </li>
           <li>
-            <button type="button" class="team-voices__person" aria-pressed="false" data-video="1255629698" data-quote="voice-3" data-title="Interview with Roger Taylor">
+            <button type="button" class="team-voices__person" aria-pressed="false" data-video="1255629698" data-quote="voice-3" data-title="Interview with Roger Taylor" data-poster="../images/about/roger-taylor-interview.jpg">
               <img src="../images/about/roger-taylor.png" alt="" width="96" height="96">
               <span class="team-voices__id">
                 <span class="team-voices__name">Roger Taylor</span>
@@ -248,7 +254,7 @@
             </button>
           </li>
           <li>
-            <button type="button" class="team-voices__person" aria-pressed="false" data-video="1255633295" data-quote="voice-4" data-title="Interview with Craig Waterson">
+            <button type="button" class="team-voices__person" aria-pressed="false" data-video="1255633295" data-quote="voice-4" data-title="Interview with Craig Waterson" data-poster="../images/about/craig-waterson-interview.jpg">
               <img src="../images/about/craig-waterson.png" alt="" width="96" height="96">
               <span class="team-voices__id">
                 <span class="team-voices__name">Craig Waterson</span>
@@ -479,6 +485,6 @@
     </div>
   </div>
 
-  <script src="../js/main.js?v=20261217team"></script>
+  <script src="../js/main.js?v=20261217playbtn"></script>
 </body>
 </html>

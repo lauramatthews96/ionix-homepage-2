@@ -6034,6 +6034,49 @@ body.video-open { overflow: hidden; }
   height: 100%;
   border: 0;
 }
+.team-voices__player iframe[hidden] { display: none; }
+.team-voices__start {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #07111f;
+  cursor: pointer;
+}
+.team-voices__start img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+  display: block;
+}
+.team-voices__start-icon {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 64px;
+  height: 64px;
+  margin: -32px 0 0 -32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--blue);
+  color: var(--white);
+  padding-left: 3px;
+}
+.team-voices__start:hover .team-voices__start-icon,
+.team-voices__start:focus-visible .team-voices__start-icon {
+  background: #004a94;
+}
+.team-voices__start:focus-visible {
+  outline: 2px solid #9ccaf7;
+  outline-offset: -2px;
+}
+.team-voices__player.is-playing .team-voices__start { display: none; }
 /* Quote card joined to the bottom of the video. The four quotes share one space,
    so the layout does not jump when the person changes. The quote sits at the top
    and the name at the bottom. The text is sized from the width of the card, so

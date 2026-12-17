@@ -234,22 +234,50 @@
     });
   });
 
-  // Team interviews: choosing a person swaps the video and the quote
+  // Team interviews: choosing a person swaps the poster and the quote.
+  // The video starts only when the play button in the middle is pressed.
   document.querySelectorAll('.team-voices').forEach(function (voices) {
     var player = voices.querySelector('.team-voices__player');
     var iframe = player ? player.querySelector('iframe') : null;
+    var start = player ? player.querySelector('.team-voices__start') : null;
+    var poster = start ? start.querySelector('img') : null;
     var people = voices.querySelectorAll('.team-voices__person');
     var quotes = voices.querySelectorAll('.team-voices__quote');
-    if (!iframe || !people.length) return;
+    if (!iframe || !start || !people.length) return;
 
-    var startedVideo = '';
+    function activePerson() {
+      return voices.querySelector('.team-voices__person.is-active') || people[0];
+    }
+
+    function showPoster(person) {
+      player.classList.remove('is-playing');
+      iframe.hidden = true;
+      iframe.removeAttribute('src');
+      start.hidden = false;
+      var title = person.getAttribute('data-title') || 'Interview';
+      start.setAttribute('aria-label', 'Play ' + title);
+      if (poster && person.getAttribute('data-poster')) {
+        poster.src = person.getAttribute('data-poster');
+      }
+      iframe.title = title;
+    }
+
+    function playActive() {
+      var person = activePerson();
+      var videoId = person.getAttribute('data-video');
+      if (!videoId) return;
+      iframe.src = 'https://player.vimeo.com/video/' + videoId +
+        '?autoplay=1&title=0&byline=0&portrait=0';
+      iframe.title = person.getAttribute('data-title') || 'Interview';
+      iframe.hidden = false;
+      start.hidden = true;
+      player.classList.add('is-playing');
+    }
+
+    start.addEventListener('click', playActive);
 
     people.forEach(function (person) {
       person.addEventListener('click', function () {
-        var videoId = person.getAttribute('data-video');
-        // Already chosen and already started: leave it playing
-        if (person.classList.contains('is-active') && startedVideo === videoId) return;
-        startedVideo = videoId;
         people.forEach(function (other) {
           other.classList.remove('is-active');
           other.setAttribute('aria-pressed', 'false');
@@ -262,10 +290,7 @@
           quote.classList.toggle('is-active', quote.id === quoteId);
         });
 
-        // "Watch interview" starts the video straight away
-        iframe.src = 'https://player.vimeo.com/video/' + videoId +
-          '?autoplay=1&title=0&byline=0&portrait=0';
-        iframe.title = person.getAttribute('data-title') || 'Interview';
+        showPoster(person);
 
         // On small screens the list sits under the video, so bring the video back into view
         var box = player.getBoundingClientRect();
