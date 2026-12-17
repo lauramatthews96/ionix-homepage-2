@@ -181,6 +181,7 @@ button.arrow-button {
 .hero-play-button {
   padding-left: 14px;
   gap: 10px;
+  border-radius: 12px;
 }
 .hero-play-button__icon {
   width: 26px;
@@ -541,7 +542,7 @@ button.arrow-button {
   flex-shrink: 0;
   min-height: 100%;
   margin-left: auto;
-  margin-right: 0;
+  margin-right: 12px;
   transform: none;
   display: flex;
   flex-direction: column;
@@ -667,8 +668,8 @@ body.video-open { overflow: hidden; }
   }
   .home-banner-section:not(.product-hero) .vertical-lines {
     display: flex;
-    width: min(460px, 100%);
-    margin: 0;
+    width: min(460px, calc(100% - 12px));
+    margin: 0 12px 0 0;
     padding: 0 0 1.15rem;
     min-height: 0;
     gap: 8px;
@@ -2218,6 +2219,7 @@ body.video-open { overflow: hidden; }
   grid-template-columns: 1fr 1fr;
   gap: 0.7rem;
   width: min(440px, 40vw);
+  margin-right: 12px;
   overflow: hidden;
 }
 .hero-mosaic::before,
@@ -2342,7 +2344,7 @@ body.video-open { overflow: hidden; }
   flex: 0 0 min(404px, 34.2vw);
   width: min(404px, 34.2vw);
   margin-left: auto;
-  margin-right: 3rem;
+  margin-right: calc(3rem + 12px);
   align-self: start;
   padding-top: 36px;
   display: grid;
@@ -2388,7 +2390,7 @@ body.video-open { overflow: hidden; }
   .team-hero-stack {
     flex: none;
     width: min(364px, 100%);
-    margin: 1.25rem 0 0 auto;
+    margin: 1.25rem 12px 0 auto;
   }
 }
 .product-hero--contact .hero__bg {
@@ -3560,11 +3562,11 @@ body.video-open { overflow: hidden; }
   opacity: 0.6;
 }
 .markets-hero .hero-grid-line:nth-child(2) {
-  right: calc(var(--grid-line-container) + 3rem + min(404px, 34.2vw) * 0.7);
+  right: calc(var(--grid-line-container) + 3rem + 12px + min(404px, 34.2vw) * 0.7);
   opacity: 0.85;
 }
 .markets-hero .hero-grid-line:nth-child(3) {
-  right: calc(var(--grid-line-container) + 3rem + min(404px, 34.2vw) * 0.17);
+  right: calc(var(--grid-line-container) + 3rem + 12px + min(404px, 34.2vw) * 0.17);
   opacity: 0.5;
 }
 .markets-hero .hero-grid-line:nth-child(4) {
@@ -6122,10 +6124,10 @@ body.video-open { overflow: hidden; }
 .product-hero--harness .harness-hero-stack figure:nth-child(3) img { object-position: 46% 40%; }
 @media (min-width: 769px) {
   .product-hero--harness .hero-grid-lines--scatter .hero-grid-line:nth-child(2) {
-    right: calc(var(--grid-line-container) + 3rem + min(404px, 34.2vw) * 0.7);
+    right: calc(var(--grid-line-container) + 3rem + 12px + min(404px, 34.2vw) * 0.7);
   }
   .product-hero--harness .hero-grid-lines--scatter .hero-grid-line:nth-child(3) {
-    right: calc(var(--grid-line-container) + 3rem + min(404px, 34.2vw) * 0.17);
+    right: calc(var(--grid-line-container) + 3rem + 12px + min(404px, 34.2vw) * 0.17);
   }
 }
 @media (max-width: 1100px) {
@@ -6231,10 +6233,10 @@ body.video-open { overflow: hidden; }
 }
 @media (min-width: 769px) {
   .product-hero--fibre .hero-grid-lines--scatter .hero-grid-line:nth-child(2) {
-    right: calc(var(--grid-line-container) + 3rem + min(404px, 34.2vw) * 0.7);
+    right: calc(var(--grid-line-container) + 3rem + 12px + min(404px, 34.2vw) * 0.7);
   }
   .product-hero--fibre .hero-grid-lines--scatter .hero-grid-line:nth-child(3) {
-    right: calc(var(--grid-line-container) + 3rem + min(404px, 34.2vw) * 0.17);
+    right: calc(var(--grid-line-container) + 3rem + 12px + min(404px, 34.2vw) * 0.17);
   }
 }
 @media (max-width: 1100px) {
