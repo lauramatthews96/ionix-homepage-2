@@ -886,6 +886,17 @@ body.video-open { overflow: hidden; }
   line-height: 1.7;
 }
 .about__btn { align-self: flex-start; }
+.about-photo-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--grid-gap);
+  margin-top: var(--grid-gap);
+}
+.about-photo-row img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
 
 /* Core services: Loadex equipment cards */
 .core-services { padding: var(--section-y) 0; }
@@ -5335,6 +5346,11 @@ body.video-open { overflow: hidden; }
   }
   .about__mosaic {
     grid-template-columns: 1fr;
+  }
+  .about-photo-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    margin-top: 1.15rem;
   }
   .about__img--center {
     min-height: 0;
