@@ -547,7 +547,7 @@ button.arrow-button {
   flex-direction: column;
   justify-content: center;
   align-items: stretch;
-  gap: 18px;
+  gap: 8px;
   padding: 12px 0;
   align-self: stretch;
 }
@@ -571,18 +571,31 @@ button.arrow-button {
   object-position: center;
 }
 .hero-stat-value {
-  font-family: var(--font-primary);
-  font-size: var(--fs-body);
-  font-weight: 500;
+  font-family: var(--font-labels);
+  font-size: var(--fs-ui);
+  font-weight: 400;
   color: var(--light);
-  line-height: 1.4;
+  line-height: 1.15;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 .banner-product-top-info-wrap,
 .banner-product-bottom-info-wrap {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 1px;
   max-width: none;
+}
+.banner-product-top-info-wrap .small-label,
+.banner-product-bottom-info-wrap .small-label {
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0.04em;
+}
+.banner-product-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
 .video-lightbox {
@@ -658,7 +671,7 @@ body.video-open { overflow: hidden; }
     margin: 0;
     padding: 0 0 1.15rem;
     min-height: 0;
-    gap: 10px;
+    gap: 8px;
   }
   .home-banner-section { padding-top: calc(112px + var(--brochure-offset, 0px)); padding-bottom: 64px; }
   /* Extra product links: collapse earlier so items stay clickable */
