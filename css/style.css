@@ -2398,7 +2398,7 @@ body.video-open { overflow: hidden; }
 .partners-hero-stack figure:nth-child(2) img { object-position: center 38%; }
 .partners-hero-stack figure:nth-child(3) img { object-position: 48% 42%; }
 .product-hero--partners .hero__bg {
-  background-image: url('../images/partners/paris-air-show.jpg?v=20261215ff');
+  background-image: url('../images/partners/paris-air-show.jpg');
   background-position: center 40%;
 }
 .product-hero--partners .hero__overlay {
