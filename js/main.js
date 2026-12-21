@@ -335,3 +335,16 @@
     });
   }
 })();
+
+/* Footer copyright year: always the current year, so it does not need editing each January */
+(function () {
+  var setYear = function () {
+    var year = String(new Date().getFullYear());
+    document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = year; });
+  };
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setYear);
+  } else {
+    setYear();
+  }
+})();
